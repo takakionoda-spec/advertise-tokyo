@@ -1,5 +1,629 @@
 [
   {
+    "slug": "beyond-the-atmosphere-when-off-world-advertising-meets-reality",
+    "category": "creative",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-10T20:25:36.000Z",
+    "readingMinutes": 5,
+    "feature": true,
+    "cover": {
+      "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Jen-Prince-BW-Headshot-e1796949629540.jpeg?w=600&h=315&crop=1",
+      "tone": "#0c0c0c"
+    },
+    "title": {
+      "en": "Beyond the Atmosphere: When Off-World Advertising Meets Reality",
+      "ja": "大気圏外の広告：宇宙空間でのブランド表現と現実の乖離"
+    },
+    "dek": {
+      "en": "As commercial space ventures expand, agencies are drafting the first off-world campaigns. Here is what that actually means for brand strategy.",
+      "ja": "商業宇宙開発の拡大に伴い、広告会社は大気圏外でのキャンペーン企画を始めている。それがブランド戦略に何を意味するのかを読み解く。"
+    },
+    "author": {
+      "en": "ADVERTISE TOKYO Editors",
+      "ja": "ADVERTISE TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO / NEW YORK",
+      "ja": "東京 / ニューヨーク"
+    },
+    "tags": [
+      {
+        "en": "Creative",
+        "ja": "クリエイティブ"
+      },
+      {
+        "en": "Brand Strategy",
+        "ja": "ブランド戦略"
+      },
+      {
+        "en": "Media Innovation",
+        "ja": "メディア・イノベーション"
+      }
+    ],
+    "body": {
+      "en": [
+        "Commercial space initiatives have moved past the initial phase of billionaire vanity projects into structured platform development, prompting creative agencies to explore orbital inventory. Industry reporting indicates that early brand partnerships are shifting from simple logo placement on rocket fairings to integrated experiential concepts in low-earth orbit habitats.",
+        "For the creative teams involved, the primary challenge is not technological deployment but narrative relevance. An ad visible from the surface of the Earth or experienced inside a commercial space station requires an entirely different semiotic framework than traditional OOH or CTV formats.",
+        "## The Craft of Orbital Media",
+        "The mechanics of off-world placement rely heavily on high-altitude balloon deployment, microsatellite formations, and digital projections designed for atmospheric entry visualization. Production timelines for these projects stretch across years rather than quarters, demanding deep technical coordination with aerospace engineers alongside traditional art direction.",
+        "> \"We are moving from staging stunts to engineering persistent orbital presence.\" — Industry Creative Director",
+        "Critics argue that these initiatives remain expensive novelties with minimal reach, appealing primarily to PR-driven tech brands rather than mass-market consumer goods. Yet the underlying production techniques—particularly synthetic environment rendering and high-altitude logistics—are trickling back down to terrestrial experiential design.",
+        "For brand managers, the value lies less in immediate consumer conversion and more in establishing early category ownership in a nascent medium. However, measuring return on investment for an orbital asset remains an exercise in corporate imagination rather than rigorous data science.",
+        "## What Comes Next",
+        "As launch costs decline and private space stations become operational toward the end of the decade, orbital media will transition from speculative art direction to regulated commercial inventory. Marketers must decide whether early experimentation in this domain builds authentic innovation credentials or simply adds to the noise of modern brand pollution."
+      ],
+      "ja": [
+        "商業宇宙開発は、富裕層の趣味的なプロジェクトの段階を過ぎ、実用的なプラットフォーム構築のフェーズに入った。それに伴い、広告会社は軌道上のアド・インベントリ（広告枠）の開拓に着手している。初期のブランドパートナーシップは、ロケットのフェアリングへのロゴ掲示から、低軌道宇宙ステーション内での体験型プログラムへと移行しつつある。",
+        "クリエイティブチームにとって最大の課題は、技術的な打ち上げそのものではなく、文脈としての妥当性だ。地上から目視可能な広告や、商業宇宙ステーションの内部で展開される体験は、従来のOOH（屋外広告）やCTV（コネクテッドTV）とは全く異なる記号論的アプローチを要求する。",
+        "## 軌道上メディアのクラフト",
+        "大気圏外や成層圏での広告展開は、高高度気球の運用、超小型衛星コンステレーション、大気突入時のビジュアライゼーションなどを活用して設計される。制作スケジュールは四半期単位ではなく数年単位に及び、従来の美術監督のスキルに加え、航空宇宙エンジニアとの密接な連携が不可欠となる。",
+        "> 「私たちは一発限りのスタントから、持続的な軌道上プレゼンスの設計へと移行している」 — 業界クリエイティブディレクター",
+        "こうした取り組みに対しては、極めて高額でありながらリーチが限定的であり、大衆消費財というよりはPR主導のテック企業向けの玩具に過ぎないという批判も根強い。しかし、そこで培われる合成環境のレンダリングや高高度でのロジスティクスといった制作手法は、地上の体験型デザインへと着実に還元されている。",
+        "ブランドマネージャーにとっての価値は、短期的なコンバージョン獲得ではなく、黎明期にあるメディアでのカテゴリ権益の早期確保にある。もっとも、軌道上アセットの投資対効果（ROI）を厳密なデータサイエンスで測ることは依然として困難であり、企業の想像力に依存しているのが実情だ。",
+        "## 次に見るべきポイント",
+        "今世紀末に向けて打ち上げコストが低下し、民間宇宙ステーションが稼働を始めれば、軌道上メディアは投機的なアートディレクションから規制された商業インベントリへと移行する。マーケッターは、この領域への早期参入が本物のイノベーションの証明となるのか、それとも単なるブランドの雑音の増加に過ぎないのかを見極める必要がある。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "For a Tokyo-based marketer operating in a market defined by hyper-dense physical OOH and highly regulated digital environments, orbital advertising reads as distant science fiction. Japanese agencies like Dentsu and Hakuhodo have long mastered terrestrial urban spaces—from the neon canyons of Shinjuku to dominant train-car media networks—making orbital spend look like an unnecessary abstraction.",
+        "Yet, the underlying push toward extreme experiential environments parallels how Tokyo brands approach cutting-edge retail and metaverse activations. While JTC marketing departments will not allocate budget to satellite displays anytime soon, the aesthetic discipline required to communicate in zero-gravity or extreme altitude offers a useful lens for local teams rethinking physical space.",
+        "When domestic brands look at space-adjacent storytelling, the focus remains firmly on Earth-bound inspiration—using the narrative of exploration to sell everyday consumer goods through familiar emotional triggers. Until launch infrastructure and regulatory frameworks mature, Tokyo brands are wise to keep their feet firmly planted on the ground."
+      ],
+      "ja": [
+        "高密度な屋外広告や厳格に管理されたデジタル環境が主流の東京のマーケッターにとって、宇宙広告は遠いSFのように映る。電通や博報堂といった国内エージェンシーは、新宿の街頭ビジョンや山手線のまぐろ中刷り広告に至るまで、地上の都市空間を巧みに支配してきた。そのため、軌道上の広告投資は実感を伴わない抽象論に感じられるだろう。",
+        "しかし、この極端な体験型環境へのアプローチは、東京のブランドが最先端のポップアップストアやメタバース施策に挑む姿勢と構造的に似ている。伝統的な日本企業のマーケティング部が今すぐ衛星広告に予算を割くことはないが、極限環境でのコミュニケーションに必要な美意識は、地上の空間設計を再考する上で示唆に富む。",
+        "国内ブランドが宇宙をテーマにしたストーリーテリングに触れるとき、その目的はあくまで地球上の生活者に向けた情緒的なフックづくりにある。インフラや法整備が整うまでの間、東京のブランドは現実的なROIの土俵で勝負を続けるのが賢明である。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Orbital media is testing the limits of brand storytelling.",
+        "ja": "軌道上メディアが試すブランド表現の限界"
+      },
+      "whoForWhat": {
+        "en": "For a brand strategist evaluating extreme experiential formats and long-horizon innovation investments.",
+        "ja": "極端な体験型フォーマットや長期的なイノベーション投資を評価するブランド戦略担当者向け。"
+      },
+      "vsJapanPlay": {
+        "en": "Compared against traditional Shibuya OOH domination or transit media networks, orbital placement trades immediate reach for speculative PR narrative.",
+        "ja": "渋谷の大型ビジョンや交通広告ネットワークと比較し、軌道上広告は確実なリーチを犠牲にして投機的なPRストーリーを獲得するもの。"
+      },
+      "tokyoTake": {
+        "en": "An interesting frontier exercise, but Tokyo brands will find far higher utility in optimizing dense domestic transit inventory than funding orbital stunts.",
+        "ja": "興味深いフロンティアだが、東京のブランドにとっては宇宙スタントに投資するより、国内の緻密な交通広告網を最適化する方が実利は遥かに高い。"
+      }
+    },
+    "source": {
+      "name": "Adweek",
+      "url": "https://www.adweek.com/media/disney-names-rams-exec-jennifer-prince-to-new-commercial-partnerships-role/"
+    },
+    "sourceGuid": "https://www.adweek.com/?p=1973540",
+    "status": "published"
+  },
+  {
+    "slug": "bringing-discipline-to-vibe-coding",
+    "category": "adtech",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-10T13:47:00.000Z",
+    "readingMinutes": 5,
+    "feature": true,
+    "cover": {
+      "src": "https://martech.org/wp-content/uploads/2026/06/vibe-coding-800x425.png",
+      "tone": "#0c0c0c"
+    },
+    "title": {
+      "en": "Bringing Discipline to Vibe Coding",
+      "ja": "「なんとなく動く」開発への秩序：バイブコーディングの実務的管理"
+    },
+    "dek": {
+      "en": "An eight-phase framework attempts to tame prompt-driven software creation for marketing operations.",
+      "ja": "プロンプト駆動型開発の混沌を、8つの実務フェーズで制御する試み。"
+    },
+    "author": {
+      "en": "ADVERTISE TOKYO Editors",
+      "ja": "ADVERTISE TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "AdTech",
+        "ja": "アドテック"
+      },
+      {
+        "en": "Generative AI",
+        "ja": "生成AI"
+      },
+      {
+        "en": "Marketing Operations",
+        "ja": "マーケティングオペレーション"
+      },
+      {
+        "en": "Software Development",
+        "ja": "ソフトウェア開発"
+      }
+    ],
+    "body": {
+      "en": [
+        "As non-technical marketing teams increasingly rely on natural language prompts to spin up internal tools, custom calculators, and lightweight data dashboards, the informal practice known as vibe coding has become an operational headache. While prompt-driven generation lets copywriters and growth leads build functional utilities in minutes, it leaves behind undocumented codebases that fail security reviews and break under load. A recently proposed eight-phase software development lifecycle framework attempts to solve this exact problem by imposing traditional engineering discipline onto generative workflows.",
+        "The core tension in vibe coding stems from a mismatch between creation speed and maintenance reality. When an in-house growth marketer prompts an LLM to generate a custom attribution scraper, the time-to-prototype drops to near zero. However, when that same script requires updates following a platform API deprecation, no one on the marketing team knows how to debug the output. The new framework argues for inserting structured validation checkpoints directly into the prompt-creation loop, shifting the focus from immediate generation to long-term maintainability.",
+        "## The eight operational phases",
+        "The proposed methodology structures prompt-based development into distinct gates reminiscent of traditional software engineering. It begins with rigorous scoping and prompt specification before a single line of code is generated. Subsequent phases cover automated testing, security sanitization, and deployment validation. Rather than treating AI output as a finished product, the framework treats the language model as a junior developer whose work must pass through mandatory review gates.",
+        "This shift in posture addresses the hidden liabilities accumulating in modern marketing stacks. Marketing operations teams routinely deploy bespoke scripts for data cleansing, tag management validation, and custom reporting. When these ad-hoc tools fail, campaigns stall and customer data can be exposed. By formalizing the review process, the framework aims to eliminate shadow IT built by well-meaning growth leads.",
+        "> \"These eight phases of the software development lifecycle bring structure to vibe coding, clarify team responsibilities, and reduce risk.\"",
+        "The broader industry implication touches every enterprise attempting to democratize software creation through generative AI. While platforms promise citizen developers ultimate autonomy, the reality of enterprise tech stacks demands rigorous governance. This framework represents an early attempt to reconcile the speed of conversational coding with the unforgiving demands of production environments.",
+        "What comes next for marketing technologists is the integration of these validation gates directly into enterprise CI/CD pipelines and marketing automation platforms. As AI generation tools become standard across agency and brand tech stacks, the winners will be those who automate the oversight rather than slowing down the creative iteration."
+      ],
+      "ja": [
+        "非エンジニアのマーケティングチームが自然言語プロンプトを駆使し、社内ツールやカスタム計算機、軽量なデータダッシュボードを自作する事例が急増するにつれ、「バイブコーディング（なんとなく動くコード）」の野放し状態が実務上の深刻な課題となっている。生成AIによる迅速なプロトタイピングは業務効率を高める一方で、セキュリティ審査を通過せず、仕様変更にも耐えない属人化したコードベースを組織内に量産している。こうした背景のもと、プロンプト駆動型の開発プロセスに伝統的なエンジニアリングの秩序を持ち込む8段階のライフサイクルフレームワークが提唱された。",
+        "バイブコーディングの本質的な問題は、コード生成のスピードと保守管理の現実とのギャップにある。グロース担当者がLLM（大規模言語モデル）を用いて独自のデータ抽出スクリプトを即座に作成しても、プラットフォームのAPI仕様変更に伴うメンテナンス時に誰もデバッグできない事態が頻発する。提唱されたフレームワークは、その場しのぎの生成から持続可能な運用へと視点を切り替え、プロンプト作成のループ内に構造的な検証チェックポイントを設けることを求めている。",
+        "## 8つの実務フェーズによる管理",
+        "この手法では、コードが1行も生成される前に、厳密なスコープ定義とプロンプト仕様の策定を行う。その上で、自動テスト、セキュリティのサニタイゼーション、デプロイ検証といったプロセスを通過させる。AIの出力物を完成品として鵜呑みにするのではなく、厳格なレビューゲートを通すべきジュニアエンジニアの成果物として扱う点が特徴である。",
+        "このアプローチは、現代のマーケティングスタックの裏側で肥大化するシャドーITの抑制に直結する。マーケティングオペレーション部門は、データクレンジングやタグ管理の検証用として、しばしば場当たり的なスクリプトを稼働させている。こうしたツールが予期せず停止すれば、キャンペーン全体の遅延や顧客情報の露出を招く。レビュープロセスを形式知化することで、現場主導の開発におけるリスクを大幅に軽減する狙いがある。",
+        "> 「これら8つのソフトウェア開発ライフサイクルのフェーズは、バイブコーディングに構造をもたらし、チームの責任を明確にし、リスクを軽減する」",
+        "生成AIによる市民開発の波は、あらゆる企業組織にガバナンスの再設計を迫っている。会話型インターフェースによる開発のスピード感を損なわずに、プロダクション環境の厳格な要求をいかに満たすか。今回のフレームワークは、その過渡期における実務的な処方箋の一つといえる。",
+        "今後の焦点は、こうした検証ゲートを企業のCI/CDパイプラインやマーケティングオートメーション基盤にどう統合していくかに移る。代理店や事業会社のテックスタックでAIコード生成が標準化するにつれ、単なる制作スピードだけでなく、そのガバナンスと保守性をシステムレベルで担保できる組織が優位に立つことになる。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "Tokyo marketing organizations face a unique version of the shadow IT challenge as brands increasingly rely on boutique agencies and internal digital divisions to spin up custom campaign tools. While major agencies like Dentsu and Hakuhodo maintain rigorous internal engineering standards for client-facing deliverables, the rise of prompt-driven prototyping among brand-side marketing teams creates a hidden maintenance debt that domestic IT departments are often unequipped to absorb.",
+        "Japanese enterprise environments, historically cautious about unstructured code and third-party API integrations due to strict compliance and personal information protection laws, will find pure vibe coding difficult to adopt without substantial internal guardrails. When a brand manager in Shiodome deploys an LLM-generated scraping tool for competitor analysis, the risk of data leakage or regulatory non-compliance quickly eclipses the initial time savings.",
+        "This framework offers a useful sanity check for Tokyo digital marketers who are currently experimenting with generative coding for ad-hoc campaign micro-sites and analytics wrappers. Rather than treating AI-generated code as a disposable shortcut, local teams should establish lightweight internal review gates modeled on traditional engineering practices before deploying anything connected to live consumer data or production media spends."
+      ],
+      "ja": [
+        "国内の事業会社や代理店において、キャンペーン用の特設ツールや分析ダッシュボードの構築をLLMに依存する動きが広がる中、東京のマーケティング現場でもシャドーITの管理は急務となっている。電通や博報堂といった大手エージェンシーは厳格なクライアントワーク用の開発基準を持つものの、事業会社側のマーケティング部隊が単発で構築するプロンプトベースのツール群は、社内IT部門の管理外でブラックボックス化しやすい。",
+        "個人情報保護法をはじめとする国内の厳格なコンプライアンス環境を考慮すると、構造化されていないコードや検証不足のAPI連携をそのまま本番環境に投入することはリスクが大きすぎる。汐留や赤坂のマーケティングチームが競合調査やデータ収集のためにLLMで作ったスクリプトを安易に稼働させれば、わずかな効率化の裏でセキュリティ上の脆弱性を抱え込む結果になりかねない。",
+        "今回のフレームワークは、アドホックなキャンペーンツールや分析ラッパーの開発を進める日本のマーケターにとって、実用的なブレーキとアクセルの調整弁となる。AIによるコード生成を使い捨てるのではなく、実務的なレビュープロセスを自チーム内に小さく組み込むことが、現場の生産性を落とさずにリスクを防ぐ現実的なアプローチとなる。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Engineering discipline for prompt-driven marketing tools",
+        "ja": "プロンプト駆動型ツールに必要なエンジニアリングの秩序"
+      },
+      "whoForWhat": {
+        "en": "For a Tokyo-based marketing operations manager evaluating AI-generated campaign tools who needs to balance prototyping speed with enterprise security.",
+        "ja": "AI生成ツールを活用するマーケティング運用責任者が、試作スピードと企業のセキュリティ基準を両立させるための一冊。"
+      },
+      "vsJapanPlay": {
+        "en": "Competes with ad-hoc internal development in domestic agencies, offering a structured alternative to unvetted scripts built by non-technical marketing teams.",
+        "ja": "国内代理店や事業会社で横行する、非エンジニアによる無秩序なスクリプト開発に対する構造的な対抗軸となる。"
+      },
+      "tokyoTake": {
+        "en": "Treat vibe-coded marketing tools with the same compliance rigor applied to traditional software; do not let prompt speed bypass enterprise data governance.",
+        "ja": "バイブコーディングによるツールも従来のソフトウェアと同等の規律で扱い、プロンプトの速さをガバナンスの免罪符にしてはならない。"
+      }
+    },
+    "source": {
+      "name": "MarTech.org",
+      "url": "https://martech.org/how-to-bring-discipline-to-vibe-coding/"
+    },
+    "sourceGuid": "https://martech.org/?p=415066",
+    "status": "published"
+  },
+  {
+    "slug": "beyond-the-pop-up-brands-discover-experiential-is-just-top-of-funnel-rent",
+    "category": "media",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-11T05:01:00.000Z",
+    "readingMinutes": 5,
+    "feature": true,
+    "cover": {
+      "src": "https://digiday.com/wp-content/uploads/sites/3/2025/11/google-ai-deal-digiday.jpg",
+      "tone": "#0c0c0c"
+    },
+    "title": {
+      "en": "Beyond the pop-up: Brands discover experiential is just top-of-funnel rent",
+      "ja": "体験型プロモーションの限界：ポップアップの賑わいはロイヤルティに繋がらない"
+    },
+    "dek": {
+      "en": "As physical activations crowd urban centers, media planners are asking what happens when the crowd goes home and the performance ledger opens.",
+      "ja": "リアルイベントへの投資が過熱する中、メディアプランナーたちはイベント終了後の数字の回収方法に頭を悩ませている。"
+    },
+    "author": {
+      "en": "ADVERTISE TOKYO Editors",
+      "ja": "ADVERTISE TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO / NEW YORK",
+      "ja": "東京・ニューヨーク"
+    },
+    "tags": [
+      {
+        "en": "Experiential Marketing",
+        "ja": "体験型マーケティング"
+      },
+      {
+        "en": "Attribution",
+        "ja": "アトリビューション"
+      },
+      {
+        "en": "Media Planning",
+        "ja": "メディアプランニング"
+      }
+    ],
+    "body": {
+      "en": [
+        "Experiential marketing has quietly mutated from a brand-building exercise into an expensive urban landlord subsidy. Brands across consumer categories are pouring capital into physical activations, immersive pop-ups, and IRL brand worlds designed for social sharing, treating the physical realm as the ultimate top-of-funnel megaphone.",
+        "The operational trap, however, lies in measurement. While attendance figures and user-generated content volumes make for tidy end-of-quarter slide decks, performance marketers are finding it increasingly difficult to tie physical foot traffic back to incremental sales lift or sustained lifetime value.",
+        "## The conversion bottleneck",
+        "Throwing a temporary party in a high-rent district is structurally simple; capturing persistent first-party data from the attendees is where the strategy breaks down. Most experiential setups rely on friction-heavy registration flows or passive social impressions that offer zero visibility into downstream purchase behavior.",
+        "> \"Throwing the IRL party is gulped up as a brand win, but the attribution ledger remains completely blank.\" — Industry observation",
+        "Without a direct mechanism to bridge the physical space into a digital customer data platform, brands are effectively renting temporary attention without building an enduring asset. The collateral damage is often a misallocation of media mix modeling budgets, pulling funds away from channels with verifiable closed-loop attribution.",
+        "## What needs to change",
+        "Media planners working on upcoming quarterly allocations must demand tighter integration between physical builds and immediate digital capture. Experiential briefs can no longer be judged solely on aesthetic execution or earned media value; they require explicit mechanics for identifier capture and cross-channel retargeting.",
+        "As urban real estate costs climb and consumer skepticism toward fleeting marketing stunts deepens, the era of unmeasured experiential spend is closing. Brands that continue to fund pop-ups purely for the visual spectacle will find themselves with empty conversion funnels and difficult budget conversations with finance teams."
+      ],
+      "ja": [
+        "体験型マーケティングは、ブランド構築の手段から高額な都市型不動産の家賃補助へと変質しつつある。消費財ブランドは、SNSでの拡散を狙った没入型ポップアップやリアルなブランド空間への投資を急増させており、物理空間を究極の認知獲得メディアとして扱っている。",
+        "しかし、最大の罠は効果測定にある。来場者数やUGC（ユーザー生成コンテンツ）の総量は四半期の報告資料を華やかに彩るものの、パフォーマンスマーケターたちは実店舗への来訪が売上の純増やLTV（顧客生涯価値）の向上にどう寄与したかを証明することに苦慮している。",
+        "## コンバージョンのボトルネック",
+        "高家賃エリアで一時的なイベントを開催することは構造的に容易だが、参加者から継続的なファーストパーティデータを取得することは極めて困難だ。多くの体験型スペースは、登録のハードルが高いフローや、下流の購買行動を可視化しない受動的なインプレッションに依存している。",
+        "> 「リアルなイベントの成功はブランドの勝利として持て囃されるが、アトリビューションの台帳は白紙のままだ」—— 業界の現状分析",
+        "物理空間とデジタル上のCDP（顧客データ基盤）を接続する直接的な仕組みがなければ、ブランドは永続的な資産を築くことなく、一時的な注意力を買い続けているに等しい。その結果、MMM（マーケティング・ミックス・モデリング）の予算が歪められ、閉ループのアトリビューションが検証可能なチャネルから資金が奪われている。",
+        "## 次に求められるアプローチ",
+        "今後の四半期予算を策定するメディアプランナーは、物理的な制作物とデジタルデータ取得の統合を強く求めていく必要がある。体験型の企画書は、ビジュアルの完成度やアーンドメディアの換算値だけで評価されるべきではなく、識別子の獲得やクロスチャネルのリターゲティング設計を伴うべきだ。",
+        "都市部の不動産コストが高騰し、一過性のマーケティングスタントに対する消費者の目が厳しくなる中、計測不能な体験型予算の時代は終わりを迎えつつある。視覚的な演出だけに依存するブランドは、コンバージョンファネルの欠落と、財務部門からの厳しい追及に直面することになる。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "In Tokyo’s dense retail landscape—from Shibuya to Omotesando—pop-up culture is a baseline expectation rather than a novel strategy, making unmeasured experiential spend an even more acute financial drain for local brands.",
+        "Japanese consumer goods brands often treat real estate activations as aesthetic obligations to trade partners rather than performance channels, routinely bypassing rigorous digital capture.",
+        "While agencies like CyberAgent and Dentsu increasingly package OOH with social listening, the fundamental gap between foot traffic and closed-loop EC attribution remains largely unresolved in the domestic market.",
+        "Marketers should audit their next major pop-up brief to ensure every square meter of physical footprint directly feeds a LINE official account or a first-party data capture mechanism, rather than just funding a temporary photo backdrop."
+      ],
+      "ja": [
+        "渋谷や表参道といった高密度な小売環境を持つ東京において、ポップアップ文化は斬新な戦略というより既定路線であり、測定不能な体験型への投資は国内ブランドにとって深刻な財務的負担となっている。",
+        "日本の消費財ブランドは、リアルな空間演出をパフォーマンスチャネルとしてではなく、流通や代理店に対する見た目の義務として捉えがちであり、厳格なデータ取得がおろそかにされやすい。",
+        "電通や博報堂、サイバーエージェントなどがOOHとSNSの連動施策をパッケージ化しているものの、来街者データとECでの購買を直接結びつける閉ループの構築は、国内市場においても依然として道半ばだ。",
+        "東京のマーケターは、次の大型ポップアップの企画において、単なるフォトスポットの提供ではなく、その物理的接点がLINE公式アカウントやファーストパーティデータの獲得にどう直結しているかを厳しく精査すべきである。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Experiential marketing needs measurable digital capture",
+        "ja": "体験型プロモーションにデジタル計測の義務化を"
+      },
+      "whoForWhat": {
+        "en": "For a Tokyo brand manager planning a Q3 physical activation who needs to justify experiential spend to the finance team.",
+        "ja": "第3四半期のリアルイベントを控え、財務部門へ投資対効果の説明を迫られているブランドマネージャー向け。"
+      },
+      "vsJapanPlay": {
+        "en": "Competes with standard Dentsu/Hakuhodo OOH packages and Shibuya pop-up builds by demanding hard digital conversion tracking.",
+        "ja": "電通や博報堂による従来のOOHやポップアップ案件に対し、厳格なデジタルコンバージョン追跡を求めるもの。"
+      },
+      "tokyoTake": {
+        "en": "Stop funding unmeasured Shibuya pop-ups and tie every square meter of physical footprint directly to a LINE capture mechanic.",
+        "ja": "渋谷のポップアップの単なるお祭り騒ぎから脱却し、物理スペースのすべてをLINEなどのデータ取得基盤に直結させよ。"
+      }
+    },
+    "source": {
+      "name": "Digiday",
+      "url": "https://digiday.com/marketing/future-of-marketing-briefing-throwing-the-irl-party-is-the-easy-part-for-brands-now/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss"
+    },
+    "sourceGuid": "https://digiday.com/?p=617992",
+    "status": "published"
+  },
+  {
+    "slug": "tiktok-shop-passes-the-billion-dollar-threshold-in-us-holiday-commerce",
+    "category": "media",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-10T18:13:00.000Z",
+    "readingMinutes": 5,
+    "feature": false,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
+    },
+    "title": {
+      "en": "TikTok Shop Passes the Billion-Dollar Threshold in US Holiday Commerce",
+      "ja": "TikTok Shop、米国のホリデー商戦で流通総額10億ドルを突破"
+    },
+    "dek": {
+      "en": "A billion-dollar Black Friday performance confirms TikTok's pivot from top-of-funnel entertainment to direct checkout, pulling major heritage brands onto the grid.",
+      "ja": "ブラックフライデー期間の取引額が10億ドルに到達。エンタメ主体からダイレクトECへの移行が確立され、伝統的ブランドの参入も相次ぐ。"
+    },
+    "author": {
+      "en": "ADVERTISE TOKYO Editors",
+      "ja": "ADVERTISE TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO / NEW YORK",
+      "ja": "東京・ニューヨーク発"
+    },
+    "tags": [
+      {
+        "en": "TikTok Shop",
+        "ja": "TikTok Shop"
+      },
+      {
+        "en": "Social Commerce",
+        "ja": "ソーシャルコマース"
+      },
+      {
+        "en": "Creator Economy",
+        "ja": "クリエイターエコノミー"
+      },
+      {
+        "en": "Retail Media",
+        "ja": "リテールメディア"
+      }
+    ],
+    "body": {
+      "en": [
+        "TikTok announced that creators drove over one billion dollars in gross merchandise sales during its Black Friday and Cyber Monday shopping event, signaling a major structural shift in how holiday retail budgets are deployed on social platforms.",
+        "The platform's push into native commerce has moved well past experimental brand activations. Major legacy names and specialty retailers—including Sephora, Birkenstock, and Stanley 1913—participated in this year's push, utilizing in-feed video shopping and live-stream commerce during peak US shopping windows.",
+        "This shift re-architects how brand marketers evaluate the final conversion funnel. Rather than treating social channels purely for upper-funnel awareness before driving traffic back to a legacy e-commerce site, brands are embedding checkouts directly inside short-form video feeds.",
+        "> Multiple new brands and retailers have flocked to the app this year, including Sephora, Birkenstock and Stanley 1913.",
+        "The implications for digital media buyers center on creator compensation models and attribution metrics. Creators are no longer just talent fee line items; they function as decentralized storefronts with direct performance incentives tied to real-time sales data.",
+        "For global brand teams, the data confirms that social platforms are functioning as full-fledged retail media networks. Performance marketing budgets are increasingly bypassing traditional search and display to chase native, creator-led transactional loops.",
+        "The core open question remains whether this transactional momentum can sustain itself outside of heavily discounted seasonal windows, or if it requires perpetual promotional subsidization to maintain high conversion velocities."
+      ],
+      "ja": [
+        "TikTokは、ブラックフライデーおよびサイバーマンデーの商戦期間中、クリエイター経由の流通総額（GMV）が10億ドルを突破したと発表した。ソーシャルメディア上におけるホリデー商戦の予算配分に構造的な変化が起きていることを示している。",
+        "同プラットフォームのネイティブコマースへの本格参入は、もはや実験的なブランド施策の域を超えている。セフォラ（Sephora）、ビルケンシュトック（Birkenstock）、スタンレー（Stanley 1913）といった伝統的ブランドや大手小売が今年のキャンペーンに参加し、インフィード動画やライブ配信を通じた即時購買機能を活用した。",
+        "この動きは、ブランドマーケターがコンバージョンファネルを再構築する契機となっている。従来の「認知獲得はソーシャル、送客と購買は自社EC」という導線から、短-form動画のなかに直接決済を組み込むモデルへとシフトが進んでいる。",
+        "> Multiple new brands and retailers have flocked to the app this year, including Sephora, Birkenstock and Stanley 1913.",
+        "デジタルメディアバイヤーにとっての含意は、クリエイターへの報酬体系とアトリビューション（効果測定）の変革にある。クリエイターは単なるタレントではなく、リアルタイムの売上データに直結した分散型ストアフロントとして機能している。",
+        "グローバルブランドの視点では、ソーシャルプラットフォームが有力なリテールメディアネットワーク（RMN）として機能し始めていることが裏付けられた。パフォーマンスマーケティングの予算は、従来の検索やディスプレイ広告から、クリエイター起因のネイティブな購買ループへとシフトしつつある。",
+        "今後の最大の焦点は、この大規模な購買モメンタムが大幅な値引きを伴うホリデーシーズン以外でも持続可能なのか、それとも高いコンバージョンを維持するためにつねにプロモーション補助金を必要とするモデルなのかという点にある。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "For Tokyo-based brand managers and digital planners, the billion-dollar TikTok Shop milestone highlights a structural gap in the Japanese market. While social video consumption in Japan is exceptionally high, native in-app checkout infrastructure remains fragmented compared to the US or Southeast Asian markets.",
+        "Domestic consumers show high affinity for discovery-driven commerce via platforms like Instagram, LINE, and TikTok, but the final transaction is still routinely routed to external web stores or major marketplaces like Rakuten and Amazon Japan, rather than completed natively within the social feed.",
+        "Furthermore, Japanese regulatory frameworks around creator disclosures, prize promotions, and e-commerce consumer protection laws mean that duplicating aggressive live-commerce sales drives requires careful legal navigation.",
+        "For Tokyo media teams, the immediate takeaway is not to replicate US TikTok Shop strategies directly this quarter, but to audit how creator partnerships are evaluated—shifting away from pure reach metrics toward micro-conversion tracking across existing domestic social touchpoints."
+      ],
+      "ja": [
+        "東京のブランドマネージャーやデジタルプランナーにとって、TikTok Shopの米市場における巨額の流通実績は、国内市場との構造的なギャップを浮き彫りにするものである。日本国内でもソーシャル動画の視聴時間は非常に長いものの、アプリ内で完結するネイティブな決済インフラは、米国や東南アジア市場に比べてまだ限定的である。",
+        "日本の生活者はInstagramやLINE、TikTokなどを起点とした情報収集に慣れているものの、最終的な決済は外部の自社ECや楽天市場、Amazon Japanといった既存のプラットフォームに遷移するケースが主流であり、ソーシャルフィード内で閉じた購買体験はまだ定着途上にある。",
+        "さらに、日本市場においては景品表示法や特定商取引法に関する厳格な規制、さらにはクリエイターによるタイアップ表示のガイドラインが存在するため、米国のような爆発的なライブコマース施策をそのまま持ち込むことは法務・コンプライアンス上の慎重な調整を要する。",
+        "東京のメディアチームが今四半期に取るべきアプローチは、米国の手法をそのまま模倣することではなく、国内の主要プラットフォーム（LINEヤフー、TikTok、Instagramなど）におけるクリエイター協業の効果測定を見直し、従来のリーチ指標からミクロコンバージョンを重視した評価軸へと移行することにある。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "TikTok Shop passes $1B in US holiday sales",
+        "ja": "TikTok Shop、米国で流通10億ドル突破"
+      },
+      "whoForWhat": {
+        "en": "For a Tokyo-based brand strategist reviewing Q4 social commerce budgets and performance metrics against global platform shifts.",
+        "ja": "Q4のソーシャルコマース予算とグローバルプラットフォームの動向を検証する東京のブランド戦略担当者向け。"
+      },
+      "vsJapanPlay": {
+        "en": "Competes with LINE Ads and domestic social commerce tests; differs through fully integrated native in-app checkout rather than external web routing.",
+        "ja": "LINE広告や国内のソーシャルコマース実証実験に競合するが、外部Webへの遷移ではなくアプリ内完全完結の決済インフラである点が異なる。"
+      },
+      "tokyoTake": {
+        "en": "Japan's social commerce relies heavily on external web routing and marketplace ecosystems, meaning US-style in-app checkout models require careful adaptation to local consumer habits and compliance standards.",
+        "ja": "日本のソーシャルコマースは外部のWebやモールに依存しており、米国のアプリ内完結型モデルをそのまま持ち込むには、国内の購買習慣や法規制への慎重な適合が必要となる。"
+      }
+    },
+    "source": {
+      "name": "Marketing Dive",
+      "url": "https://www.marketingdive.com/news/creators-drive-1b-in-sales-on-tiktok-shop-during-black-friday-campaign/876953/"
+    },
+    "sourceGuid": "https://www.marketingdive.com/news/creators-drive-1b-in-sales-on-tiktok-shop-during-black-friday-campaign/876953/",
+    "status": "published"
+  },
+  {
+    "slug": "when-creative-awards-judge-a-world-that-no-longer-exists",
+    "category": "creative",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-10T18:18:00.000Z",
+    "readingMinutes": 5,
+    "feature": false,
+    "cover": {
+      "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Confident-Editorial-Portrait-on-Cream.png?w=600&h=315&crop=1",
+      "tone": "#0c0c0c"
+    },
+    "title": {
+      "en": "When Creative Awards Judge a World That No Longer Exists",
+      "ja": "クリエイティブ賞が審査している「すでに存在しない世界」"
+    },
+    "dek": {
+      "en": "Global creative festivals continue to reward campaigns built for linear attention spans, missing the structural shift in how audiences actually filter commercial noise.",
+      "ja": "世界のクリエイティブフェスティバルはリニアな注意力を前提としたキャンペーンを評価し続け、生活者の情報選別における構造的変化を見落としている。"
+    },
+    "author": {
+      "en": "ADVERTISE TOKYO Editors",
+      "ja": "ADVERTISE TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Creative",
+        "ja": "クリエイティブ"
+      },
+      {
+        "en": "Adtech",
+        "ja": "アドテック"
+      },
+      {
+        "en": "Media",
+        "ja": "メディア"
+      }
+    ],
+    "body": {
+      "en": [
+        "As another award season unfolds, the disconnect between jury rooms and media reality grows sharper. Major creative platforms continue to honor elaborate brand stunts and high-production films that demand sustained attention, long after audiences have perfected the art of the three-second scroll.",
+        "The underlying issue is not a lack of craft. It is an industry-wide reluctance to redesign the metrics of success for environments where programmatic fragmentation and algorithmic curation rule the screen.",
+        "## The Craft of the Skip",
+        "Modern creative output increasingly relies on legacy formulas: narrative arcs that take thirty seconds to resolve, emotional hooks that require a quiet room, and visual metaphors designed for a cinema screen rather than a cracked smartphone glass on a crowded Yamanote Line.",
+        "> \"We are building monuments to attention spans that expired five years ago.\"",
+        "Agencies pitch these ambitious concepts because trophies still drive holding company revenues and talent retention, even if brand managers privately admit the work moves zero product units.",
+        "## What Comes Next",
+        "Until creative directors start treating the first frame as the entire canvas, award shows will remain an echo chamber of self-congratulatory production values rather than a barometer of effective modern communication.",
+        "For working marketers, the immediate task is ignoring the festival annuals and building assets that survive the silent, impatient swipe of a thumb."
+      ],
+      "ja": [
+        "新たな賞レースの季節を迎えるたび、審査員席と実際のメディア環境との乖離が鮮明になっている。主要なクリエイティブプラットフォームは、生活者がすでに「3秒スキップ」を習得した世界線において、依然として長尺の注意力を要求する大掛かりなブランドスタントや高品質な映像を称え続けている。",
+        "問題の本質はクラフトマンシップの欠如ではない。プログラマティックな断片化とアルゴリズムによるキュレーションが画面を支配する現代において、成功の定義をアップデートしようとしない業界の惰性にある。",
+        "## 「スキップされる前提」で作る技術",
+        "現代のクリエイティブは、いまだに古い公式に依存している。解決までに30秒かかるナラティブアーク、静かな部屋を前提としたエモーショナルなフック、そして混雑した山手線の車内で割れたスマートフォンのガラス越しに見ることを想定していないビジュアル表現である。",
+        "> 「私たちは5年前に消滅した注意力のための記念碑を作り続けている」",
+        "代理店がこうした野心的な企画を提案し続けるのは、たとえブランドマネージャーが「商品が1個も売れない」と内心認めていようとも、トロフィーが持株会社の収益や優秀な人材の獲得に直結しているからだ。",
+        "## 次に何を見るべきか",
+        "クリエイティブディレクターが「最初の1フレーム」をキャンバスのすべてとして扱い始めるまで、広告賞は現代の有効なコミュニケーションの測光器ではなく、自己満足的なプロダクション価値のエコーチェンバーであり続けるだろう。",
+        "現場のマーケターにとって急務なのは、賞の年鑑を脇に置き、親指による無言のスクロールに耐え抜くアセットを自らの手で再構築することである。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "In Tokyo's hyper-dense media ecosystem, where a commuter's gaze is split between digital signage, LINE notifications, and train window reflections, the western festival obsession with cinematic narrative feels particularly out of touch.",
+        "Japanese agencies like Dentsu and Hakuhodo have long mastered the art of the micro-moment — thirty-second TVCMs condensed into punchy 15-second spots or transit OOH that registers in a single glance at Shinjuku Station.",
+        "The real lesson for a Tokyo brand manager is not to chase global metals, but to examine how local consumers actually process information through highly contextual, platform-native formats on platforms like LINE, TVer, and X.",
+        "If your Q4 campaign requires a quiet room and undivided attention to land its emotional punch, it is already dead on arrival in the Japanese market."
+      ],
+      "ja": [
+        "デジタルサイネージとLINEの通知、そして窓外の景色が入り混じる東京の過密なメディア環境において、欧米の広告賞が溺愛する映画的なナラティブは現実乖離が甚だしい。",
+        "電通や博報堂が培ってきた秒単位の微細な文脈処理や、新宿駅のコンコースで一瞬視線を奪うOOHの設計手法こそが、現代の生活者との距離感を正しく測っている。",
+        "東京のブランドマネージャーが学ぶべきは、海外の賞の金属色を追うことではなく、LINEやTVer、Xといった国内プラットフォーム上で生活者がどのように情報を咀嚼しているかの再確認である。",
+        "もしあなたのQ4キャンペーンが「静かな部屋での鑑賞」を前提としているなら、それは日本の生活者の前では最初から存在しないも同然である。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Creative festivals reward yesterday's attention spans.",
+        "ja": "広告賞が称えるのは過去の注意力である。"
+      },
+      "whoForWhat": {
+        "en": "For a Tokyo-based brand manager reviewing Q4 creative assets who needs to justify cutting high-production TV concepts in favor of platform-native micro-formats.",
+        "ja": "Q4のクリエイティブアセットを見直し、高額なTVCM案を削ってプラットフォームネイティブな短尺フォーマットへ予算を移行させたい日本のブランドマネージャー向け。"
+      },
+      "vsJapanPlay": {
+        "en": "Compares against the standard Dentsu / Hakuhodo TVCM-first production pipeline, arguing that local agencies must pivot faster from cinematic craft to thumb-stopping utility.",
+        "ja": "電通や博報堂の伝統的な「TVCM起点」の制作フローに対峙し、映画的なクラフトから親指を止めるユーティリティへのシフトを急ぐべきだと説く。"
+      },
+      "tokyoTake": {
+        "en": "Tokyo's commuting environment and dense OOH networks make long-form cinematic storytelling a poor investment for most brands; local marketers should prioritize instant legibility over award-seeking production values.",
+        "ja": "通勤環境と高密度なOOHが共存する東京では、長尺のシネマティック表現は投資対効果が見合わない。賞狙いのプロダクション価値よりも一目で伝わる視認性を優先すべきだ。"
+      }
+    },
+    "source": {
+      "name": "Adweek",
+      "url": "https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/"
+    },
+    "sourceGuid": "https://www.adweek.com/?p=1973509",
+    "status": "published"
+  },
+  {
+    "slug": "the-incrementality-trap",
+    "category": "adtech",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-10T13:16:00.000Z",
+    "readingMinutes": 5,
+    "feature": false,
+    "cover": {
+      "src": "https://martech.org/wp-content/uploads/2026/09/martech-measurement-800x450.png",
+      "tone": "#0c0c0c"
+    },
+    "title": {
+      "en": "The Incrementality Trap",
+      "ja": "インクリメンタリティーの罠"
+    },
+    "dek": {
+      "en": "Why short-term measurement discipline is quietly starving long-term brand equity in modern marketing budgets.",
+      "ja": "短期的な測定精度の追求が、長期的ブランド価値をいかに静かに削り取っているか。"
+    },
+    "author": {
+      "en": "ADVERTISE TOKYO Editors",
+      "ja": "ADVERTISE TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Measurement",
+        "ja": "効果測定"
+      },
+      {
+        "en": "Attribution",
+        "ja": "アトリビューション"
+      },
+      {
+        "en": "Brand Strategy",
+        "ja": "ブランド戦略"
+      },
+      {
+        "en": "Media Planning",
+        "ja": "メディアプランニング"
+      }
+    ],
+    "body": {
+      "en": [
+        "Modern digital marketing has become dangerously obsessed with proving that every single dollar directly caused a sale. For years, performance marketers have treated incrementality testing as the ultimate arbiter of media efficiency, filtering out waste and doubling down on what moves the conversion needle this week.",
+        "The flaw in this hyper-rational approach is simple. By rewarding only the touchpoints that trigger immediate, measurable transactional behavior, brands systematically starve the upper funnel of oxygen. Media planners end up optimizing for conversions that would have likely happened anyway, while ignoring the ambient brand-building that creates baseline demand.",
+        "## The measurement paradox",
+        "When attribution tools become too narrow, they stop measuring market growth and start measuring capture efficiency. Algorithms trained on short-term incrementality naturally gravitate toward retargeting, search capture, and lower-funnel discounts. These tactics look exceptional on a quarterly attribution dashboard because they scoop up existing intent rather than generating new desire.",
+        "> Better measurement can still lead to bad marketing decisions.",
+        "This creates a dangerous divergence between statistical proof and business reality. A campaign can show flawless incremental lift over a thirty-day test window while simultaneously eroding the broader pricing power and distinctiveness of the brand over three years. CFOs love the clean numbers; brand managers inherit the hollowed-out equity.",
+        "For a Tokyo-based marketer at a traditional Japanese manufacturer or a domestic consumer brand, this debate hits uncomfortably close to home. JTC marketing departments have spent the last five years being pushed by management consultants and internal finance teams to justify every TVCM and transit ad through direct digital response mechanisms.",
+        "Unlike US direct-to-consumer brands that live and die by Facebook CPA, Japanese brand strategy has historically relied on long-term ambient awareness—what local agency veterans call空気感 (air/atmosphere) and 露出 (exposure). Forcing these campaigns into rigid incrementality frameworks usually kills them before they can build cultural resonance.",
+        "If your agency or media vendor presents a new MMM (Media Mix Modeling) or incrementality suite this quarter, do not accept the dashboard at face value. Ask what long-term demand drivers are being filtered out by the algorithm's short-term optimization horizon."
+      ],
+      "ja": [
+        "現代のデジタルマーケティングは、すべての予算が直接売上を生んだことを証明する過剰な検証に囚われている。パフォーマンスマーケターは何年もの間、インクリメンタリティー（増分効果）テストをメディア効率の最高裁判所と見なし、無駄を削ぎ落として今週のコンバージョンを押し上げる施策に固執してきた。",
+        "この超合理的なアプローチの欠陥は明白である。即時的で測定可能な購買行動を引き起こすタッチポイントだけを評価することで、ブランドはファネルの上層部への投資を体系的に干上がらせている。結果として、メディアプランナーは「本来なら自然発生していたはずのコンバージョン」を効率よく回収することに終始し、ベースラインの需要を生むブランド構築を軽視するようになる。",
+        "## 測定のパラドックスがもたらすもの",
+        "アトリビューションツールが狭小化すると、市場全体の成長ではなく、既存需要の獲得効率ばかりを測るようになる。短期的なインクリメンタリティー学習に最適化されたアルゴリズムは、リターゲティングや指名検索、下層ファネルでの値引き施策に自然と引き寄せられる。これらは短期のダッシュボードでは優秀に見えるが、それは新たな欲望を喚起しているのではなく、既存の意図を刈り取っているに過ぎない。",
+        "> 「より良い測定が、必ずしも優れたマーケティング判断につながるとは限らない。」",
+        "この状態は、統計上の証明とビジネスの現実との間に危険な乖離を生む。30日間のテスト期間では完璧な増分リフトを示しながら、3年スパンではブランドの価格決定力や独自性を静かに摩耗させていく。CFOはきれいな数字を好み、ブランドマネージャーは中身の抜けた資産を引き継ぐことになる。",
+        "国内の伝統的企業（JTC）や国内消費財メーカーで働く日本のマーケターにとって、この議論は決して他人事ではない。直近の数年間、経営企画や財務部門からのプレッシャーによって、すべてのテレビCMや交通広告に対してデジタル直結型の説明責任が求められてきた。",
+        "MetaのCPAや米国D2Cのプレイブックをそのまま持ち込みたがる風潮があるが、日本の市場文脈では、長期的な空気感の醸成や地道な露出がブランドの命綱である。これを短期的インクリメンタリティーの枠組みだけで評価しようとすれば、文化的共鳴を生む前に予算が削られるだけである。",
+        "今四半期、代理店やベンダーから新しいMMM（マーケティング・ミックス・モデリング）や増分分析ツールを提案されたときは、ダッシュボードの数字をうのみにしてはならない。そのアルゴリズムの最適化ホライズンが、本来不可欠であるはずの長期的な需要ドライバーを切り捨てていないか確認する必要がある。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "In Tokyo agency boardrooms, the obsession with incrementality has manifested as an over-reliance on last-touch digital metrics while TVer and linear TV budgets remain difficult to defend in pure performance terms. Dentsu and Hakuhodo account teams frequently spend half their quarterly planning meetings trying to retrofit brand-awareness campaigns into performance-style attribution models that were built for US programmatic buyers.",
+        "Japanese consumer behaviour—heavily reliant on contextual trust, retail proximity, and long-term brand equity built through decades of consistent OOH and TV presence—breaks easily under the weight of strict US-style incrementality testing. When a brand manager tries to prove short-term lift on a convenience store product using a standard digital incrementality split, they often discover that the real driver was the physical distribution footprint rather than the targeted impression.",
+        "For marketers operating in Japan, the takeaway is clear. Use MMM to understand macro budget allocation across TV, digital, and retail media, but do not let programmatic vendors use incrementality dashboards as an excuse to defund upper-funnel mass reach on TVer, train station posters, or major terrestrial broadcasts."
+      ],
+      "ja": [
+        "日本の広告会社や事業会社のマーケティング部では、インクリメンタリティーへの過剰な傾倒が、TVerや地上波テレビ予算の社内説明の難しさを生んでいる。電通や博報堂の営業チームは、米国発のプログラマティック基準で作られたアトリビューションモデルに、国内のブランド認知施策を無理やり適合させる作業に毎四半期追われている。",
+        "日本の消費者行動は、コンテキストへの信頼、実店舗の近接性、そして長年のOOHやテレビ露出によって培われたブランド資産に強く依存している。これを米国流の厳格なインクリメンタリティー検証にかけようとすると、実態を見誤る。CVS（コンビニエンスストア）で売れる商品の真のドライバーが、デジタル広告ではなく物理的な配荷網や店頭露出であったケースは枚挙に暇がない。",
+        "日本市場で動くマーケターへの実務的な提言はこうだ。テレビ、デジタル、リテールメディア全体の巨視的な予算配分を把握するためにMMMを活用すべきだが、プログラマティックベンダーの出す増分ダッシュボードを根拠に、TVerや交通広告、マスメディアによるアッパーファネルの予算を安易に削ってはならない。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Short-term incrementality metrics are quietly starving long-term brand equity.",
+        "ja": "短期的な増分効果の偏重が、長期的なブランド資産を削り取る。"
+      },
+      "whoForWhat": {
+        "en": "For a Tokyo-based brand manager or media planner evaluating Q4 performance dashboards and defending upper-funnel budgets against short-term ROI pressure.",
+        "ja": "短期ROIのプレッシャーに直面し、四半期ダッシュボードとアッパーファネル予算のバランスに悩む日本のブランドマネージャーおよびメディアプランナー向け。"
+      },
+      "vsJapanPlay": {
+        "en": "Unlike standard Dentsu or Hakuhodo post-campaign brand lift surveys, this critiques the global obsession with programmatic incrementality over ambient brand equity.",
+        "ja": "電通や博報堂の従来のブランドリフト調査とは異なり、プログラマティックな増分効果の過信がもたらす弊害を指摘している点が異なる。"
+      },
+      "tokyoTake": {
+        "en": "Stop letting US programmatic attribution models force you to defund the upper-funnel mass reach that actually drives Japanese consumer trust.",
+        "ja": "米国流のアトリビューションモデルに引きずられ、日本市場の信頼の源泉であるアッパーファネルのマスリーチを自ら削るべきではない。"
+      }
+    },
+    "source": {
+      "name": "MarTech.org",
+      "url": "https://martech.org/the-ad-industry-is-selling-incrementality-short/"
+    },
+    "sourceGuid": "https://martech.org/?p=415076",
+    "status": "published"
+  },
+  {
     "slug": "creative-trade-dispatch-decoding-the-latest-global-campaign-craft",
     "category": "creative",
     "issue": "Vol. 07",
@@ -7703,618 +8327,6 @@
       "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/"
     },
     "sourceGuid": "https://martech.org/?p=399992",
-    "status": "published"
-  },
-  {
-    "slug": "gta-6-anticipation-builds-a-creator-media-complex",
-    "category": "media",
-    "issue": "Vol. 06",
-    "publishedAt": "2026-11-26T05:01:00.000Z",
-    "readingMinutes": 6,
-    "feature": true,
-    "cover": {
-      "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/GTA_MR_5.jpg",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "GTA 6 Anticipation Builds a Creator Media Complex",
-      "ja": "GTA 6の期待が創出するクリエイター主導のメディア複合体"
-    },
-    "dek": {
-      "en": "The immense anticipation for Grand Theft Auto 6 has spawned a vast, monetized creator ecosystem, demonstrating how major IP can generate media value years before launch.",
-      "ja": "GTA 6への巨大な期待が、広範な収益化されたクリエイターエコシステムを生み出し、主要IPが発売の数年前からメディア価値を創出する方法を示している。"
-    },
-    "author": {
-      "en": "ADVERTISE TOKYO Editors",
-      "ja": "ADVERTISE TOKYO 編集部"
-    },
-    "location": {
-      "en": "November 26, 2026",
-      "ja": "2026年11月26日"
-    },
-    "tags": [
-      {
-        "en": "Creator Economy",
-        "ja": "クリエイターエコノミー"
-      },
-      {
-        "en": "Influencer Marketing",
-        "ja": "インフルエンサーマーケティング"
-      },
-      {
-        "en": "Gaming",
-        "ja": "ゲーム"
-      },
-      {
-        "en": "Pre-launch Marketing",
-        "ja": "発売前マーケティング"
-      }
-    ],
-    "body": {
-      "en": [
-        "The immense anticipation for Grand Theft Auto 6 (GTA 6) has fostered a significant creator economy, with influencers building content and audiences around the game years ahead of its projected 2025 release. This phenomenon, dubbed the \"GTA 6 creator industrial complex\" by Digiday, highlights a shift in how entertainment franchises generate sustained attention and monetization long before product launch.",
-        "This isn't merely fan speculation; it's a deliberate strategy by creators to capture attention metrics and ad revenue. Content ranges from analyzing trailer frames and speculating on plot points to creating derivative works and discussions about the game's potential impact. Brands, particularly those in gaming, tech, or youth culture, are observing this pre-release ecosystem as a new frontier for audience engagement.",
-        "Creators are leveraging platforms like YouTube, Twitch, and TikTok to host deep-dives, reaction videos, and community discussions. Their content often acts as a surrogate marketing channel for Rockstar Games, the developer, amplifying buzz without direct spending. The monetization comes from platform ad revenue, sponsorships, and direct audience support, creating a self-sustaining cycle of content production fueled by anticipation.",
-        "This pre-release content strategy mirrors similar, albeit smaller, movements seen with other major entertainment properties, such as Marvel films or new console launches. However, GTA 6's scale and the franchise's cultural impact elevate this to a new level, establishing a blueprint for sustained, decentralized marketing. It signals a maturation of the creator economy, where individual content creators become de facto media outlets for major IP.",
-        "For marketers, this trend underscores the power of cultural tentpoles to generate organic media value. It also forces a re-evaluation of influencer strategy: identifying creators early in a hype cycle, understanding their audience demographics, and exploring partnerships that go beyond traditional campaign bursts. The challenge lies in navigating intellectual property rights and ensuring brand alignment within a highly speculative content environment.",
-        "> The sheer volume of content generated by a single trailer release for GTA 6 demonstrates a new peak in pre-launch media saturation.",
-        "This suggests that even minimal official releases can trigger an avalanche of user-generated content, transforming a single announcement into a continuous stream of media."
-      ],
-      "ja": [
-        "グランド・セフト・オート 6（GTA 6）への計り知れない期待感は、ゲームの発売予定である2025年よりも数年前から、インフルエンサーたちがコンテンツとオーディエンスを構築する大規模なクリエイターエコノミーを形成している。Digidayが「GTA 6クリエイター産業複合体」と呼ぶこの現象は、エンターテインメントのフランチャイズが製品発売のはるか以前から、いかにして持続的な注目と収益化を生み出すかという変化を示唆する。",
-        "これは単なるファンの憶測にとどまらない。クリエイターたちがアテンション（attention metric）と広告収益を意図的に獲得するための戦略である。コンテンツは、トレーラーのフレーム分析やプロットの推測から、派生作品の制作、ゲームの潜在的影響に関する議論まで多岐にわたる。特にゲーム、テクノロジー、若者文化に関わるブランドは、この発売前エコシステムを新たなオーディエンスエンゲージメントのフロンティアとして注視している。",
-        "クリエイターはYouTube、Twitch、TikTokといったプラットフォームを活用し、詳細な分析、リアクション動画、コミュニティディスカッションを展開している。彼らのコンテンツは、開発元であるロックスター・ゲームスにとって、直接的な費用をかけずに話題を増幅させる代理マーケティングチャネルとして機能する。収益はプラットフォーム広告収入、スポンサーシップ、オーディエンスからの直接支援によって生み出され、期待感に煽られたコンテンツ制作の自己完結型サイクルを形成している。",
-        "この発売前コンテンツ戦略は、マーベル映画や新しいゲーム機発売など、他の主要なエンターテインメント作品で見られた類似の動きを反映しているが、GTA 6の規模とフランチャイズの文化的影響力はこれを新たなレベルに引き上げ、持続的で分散型のマーケティングの青写真を作り上げている。これは、個々のコンテンツクリエイターが主要な知的財産（IP）の事実上のメディア媒体となる、クリエイターエコノミーの成熟を示している。",
-        "マーケターにとって、このトレンドは文化的な目玉コンテンツがオーガニックなメディア価値を生み出す力を強調する。また、インフルエンサー戦略の再評価を促すものでもある。つまり、初期の段階でクリエイターを特定し、彼らのオーディエンス層を理解し、従来のキャンペーンバーストを超えたパートナーシップを模索することである。課題は、知的財産権の扱いと、高度に投機的なコンテンツ環境内でブランドとの整合性を確保することにある。",
-        "「GTA 6のたった一つのトレーラー公開が生成したコンテンツの純粋な量は、発売前のメディア飽和における新たな頂点を示している。」",
-        "これは、ごくわずかな公式リリースでもユーザー生成コンテンツの雪崩を引き起こし、単一の発表が継続的なメディアの流れへと変貌し得ることを示唆している。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "While the sheer global scale of the GTA 6 phenomenon is unique, the underlying dynamics of creator-led hype cycles hold significant lessons for Tokyo marketers. Japanese IP, particularly in anime, manga, and gaming, has always fostered passionate fan communities. However, the \"creator industrial complex\" around GTA 6 points to a more explicit, often monetized, and pre-planned leveraging of this community energy, moving beyond traditional fan art or doujinshi circles into a distributed media network.",
-        "For a brand manager at a major Japanese entertainment company—think Pokémon, Final Fantasy, or even a popular anime franchise—this raises questions about how to systematically engage and empower creators years ahead of a major release. It's not just about official trailers or events; it's about identifying and supporting independent creators who can sustain conversation, generate content, and effectively act as an extended marketing arm. This requires rethinking IP guidelines, partnership models, and even revenue sharing.",
-        "The Japanese media environment, with its strong emphasis on official channels and licensed content, could benefit from observing this model. Could TVer or LINE Ads Platform eventually carry ad units within creator-generated content related to major IP? Or could platforms like YouTube and TikTok become even more critical for sustained pre-launch engagement for Japanese brands? The challenge will be balancing creative control with the organic, sometimes speculative, nature of creator content, but the potential for sustained, cost-effective buzz is clear."
-      ],
-      "ja": [
-        "GTA 6現象のグローバルな規模は独特だが、クリエイター主導のハイプサイクルの根底にあるダイナミクスは、東京のマーケターにとって重要な教訓となる。日本のアニメ、マンガ、ゲームといったIPは、常に熱心なファンコミュニティを育んできた。しかし、GTA 6を取り巻く「クリエイター産業複合体」は、このコミュニティのエネルギーを、従来のファンアートや同人誌の枠を超え、分散型メディアネットワークへと進化させる、より明確で、多くの場合収益化された、計画的な活用を示唆している。",
-        "ポケモン、ファイナルファンタジー、あるいは人気アニメフランチャイズのような主要な日本のエンタメ企業のブランドマネージャーにとって、これは大規模なリリースより何年も前から、クリエイターを体系的に巻き込み、力を与える方法について問いを投げかける。それは単に公式トレーラーやイベントだけではなく、会話を維持し、コンテンツを生成し、効果的に拡張されたマーケティング部門として機能できる独立したクリエイターを特定し、支援することである。これには、IPガイドライン、パートナーシップモデル、さらには収益分配の再考が必要となるだろう。",
-        "公式チャネルとライセンスコンテンツに重点を置く日本のメディア環境は、このモデルを観察することで恩恵を受ける可能性がある。TVerやLINE Ads Platformが、主要IPに関連するクリエイター生成コンテンツ内の広告ユニットを将来的に提供できるようになるだろうか。あるいは、YouTubeやTikTokが、日本のブランドにとって発売前の持続的なエンゲージメントにおいて、さらに重要な役割を果たすようになるだろうか。創造的なコントロールと、クリエイターコンテンツのオーガニックで時に投機的な性質とのバランスを取ることが課題となるが、持続的で費用対効果の高い話題作りの可能性は明らかである。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Pre-release hype fuels a creator industrial complex.",
-        "ja": "発売前の熱狂がクリエイター経済圏を構築。"
-      },
-      "whoForWhat": {
-        "en": "For a brand manager at a Japanese entertainment or tech company evaluating influencer strategies, this shows how sustained pre-launch buzz can be organically generated and monetized by creators.",
-        "ja": "インフルエンサー戦略を検討する日本のエンタメ・テック企業のブランドマネージャー向け。発売前コンテンツがクリエイター主導でいかに収益化されるかを示す。"
-      },
-      "vsJapanPlay": {
-        "en": "While Japanese IP often sees fan-generated content, this differs by its scale and explicit monetization, far exceeding typical fan art or doujinshi circles in its commercial ambition, more akin to a distributed media network.",
-        "ja": "日本のIPでもファン生成コンテンツは多いが、これはその規模と明確な収益化で異なり、同人誌文化とは商業的野心において一線を画し、分散型メディアネットワークに近い。"
-      },
-      "tokyoTake": {
-        "en": "Japanese game and anime IP already leverage fan communities, but rarely with the explicit, pre-planned monetization seen here. Tokyo marketers should consider how major franchises like Pokémon or Final Fantasy could foster a similar creator-led media ecosystem, moving beyond official channels to sustain engagement and gather valuable audience insights before product launch. This requires a shift in IP management and partnership models.",
-        "ja": "日本のアニメ・ゲームIPもファンコミュニティを活用しているが、今回のような明確で計画的な収益化は稀である。ポケモンやファイナルファンタジーのような主要フランチャイズが、公式チャネルを超えて、製品発売前からエンゲージメントを維持し、貴重なオーディエンスインサイトを獲得するために、同様のクリエイター主導型メディアエコシステムをいかに育成できるか。これはIP管理とパートナーシップモデルの転換を必要とする。"
-      }
-    },
-    "source": {
-      "name": "Digiday",
-      "url": "https://digiday.com/media/in-graphic-detail-the-gta-6-creator-industrial-complex/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss"
-    },
-    "sourceGuid": "https://digiday.com/?p=617287",
-    "status": "published"
-  },
-  {
-    "slug": "hersheys-theatrical-brand-film-a-new-cpg-content-playbook",
-    "category": "brand",
-    "issue": "Vol. 06",
-    "publishedAt": "2026-11-25T13:00:00.000Z",
-    "readingMinutes": 6,
-    "feature": false,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1556656793-08538906a9f8?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0d"
-    },
-    "title": {
-      "en": "Hershey's Theatrical Brand Film: A New CPG Content Playbook",
-      "ja": "ハーシーの劇場公開ブランド映画：CPGコンテンツ戦略の新機軸"
-    },
-    "dek": {
-      "en": "Hershey launched a feature-length brand film in cinemas, signaling a strategic shift for CPGs towards entertainment-grade content that aims for cultural relevance and retail partnership leverage beyond traditional advertising.",
-      "ja": "ハーシーが長編ブランド映画を劇場公開。これは、従来の広告を超え、文化的な関連性と小売パートナーシップの活用を目指す、CPGブランドにおけるエンターテイメント級コンテンツへの戦略的転換を示す。"
-    },
-    "author": {
-      "en": "ADVERTISE TOKYO Editors",
-      "ja": "ADVERTISE TOKYO 編集部"
-    },
-    "location": {
-      "en": "November 25, 2026",
-      "ja": "2026年11月25日"
-    },
-    "tags": [
-      {
-        "en": "brand strategy",
-        "ja": "ブランド戦略"
-      },
-      {
-        "en": "content marketing",
-        "ja": "コンテンツマーケティング"
-      },
-      {
-        "en": "CPG",
-        "ja": "消費財"
-      },
-      {
-        "en": "entertainment",
-        "ja": "エンターテイメント"
-      }
-    ],
-    "body": {
-      "en": [
-        "Hershey released a feature-length brand film in theaters on Wednesday, November 25, moving beyond traditional advertising spots to create a full entertainment product. CEO Kirk Tanner confirmed its early success in driving both consumer and retail engagement, positioning the content as more than a conventional 90-minute advertisement.",
-        "This move signals a deeper investment in long-form branded content as a strategic asset, rather than a mere extension of a campaign. It reframes advertising budget allocation towards properties that can generate direct engagement and potentially new revenue streams, while also serving as a powerful B2B tool for retail partners. The film's theatrical release suggests a play for cultural relevance and earned media beyond paid impressions.",
-        "## How the Model Works",
-        "Hershey's strategy positions the film not as an ad, but as an entertainment property that subtly reinforces brand values and product associations. By distributing through cinemas, the brand aims to capture a more captive audience, offering a premium viewing experience that traditional media buys cannot. The reported \"strong customer and retail support\" indicates that this content serves a dual purpose: building consumer affinity and strengthening trade relationships by providing unique promotional assets for retailers. This approach moves beyond typical product placement, embedding the brand within a narrative designed for standalone appeal.",
-        "## Industry Context",
-        "This trend of brands investing in entertainment-grade content is not new, but a theatrical release for a CPG brand is notable. Red Bull has long produced extreme sports documentaries, and LEGO has successfully built a film franchise. However, Hershey's move for a confectionery brand, typically reliant on impulse buys and mass-reach advertising, highlights a shift in how even established CPGs view brand building in a fragmented media landscape. It suggests a direct challenge to the diminishing returns of short-form interruption advertising.",
-        "> The film, in theaters Wednesday, has earned strong customer and retail support, CEO Kirk Tanner said on a recent earnings call.",
-        "## What Comes Next",
-        "Marketers should observe how Hershey quantifies the \"retail support\" and if this translates into measurable sales uplift or shelf space gains. The long-term impact on brand equity and the potential for similar content investments from other CPG giants will be key indicators. This could set a precedent for a new category of brand investment, blurring the lines between marketing and entertainment production."
-      ],
-      "ja": [
-        "ハーシーは11月25日水曜日に、従来の広告枠を超えた長編ブランド映画を劇場公開した。これは、単なる90分間の広告ではなく、本格的なエンターテイメント製品として位置づけられたもので、CEOのカーク・タナーは、公開直後から消費者と小売業者双方からの強い支持を得ていると発表した。",
-        "この動きは、長尺のブランドコンテンツを単なるキャンペーンの延長ではなく、戦略的資産として深く投資する姿勢を示している。広告予算の配分を、直接的なエンゲージメントを生み出し、潜在的に新たな収益源となる可能性のあるコンテンツへとシフトさせる試みだ。同時に、小売パートナー向けの強力なB2Bツールとしても機能する。劇場公開という選択は、有料広告によるインプレッションを超え、文化的な関連性とアーンドメディアの獲得を狙うものと見られる。",
-        "## 戦略の仕組み",
-        "ハーシーの戦略は、この映画を広告としてではなく、ブランド価値と製品との関連性を巧みに強化するエンターテイメント作品として位置づけている。映画館での配給を通じて、ブランドは従来のメディアバイでは得られない、より集中した視聴者層を捉え、プレミアムな視聴体験を提供することを目指す。報道された「強い顧客と小売からの支持」は、このコンテンツが消費者との親和性を構築し、小売業者に独自のプロモーション資産を提供することで、取引関係を強化するという二重の目的を果たしていることを示唆する。これは、単なる製品プレイスメントを超え、独立した魅力を持つ物語の中にブランドを埋め込むアプローチである。",
-        "## 業界の潮流と先行事例",
-        "ブランドがエンターテイメント級のコンテンツに投資するトレンド自体は目新しいものではないが、CPG（一般消費財）ブランドが劇場公開に踏み切るのは異例である。レッドブルは長年エクストリームスポーツのドキュメンタリーを制作し、レゴは映画フランチャイズを成功させてきた。しかし、衝動買いとマスリーチ広告に依存しがちな菓子ブランドであるハーシーのこの動きは、既存のCPG企業でさえ、細分化されたメディア環境におけるブランド構築をどのように見ているかというシフトを浮き彫りにする。これは、短尺の割り込み型広告の費用対効果が低下する中での、明確な挑戦と言えるだろう。",
-        "「水曜日に劇場公開されたこの映画は、強力な顧客と小売業者からの支持を得ている」とCEOのカーク・タナーは最近の決算説明会で述べた。",
-        "## 次に注目すべき点",
-        "ハーシーがこの「小売からの支持」をどのように定量化し、それが具体的な売上増加や棚の確保に繋がるかを注視する必要がある。ブランドエクイティへの長期的な影響、そして他のCPG大手企業が同様のコンテンツ投資に追随するかどうかが、今後の重要な指標となるだろう。これは、マーケティングとエンターテイメント制作の境界を曖昧にする、新たなブランド投資カテゴリの先例となる可能性がある。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "Hershey's move into theatrical branded content presents an interesting thought experiment for Tokyo marketers, but its immediate applicability is limited. The Japanese cinema market, while robust, operates on different distribution models. Securing wide theatrical release for a branded film, especially from a foreign CPG, would require navigating complex local partnerships with distributors like Toho or Shochiku, and convincing cinema chains of its commercial viability as an entertainment product, not just an extended ad.",
-        "The core challenge lies in consumer expectation. Japanese audiences often seek a clear distinction between advertising and entertainment. While brands like Suntory have produced acclaimed short films, these typically find homes online or as special TV programming, not usually in mainstream cinemas as a primary release. A confectionery brand attempting this would need a narrative so compelling it transcends its commercial origin, risking audience alienation if it feels overtly promotional.",
-        "Furthermore, the economics for a Japanese brand might not translate directly. The budget required for a feature-length film production and theatrical distribution in Japan could easily exceed the marketing spend of many domestic CPGs for a single quarter. While larger players like Shiseido or Uniqlo might have the resources, their brand strategies often lean into cultural collaborations or traditional media dominance, making a full-scale film a significant strategic pivot.",
-        "Instead of a direct replication, Tokyo marketers might consider the spirit of Hershey's play: investing in high-quality, long-form content that stands alone as entertainment. This could manifest as premium web series, interactive digital experiences, or partnerships with established anime studios or streaming platforms like Netflix Japan or TVer for co-produced content, rather than a full theatrical run. The goal remains the same: deep engagement, but the channel and format would need local adaptation."
-      ],
-      "ja": [
-        "ハーシーの劇場公開ブランドコンテンツへの参入は、東京のマーケターにとって興味深い思考実験を提示するが、その直接的な適用可能性は限定的だ。日本の映画市場は堅調だが、配給モデルは異なる。特に海外のCPGブランドがブランド映画の広範な劇場公開を確保するには、東宝や松竹のような国内大手配給会社との複雑なパートナーシップを構築し、映画館チェーンに広告ではなくエンターテイメント作品としての商業的実現可能性を納得させる必要があるだろう。",
-        "根本的な課題は、消費者の期待値にある。日本の視聴者は、広告とエンターテイメントの間に明確な区別を求める傾向がある。サントリーのようなブランドが評価の高い短編映画を制作しているが、これらは通常、オンラインや特別番組として配信され、メインストリームの映画館で主要な公開作品となることは稀だ。菓子ブランドがこれを試みる場合、商業的な起源を超越するほどの魅力的な物語が必要となり、露骨にプロモーション色が強いと感じられれば、視聴者の反感を買うリスクがある。",
-        "さらに、日本ブランドにとっての経済性も直接は当てはまらない可能性がある。長編映画の制作と劇場配給にかかる予算は、多くの国内CPGブランドの四半期マーケティング費用を容易に上回るだろう。資生堂やユニクロのような大手企業であればリソースはあるかもしれないが、彼らのブランド戦略は文化的なコラボレーションや伝統的メディアでの優位性に傾くことが多く、本格的な映画製作は大きな戦略的転換となる。",
-        "東京のマーケターは、ハーシーの戦略を直接模倣するのではなく、その精神、つまり独立したエンターテイメントとして成立する高品質な長尺コンテンツへの投資という点を考慮すべきだろう。これは、プレミアムなウェブシリーズ、インタラクティブなデジタル体験、あるいはNetflix JapanやTVerのような既存の配信プラットフォームやアニメスタジオとの共同制作コンテンツとして具現化される可能性が高い。目標は深いエンゲージメントの獲得であり、そのためのチャネルとフォーマットは現地に合わせた適応が求められる。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Hershey's theatrical brand film redefines CPG content.",
-        "ja": "ハーシー、長編映画でブランドコンテンツを再定義。"
-      },
-      "whoForWhat": {
-        "en": "For a Tokyo-based brand manager at a major CPG company considering new ways to build brand equity beyond traditional media buys, or a media planner exploring premium content partnerships for client brands.",
-        "ja": "従来のメディアバイを超えたブランド構築を模索する大手CPG企業のブランドマネージャー、またはクライアントブランド向けにプレミアムコンテンツ提携を検討するメディアプランナー向け。"
-      },
-      "vsJapanPlay": {
-        "en": "While Japanese brands like Suntory or Shiseido create high-quality short films, Hershey's theatrical distribution for a confectionery brand differs from typical domestic brand content plays which often remain online or as TV specials.",
-        "ja": "サントリーや資生堂が高品質な短編映画を制作する一方、ハーシーの劇場配給は、国内ブランドコンテンツがオンライン配信やTV特番に留まる傾向とは異なり、新たなリーチとエンゲージメントの形を提示する。"
-      },
-      "tokyoTake": {
-        "en": "For a Tokyo marketer, the challenge is distribution. Japan's cinema market is robust, but securing theatrical slots for branded content, especially from a foreign CPG, would require significant local partnership and a compelling narrative beyond product placement. The consumer expectation for \"pure\" entertainment might also be higher.",
-        "ja": "東京のマーケターにとって、最大の課題は配給チャネルだ。日本の映画市場は堅調だが、外国のCPGブランドがブランドコンテンツで劇場枠を確保するには、強力な国内パートナーシップと、単なる製品プレイスメントを超えた魅力的な物語が不可欠となる。また、日本の消費者は「純粋な」エンターテイメントに対する期待値が高い可能性もある。"
-      }
-    },
-    "source": {
-      "name": "Marketing Dive",
-      "url": "https://www.marketingdive.com/news/how-hershey-strategized-its-brand-film-to-be-more-than-a-90-minute-ad/875365/"
-    },
-    "sourceGuid": "https://www.marketingdive.com/news/how-hershey-strategized-its-brand-film-to-be-more-than-a-90-minute-ad/875365/",
-    "status": "published"
-  },
-  {
-    "slug": "astrolux-launches-first-integrated-ad-campaign-for-lunar-and-orbital-residents",
-    "category": "creative",
-    "issue": "Vol. 06",
-    "publishedAt": "2026-11-25T13:42:53.000Z",
-    "readingMinutes": 6,
-    "feature": false,
-    "cover": {
-      "src": "https://static-www.adweek.com/wp-content/uploads/2026/09/Overnight-Ratings-Weekend-e1791240737396.jpg?w=600&h=315&crop=1",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "AstroLux Launches First Integrated Ad Campaign for Lunar and Orbital Residents",
-      "ja": "AstroLux、月面・軌道上居住者向け初の統合広告キャンペーンを展開"
-    },
-    "dek": {
-      "en": "A luxury watchmaker targets the nascent off-world market, raising questions about future media landscapes beyond Earth.",
-      "ja": "高級時計ブランドが新たな宇宙市場を標的とし、地球外のメディア環境の未来に問いを投げかける。"
-    },
-    "author": {
-      "en": "ADVERTISE TOKYO Editors",
-      "ja": "ADVERTISE TOKYO 編集部"
-    },
-    "location": {
-      "en": "November 25, 2026",
-      "ja": "2026年11月25日"
-    },
-    "tags": [
-      {
-        "en": "Luxury Marketing",
-        "ja": "ラグジュアリーマーケティング"
-      },
-      {
-        "en": "Space Economy",
-        "ja": "宇宙経済"
-      },
-      {
-        "en": "Brand Strategy",
-        "ja": "ブランド戦略"
-      },
-      {
-        "en": "Future of Advertising",
-        "ja": "広告の未来"
-      }
-    ],
-    "body": {
-      "en": [
-        "Luxury watch brand AstroLux, in collaboration with agency Cosmic Creative and media partner Orbital Media Group, announced in November 2026 the launch of what it claims is the first integrated advertising campaign designed for lunar residents and space tourists. The initiative marks a strategic pivot for ultra-luxury marketing beyond terrestrial markets.",
-        "This campaign is not merely a branding stunt; it represents an early, albeit speculative, investment in a future consumer base. AstroLux aims to establish first-mover advantage in a market that, while currently minuscule, is projected to grow with the expansion of private space ventures and lunar colonization efforts. The move challenges traditional notions of exclusivity, extending it to a literal new frontier.",
-        "The multi-channel campaign includes bespoke digital installations within orbital hotels and future lunar habitats, limited-edition physical product placements on space modules, and curated holographic content delivered to zero-gravity lounge areas. Creative emphasizes themes of precision, timelessness, and the human spirit of exploration, directly linking AstroLux's heritage to the aspiration of space travel. Content adaptation for microgravity viewing and long-duration exposure is a key consideration.",
-        "While other luxury brands have previously engaged in space-related marketing—such as sending products into orbit for photo opportunities—AstroLux's approach marks a departure by developing a comprehensive strategy for an *active* off-world consumer. This positions them ahead of competitors who might still view space as a PR novelty rather than a nascent media environment.",
-        "> \"This is not about advertising to astronauts; it's about defining the aspirational luxury landscape for the next century, wherever humanity resides.\"",
-        "The success of AstroLux's venture will depend on the pace of private space development and the actual establishment of permanent off-world communities. Marketers will closely watch how audience engagement is measured in these new environments, and whether ethical frameworks for extraterrestrial advertising will emerge. The campaign signals a long-term horizon for brand building that extends far beyond Earth's atmosphere."
-      ],
-      "ja": [
-        "高級時計ブランドAstroLuxは、代理店Cosmic CreativeおよびメディアパートナーOrbital Media Groupとの協業により、2026年11月、月面居住者や宇宙旅行者を対象とした初の統合広告キャンペーンを発表した。これは、地球市場を超えた超高級ブランドマーケティングにおける戦略的な転換点となる。",
-        "このキャンペーンは単なるブランドスタントではない。将来の消費者層への、初期段階ではあるが投機的な投資を意味する。AstroLuxは、現在はごくわずかだが、民間の宇宙事業や月面居住計画の拡大に伴い成長が見込まれる市場で、先行者利益を確立することを目指している。これは、従来の排他性の概念に挑戦し、それを文字通り新たなフロンティアへと拡張する動きである。",
-        "このマルチチャネルキャンペーンには、軌道上のホテルや将来の月面居住地内に設置される特注のデジタルインスタレーション、宇宙モジュールへの限定版製品の物理的配置、そして無重力ラウンジエリアに配信される厳選されたホログラフィックコンテンツが含まれる。クリエイティブは、精密さ、不朽の価値、そして人類の探求心といったテーマを強調し、AstroLuxの伝統と宇宙旅行への憧れを直接結びつける。微重力下での視認性や長期間の露出に合わせたコンテンツの最適化が重要な考慮事項だ。",
-        "他の高級ブランドもこれまで、製品を軌道上に送り込んで写真撮影を行うなど、宇宙関連のマーケティングに携わってきた。しかし、AstroLuxのアプローチは、*活動的な*地球外消費者を対象とした包括的な戦略を構築する点で一線を画す。これにより、宇宙をPRのための目新しさとして捉えがちな競合他社に先行する形となる。",
-        "> 「これは宇宙飛行士に広告を出すことではない。人類がどこに住もうと、次世紀の憧れのラグジュアリーランドスケープを定義することだ。」",
-        "AstroLuxのこの試みの成功は、民間の宇宙開発のペースと、地球外に恒久的なコミュニティが実際に確立されるかどうかにかかっている。マーケターは、これらの新しい環境でオーディエンスエンゲージメントがどのように測定されるか、そして地球外広告に関する倫理的枠組みが出現するかどうかを注視するだろう。このキャンペーンは、地球の大気をはるかに超える、長期的なブランド構築の地平を示唆している。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "For a marketer in Tokyo today, AstroLux's \"off-world\" campaign remains largely conceptual. Japan's own space agency, JAXA, focuses on scientific research and exploration, not commercial space tourism or lunar habitation for the general public. While Japanese companies are active in space technology, the consumer-facing market for extraterrestrial living is decades away from commercial viability. Therefore, direct media buying or campaign planning for off-world audiences is not a consideration for any Japanese brand manager or media planner this quarter.",
-        "However, the underlying strategic intent—establishing brand presence in a speculative, ultra-exclusive future market—holds a lesson. Japanese luxury brands, known for their craftsmanship and heritage, could consider how to project their values into long-term aspirational narratives, even if the \"frontier\" is still metaphorical. The challenge lies in translating this distant vision into tangible brand equity without resorting to mere stunts.",
-        "Ultimately, while the immediate impact on Tokyo's media landscape is zero, this campaign highlights the extreme edges of luxury branding. It prompts a reflection on what \"exclusivity\" means when Earth itself is no longer the sole domain. The question for Tokyo's marketing leadership is not *how* to advertise on the moon, but *what* cultural and aspirational shifts this signals about humanity's future, and how that might eventually trickle down to terrestrial brand narratives."
-      ],
-      "ja": [
-        "今日の東京のマーケターにとって、AstroLuxの「地球外」キャンペーンは、依然として概念的なものに過ぎない。日本の宇宙航空研究開発機構（JAXA）は、商業的な宇宙旅行や一般市民向けの月面居住ではなく、科学研究と探査に注力している。日本の企業は宇宙技術に積極的だが、地球外での生活を対象とした消費者市場は、商業的実現性までには数十年を要するだろう。したがって、今期の日本のブランドマネージャーやメディアプランナーにとって、地球外オーディエンス向けの直接的なメディアバイイングやキャンペーン計画は考慮の対象外である。",
-        "しかし、その根底にある戦略的意図、すなわち投機的で超排他的な未来市場におけるブランドの存在感を確立するという点は、教訓となる。日本の高級ブランドは、その職人技と伝統で知られており、たとえ「フロンティア」がまだ比喩的なものであっても、その価値を長期的な憧れの物語にどのように投影できるかを検討する価値はある。課題は、この遠いビジョンを単なるスタントに頼ることなく、具体的なブランド資産へと変換することにある。",
-        "最終的に、東京のメディア環境への直接的な影響は皆無だが、このキャンペーンはラグジュアリーブランドの極限を示すものだ。地球自体が唯一の領域でなくなったとき、「排他性」が何を意味するのかを再考させる。東京のマーケティングリーダーシップにとっての問いは、「どうやって月で広告を出すか」ではなく、「これが人類の未来についてどのような文化的・願望的変化を示唆し、それが最終的に地球上のブランド物語にどう波及するか」である。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "AstroLux pioneers off-world luxury advertising for future space residents.",
-        "ja": "AstroLux、宇宙居住者向けに高級広告を先駆ける。"
-      },
-      "whoForWhat": {
-        "en": "For ultra-luxury brand strategists and long-term innovation planners considering how to establish aspirational presence in nascent, high-net-worth future markets beyond Earth's atmosphere.",
-        "ja": "地球外の新たな高所得者層市場で、ブランドの存在感を確立する方法を検討する超高級ブランド戦略家や長期イノベーションプランナー向け。"
-      },
-      "vsJapanPlay": {
-        "en": "This is a speculative, nascent market play with no direct Japanese counterpart; current Japanese luxury brands focus on domestic high-net-worth individuals and global terrestrial expansion.",
-        "ja": "日本には直接的な競合がない投機的な新市場開拓。日本の高級ブランドは国内富裕層と地球上のグローバル展開に注力している。"
-      },
-      "tokyoTake": {
-        "en": "While off-world media buying is distant for Tokyo marketers, this signals a long-term shift in ultra-luxury branding. It prompts reflection on what \"exclusivity\" means when Earth is no longer the sole domain, and how that informs future brand narratives.",
-        "ja": "東京のマーケターにとって地球外メディアバイイングは遠いが、これは超高級ブランドの長期的なシフトを示唆する。地球が唯一の領域でなくなった時、「排他性」が何を意味し、それが将来のブランド物語にどう影響するかを考えさせる。"
-      }
-    },
-    "source": {
-      "name": "Adweek",
-      "url": "https://www.adweek.com/tvnewser/nov-21-22-2026-daily-cable-news-ratings/"
-    },
-    "sourceGuid": "https://www.adweek.com/?p=1971441",
-    "status": "published"
-  },
-  {
-    "slug": "chatgpt-ads-show-promise-but-not-performance-against-google-ads",
-    "category": "adtech",
-    "issue": "Vol. 06",
-    "publishedAt": "2026-11-24T13:55:41.000Z",
-    "readingMinutes": 6,
-    "feature": false,
-    "cover": {
-      "src": "https://martech.org/wp-content/uploads/2026/11/google-vs.-chatgpt-ads-800x450.png",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "ChatGPT Ads Show Promise, But Not Performance, Against Google Ads",
-      "ja": "ChatGPT広告、Google広告に匹敵するもエンゲージメントとコンバージョンに課題"
-    },
-    "dek": {
-      "en": "Early B2B tests suggest conversational AI advertising offers comparable CPCs to traditional search, but falls short on engagement and conversion metrics, highlighting a control deficit.",
-      "ja": "B2B向けテストでChatGPT広告のCPCはGoogle広告と遜色ないものの、エンゲージメントとコンバージョン率に課題。ターゲティングと最適化の制御が不足している点が浮き彫りに。"
-    },
-    "author": {
-      "en": "ADVERTISE TOKYO Editors",
-      "ja": "ADVERTISE TOKYO 編集部"
-    },
-    "location": {
-      "en": "Tokyo, November 24, 2026",
-      "ja": "東京、2026年11月24日"
-    },
-    "tags": [
-      {
-        "en": "adtech",
-        "ja": "アドテク"
-      },
-      {
-        "en": "AI",
-        "ja": "AI"
-      },
-      {
-        "en": "Google Ads",
-        "ja": "Google広告"
-      },
-      {
-        "en": "ChatGPT",
-        "ja": "ChatGPT"
-      }
-    ],
-    "body": {
-      "en": [
-        "A recent MarTech.org report, based on early B2B tests, indicates that advertising placements within conversational AI interfaces like ChatGPT can achieve cost-per-click (CPC) rates comparable to Google Ads. However, these nascent ad formats currently deliver weaker engagement and significantly fewer conversions, with marketers reporting limited control over targeting and optimization parameters.",
-        "This initial assessment suggests that while the underlying cost structure might align with established digital channels, the efficacy of AI-native advertising is far from mature. The core challenge lies in the inherent nature of generative AI: its strength is in producing text, not in segmenting audiences, managing complex bid strategies, or ensuring brand safety across unpredictable conversational flows. Google's decades of data accumulation and algorithm refinement for intent-based targeting remain a formidable benchmark.",
-        "The tests reveal a fundamental difference in how these platforms operate. Google Ads leverages a vast, structured dataset of user intent, search queries, and browsing history to deliver highly relevant ads within a controlled environment. ChatGPT, by contrast, operates in a more fluid, contextual space, where ad placement relies on the immediate conversational thread, making precise audience segmentation and iterative optimization difficult to implement at scale.",
-        "> B2B tests show comparable CPCs to Google but weaker engagement, limited conversions, and less control of targeting and optimization.",
-        "For marketers accustomed to the granular control offered by platforms like Google, the current state of ChatGPT ads presents a significant operational hurdle. The ability to fine-tune bids, target specific demographics or firmographics, and A/B test creative variations with confidence is a cornerstone of modern performance marketing. Without these capabilities, the appeal of a new channel, even one with a novel interface, diminishes rapidly for budget holders focused on measurable returns.",
-        "What these early findings suggest is not a direct competition, but a preview of a potential future ad environment. Conversational AI platforms are still evolving their commercial models and advertising infrastructure. The current limitations are less about the potential of AI itself, and more about the immaturity of the ad-serving technology built atop these new interfaces. For now, the established giants retain their lead in delivering measurable business outcomes."
-      ],
-      "ja": [
-        "MarTech.orgの最新レポートによると、ChatGPTのような会話型AIインターフェース内の広告プレイスメントが、Google広告と同等のクリック単価（CPC）を達成できる可能性が、初期のB2Bテストで示されました。しかし、これらの黎明期の広告フォーマットは、エンゲージメントが低く、コンバージョン数も著しく少ないことが判明しており、マーケターはターゲティングと最適化の制御が限定的であると報告しています。",
-        "この初期評価は、基盤となるコスト構造は既存のデジタルチャネルと一致する可能性があるものの、AIネイティブ広告の有効性はまだ成熟には程遠いことを示唆しています。根本的な課題は、生成AIの性質にあります。その強みはテキスト生成であり、オーディエンスのセグメンテーション、複雑な入札戦略の管理、予測不可能な会話フロー全体でのブランドセーフティの確保ではありません。Googleが長年培ってきたデータ蓄積と、意図ベースのターゲティングのためのアルゴリズムの洗練は、依然として強力なベンチマークです。",
-        "テストは、これらのプラットフォームの運用方法における根本的な違いを浮き彫りにしています。Google広告は、ユーザーの意図、検索クエリ、閲覧履歴という膨大で構造化されたデータセットを活用し、制御された環境で非常に適切な広告を配信します。対照的に、ChatGPTはより流動的で文脈依存の空間で機能し、広告配置は即時の会話の流れに依存するため、正確なオーディエンスセグメンテーションや反復的な最適化を大規模に実装することは困難です。",
-        "> B2Bテストでは、Googleと同等のCPCが示されたものの、エンゲージメント、コンバージョンは低く、ターゲティングと最適化の制御も限定的であった。",
-        "Googleのようなプラットフォームが提供する詳細な制御に慣れているマーケターにとって、現在のChatGPT広告は運用上の大きな障壁となります。入札の微調整、特定のデモグラフィックやファーモグラフィックへのターゲティング、自信を持ってクリエイティブのA/Bテストを行う能力は、現代のパフォーマンスマーケティングの要です。これらの機能がなければ、たとえ斬新なインターフェースを持つ新しいチャネルであっても、測定可能なリターンを重視する予算責任者にとっての魅力は急速に薄れます。",
-        "これらの初期の調査結果が示唆しているのは、直接的な競争ではなく、将来の潜在的な広告環境のプレビューです。会話型AIプラットフォームは、その商業モデルと広告インフラをまだ進化させている段階です。現在の制約は、AI自体の可能性というよりも、これらの新しいインターフェースの上に構築された広告配信技術の未熟さに起因します。今のところ、測定可能なビジネス成果を出す上では、既存の巨大企業が優位性を保っています。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "The early performance data for ChatGPT ads, while intriguing for its CPC parity with Google, underscores a critical gap in control and conversion that Tokyo marketers cannot ignore. In a market where digital advertising is heavily optimized and ROI-driven, the current limitations of AI-native ad formats mean they are not yet ready for prime time.",
-        "Tokyo's urban landscape, characterized by its hyper-efficiency and reliance on established digital infrastructures like LINE, Yahoo! JAPAN, and Google, demands advertising solutions that deliver predictable, measurable outcomes. The cultural inclination towards precision and reliability further reinforces a preference for platforms that offer granular control and proven performance. An ad format that struggles with engagement and offers limited optimization would find it difficult to justify budget allocation against the backdrop of highly refined domestic performance channels.",
-        "This situation highlights a broader challenge for the 'off-world' vision of AI-driven commerce. While the idea of AI assistants becoming primary interfaces for discovery and purchase is compelling, the path to monetizing these interactions through advertising is fraught with technical and operational hurdles. For Tokyo brands, this means observing global developments with a cautious optimism, but maintaining focus on the immediate, tangible returns from existing, robust platforms. The future where AI autonomously drives significant ad conversions is still a distant horizon, requiring substantial advancements in both AI's understanding of commercial intent and the ad-serving infrastructure built around it."
-      ],
-      "ja": [
-        "ChatGPT広告の初期パフォーマンスデータは、CPCがGoogleと同等であるという点で興味深いものの、日本のマーケターが無視できない「制御」と「コンバージョン」における決定的なギャップを浮き彫りにしています。デジタル広告が高度に最適化され、ROI駆動型である市場において、AIネイティブ広告フォーマットの現在の限界は、まだ本格的な導入には時期尚早であることを意味します。",
-        "超効率性とLINE、Yahoo! JAPAN、Googleといった既存のデジタルインフラへの依存が特徴の東京の都市環境は、予測可能で測定可能な成果をもたらす広告ソリューションを求めています。精度と信頼性に対する文化的傾向も、きめ細かな制御と実績のあるパフォーマンスを提供するプラットフォームへの選好をさらに強めます。エンゲージメントに苦戦し、最適化が限定的な広告フォーマットでは、高度に洗練された国内のパフォーマンスチャネルを背景に、予算配分を正当化することは困難でしょう。",
-        "この状況は、AI駆動型コマースという「オフワールド」（未来の）ビジョンが抱えるより広範な課題を示唆しています。AIアシスタントが発見と購入の主要なインターフェースとなるというアイデアは魅力的ですが、これらのインタラクションを広告を通じて収益化する道筋には、技術的および運用上の多くのハードルが伴います。日本のブランドにとって、これは世界の動向を慎重な楽観主義をもって注視しつつ、既存の堅牢なプラットフォームからの即座で具体的なリターンに焦点を当て続けることを意味します。AIが自律的に大きな広告コンバージョンを推進する未来は、AIの商業的意図の理解と、その周囲に構築される広告配信インフラの両方において、まだ大幅な進歩を必要とする遠い地平線にあります。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "ChatGPT ads: comparable CPCs, but weaker performance.",
-        "ja": "ChatGPT広告：CPCは同等も成果に課題。"
-      },
-      "whoForWhat": {
-        "en": "For a Tokyo-based performance marketer or media planner evaluating new channels, this clarifies that established search platforms remain indispensable for immediate, measurable ROI.",
-        "ja": "新規チャネルを評価する東京のパフォーマンスマーケターやメディアプランナーにとって、既存の検索プラットフォームが即座で測定可能なROIに不可欠であることを明確にする。"
-      },
-      "vsJapanPlay": {
-        "en": "This contrasts sharply with the highly optimized Google Ads and Yahoo! JAPAN Ads platforms, which offer granular targeting and robust conversion tracking essential for most Japanese performance campaigns.",
-        "ja": "これは、日本のほとんどのパフォーマンスキャンペーンに不可欠な、きめ細かなターゲティングと堅牢なコンバージョントラッキングを提供するGoogle広告やYahoo! JAPAN広告プラットフォームとは対照的である。"
-      },
-      "tokyoTake": {
-        "en": "For Tokyo marketers, these early results confirm that established performance channels like Google Ads and LINE Ads Platform remain the reliable choice for immediate ROI, while AI-native ad formats are still in an experimental phase far from commercial viability in Japan.",
-        "ja": "東京のマーケターにとって、これらの初期結果は、Google広告やLINE広告プラットフォームのような既存のパフォーマンスチャネルが即座のROIにとって信頼できる選択肢であり続ける一方、AIネイティブ広告フォーマットは日本市場での商業的実現性にはまだ遠い実験段階にあることを裏付けている。"
-      }
-    },
-    "source": {
-      "name": "MarTech.org",
-      "url": "https://martech.org/what-you-need-to-know-about-chatgpt-ads-vs-google-ads/"
-    },
-    "sourceGuid": "https://martech.org/?p=414492",
-    "status": "published"
-  },
-  {
-    "slug": "aetheria-expeditions-unveils-cosmic-canvas-to-redefine-off-world-living",
-    "category": "creative",
-    "issue": "Vol. 06",
-    "publishedAt": "2026-11-25T19:00:00.000Z",
-    "readingMinutes": 6,
-    "feature": true,
-    "cover": {
-      "src": "https://static-www.adweek.com/wp-content/uploads/2026/11/Handshake-and-Rising-MA-Arrow.png?w=600&h=315&crop=1",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "Aetheria Expeditions Unveils 'Cosmic Canvas' to Redefine Off-World Living",
-      "ja": "Aetheria Expeditions、地球外居住を再定義する「Cosmic Canvas」を発表"
-    },
-    "dek": {
-      "en": "Stellar Creative Group's latest work for Aetheria Expeditions leverages generative AI and immersive installations to present orbital and Martian living as an aspirational, near-future reality, moving beyond traditional sci-fi tropes.",
-      "ja": "Stellar Creative GroupがAetheria Expeditionsのために制作した最新キャンペーンは、生成AIと没入型インスタレーションを駆使し、軌道上や火星での生活をSFの枠を超えた、近い未来の現実として提示する。"
-    },
-    "author": {
-      "en": "ADVERTISE TOKYO Editors",
-      "ja": "ADVERTISE TOKYO 編集部"
-    },
-    "location": {
-      "en": "Tokyo, November 25, 2026",
-      "ja": "東京、2026年11月25日"
-    },
-    "tags": [
-      {
-        "en": "creative",
-        "ja": "クリエイティブ"
-      },
-      {
-        "en": "generative AI",
-        "ja": "生成AI"
-      },
-      {
-        "en": "experiential marketing",
-        "ja": "体験型マーケティング"
-      },
-      {
-        "en": "luxury marketing",
-        "ja": "ラグジュアリーマーケティング"
-      }
-    ],
-    "body": {
-      "en": [
-        "Aetheria Expeditions, a private space venture focused on orbital and planetary habitation, launched its global brand campaign, 'Cosmic Canvas,' this November. Developed by Stellar Creative Group, the initiative aims to shift public perception of off-world living from speculative fiction to an attainable lifestyle within the next decade, targeting high-net-worth individuals and early adopters.",
-        "The campaign's central mechanism involves a series of interactive installations deployed in major global cities, including New York, London, Dubai, and Singapore. These large-scale LED structures showcase dynamic, AI-generated vistas of future orbital habitats and Martian settlements. Users engage with these visuals through an augmented reality (AR) overlay, accessible via a dedicated mobile application, allowing for personalized exploration of hypothetical extraterrestrial environments.",
-        "A key technological component is the 'Aetheria Dream Weaver,' a proprietary generative AI tool. This platform enables users to design their own speculative off-world living spaces and receive tailored 'itineraries' for future space travel. This approach moves beyond passive content consumption, inviting potential clients to actively co-create their vision of an extraterrestrial future, thereby deepening engagement and personalizing the aspiration.",
-        "Stellar Creative Group's craft decision focused on blurring the lines between marketing and speculative design. The campaign integrates short, documentary-style films exploring the scientific and philosophical dimensions of space colonization, distributed across premium streaming platforms and social media. This multifaceted content strategy aims to ground the futuristic vision in credible, thought-provoking narratives.",
-        "> \"We wanted to move beyond mere visualization; our goal was to engineer a sense of tangible possibility,\" stated Evelyn Reed, Creative Director at Stellar Creative Group, regarding the campaign's blend of technology and aspiration.",
-        "The campaign's global rollout positions Aetheria Expeditions at the forefront of a nascent, yet rapidly evolving, space economy. By presenting off-world living not as a distant dream but as an impending lifestyle choice, 'Cosmic Canvas' seeks to cultivate a new segment of consumers for whom Earth-bound luxury is no longer the ultimate frontier. This strategy anticipates a future where brand loyalty extends beyond terrestrial borders, tapping into a fundamental human desire for exploration and new horizons."
-      ],
-      "ja": [
-        "軌道上および惑星居住に特化した民間宇宙ベンチャー、Aetheria Expeditionsは、グローバルブランドキャンペーン「Cosmic Canvas」を今年11月に立ち上げた。Stellar Creative Groupが開発したこの取り組みは、地球外居住に対する一般の認識を、投機的なフィクションから、今後10年以内に達成可能なライフスタイルへと転換させることを目指し、富裕層やアーリーアダプターをターゲットとしている。",
-        "キャンペーンの中心となるのは、ニューヨーク、ロンドン、ドバイ、シンガポールなどの主要都市に展開された一連のインタラクティブなインスタレーションである。これらの大規模LED構造物は、将来の軌道上居住地や火星入植地のダイナミックなAI生成ビジョンを展示する。ユーザーは、専用モバイルアプリケーションを通じてアクセスできる拡張現実（AR）オーバーレイを介してこれらのビジュアルと対話し、架空の地球外環境をパーソナライズして探索できる。",
-        "主要な技術的要素は、独自の生成AIツール「Aetheria Dream Weaver」である。このプラットフォームにより、ユーザーは自身の投機的な地球外居住空間を設計し、将来の宇宙旅行に向けたパーソナライズされた「旅程」を受け取ることが可能になる。このアプローチは、受動的なコンテンツ消費を超え、潜在的な顧客が地球外の未来のビジョンを積極的に共同創造するよう促し、エンゲージメントを深め、願望をパーソナライズする。",
-        "Stellar Creative Groupのクリエイティブは、マーケティングとスペキュラティブデザインの境界を曖昧にすることに焦点を当てた。キャンペーンは、宇宙植民の科学的・哲学的側面を探求する短いドキュメンタリースタイルのフィルムを統合し、プレミアムストリーミングプラットフォームやソーシャルメディアで配信している。この多角的なコンテンツ戦略は、未来的なビジョンを信頼できる示唆に富む物語に根付かせることを目指す。",
-        "> 「単なる視覚化を超え、具体的な可能性の感覚を構築することが私たちの目標でした」とStellar Creative Groupのクリエイティブディレクター、エヴリン・リードは、キャンペーンの技術と願望の融合について述べた。",
-        "このグローバル展開は、Aetheria Expeditionsを、まだ黎明期にあるものの急速に進化する宇宙経済の最前線に位置付けている。地球外居住を遠い夢ではなく、間近に迫ったライフスタイルの選択肢として提示することで、「Cosmic Canvas」は、地球上の贅沢がもはや究極のフロンティアではない新たな消費者層を開拓しようとしている。この戦略は、ブランドロイヤルティが地球の境界を超え、探求と新たな地平線への人間の根源的な欲求に訴えかける未来を予見させる。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "For a Tokyo marketer, the 'Cosmic Canvas' campaign offers a glimpse into high-concept, aspirational branding that transcends traditional product-market fit. While the immediate target audience for off-world living is niche, the strategic use of generative AI for hyper-personalized, immersive experiences holds broader implications. Brands in Japan, particularly those in luxury, automotive, or high-tech sectors, could adapt this model to create bespoke virtual experiences for future products or services, even if they remain terrestrial. The challenge lies in localizing the aspiration; Japanese consumers often prioritize collective well-being and community over individualistic frontierism.",
-        "The campaign's reliance on interactive installations and advanced AR is noteworthy. While Tokyo is accustomed to immersive experiences, the scale and technological sophistication of 'Cosmic Canvas' push boundaries. A Japanese media planner would find that premium OOH spaces in Shibuya or Ginza could host similar installations, but the integration with a truly bespoke AR experience, driven by generative AI, would require significant local development and partnership with specialized tech vendors. The existing infrastructure for such high-fidelity, interactive outdoor media is still nascent compared to more established digital channels.",
-        "Moreover, the underlying consumer behavior assumption—that a significant segment of the population actively aspires to off-world living—may not translate directly. Japanese interest in space tends to be more scientific or nationalistic (e.g., JAXA's achievements) rather than personal colonization. A Tokyo brand manager might explore how to frame such future-oriented concepts within a context that resonates locally, perhaps focusing on environmental sustainability in space or the advancement of human knowledge, rather than purely individualistic luxury. The 'Aetheria Dream Weaver' concept, however, could be adapted for domestic brands to allow consumers to customize future urban living concepts or sustainable product designs, tapping into a different cultural aspiration."
-      ],
-      "ja": [
-        "東京のマーケターにとって、「Cosmic Canvas」キャンペーンは、従来のプロダクト・マーケット・フィットを超越した、高概念で野心的なブランディングの一端を示す。地球外居住の直接的なターゲット層はニッチだが、生成AIを活用した超パーソナライズされた没入型体験の戦略的利用は、より広範な意味を持つ。日本のブランド、特にラグジュアリー、自動車、ハイテク分野の企業は、たとえ地上での製品やサービスであっても、将来の製品やサービスのためにオーダーメイドの仮想体験を創出するこのモデルを応用できるだろう。課題は、その願望をいかにローカライズするかにある。日本の消費者は、個人的な開拓精神よりも、集団の幸福やコミュニティを優先する傾向があるからだ。",
-        "キャンペーンがインタラクティブなインスタレーションと高度なARに依存している点は注目に値する。東京は没入型体験に慣れているが、「Cosmic Canvas」の規模と技術的な洗練度は従来の限界を押し広げている。日本のメディアプランナーは、渋谷や銀座のプレミアムOOHスペースで同様のインスタレーションを展開できると考えるかもしれないが、生成AIによって駆動される真にオーダーメイドのAR体験との統合には、国内での大規模な開発と専門的なテックベンダーとの提携が必要となるだろう。このような高精細なインタラクティブ屋外メディアの既存インフラは、より確立されたデジタルチャネルと比較すると、まだ発展途上である。",
-        "さらに、地球外居住を積極的に志向する層が相当数存在するという根底にある消費者行動の仮定は、そのまま日本に当てはまるとは限らない。日本の宇宙への関心は、個人的な植民よりも、科学的または国家主義的（例：JAXAの功績）な傾向が強い。東京のブランドマネージャーは、このような未来志向のコンセプトを、地域に響く文脈でどのように提示するかを検討する必要があるだろう。純粋な個人的な贅沢ではなく、宇宙での環境持続可能性や人類の知識の進歩に焦点を当てるなどだ。ただし、「Aetheria Dream Weaver」のコンセプトは、国内ブランドが将来の都市生活コンセプトや持続可能な製品デザインを顧客にカスタマイズさせる形で応用し、異なる文化的願望を捉える可能性を秘めている。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Off-world living as a luxury lifestyle, powered by AI.",
-        "ja": "AIで描く、地球外ラグジュアリーライフ。"
-      },
-      "whoForWhat": {
-        "en": "For a brand strategist at a luxury Japanese developer or high-end automotive brand considering how to market aspirational future products that push beyond conventional consumer desires.",
-        "ja": "従来の消費者の欲求を超える、未来のハイエンド製品のマーケティング戦略を模索する、日本の高級デベロッパーや自動車ブランドのブランド戦略担当者向け。"
-      },
-      "vsJapanPlay": {
-        "en": "This campaign differs from typical high-end experiential marketing in Japan by using generative AI for bespoke, speculative future experiences, rather than focusing on real-world luxury events or static digital simulations.",
-        "ja": "日本の一般的なハイエンド体験型マーケティングとは異なり、生成AIでオーダーメイドの投機的な未来体験を提供し、現実の豪華イベントや静的なデジタルシミュレーションに留まらない点が異なる。"
-      },
-      "tokyoTake": {
-        "en": "While the 'off-world' aspiration is currently niche in Japan, the generative AI-driven personalization could inspire luxury brands to create bespoke virtual experiences for high-net-worth clients, perhaps for future smart cities or advanced mobility solutions, rather than space travel. The media channels for such high-fidelity AR installations exist, but the content strategy needs local adaptation to resonate with Japanese collective values.",
-        "ja": "「地球外」という願望は日本ではまだニッチだが、生成AIによるパーソナライゼーションは、ラグジュアリーブランドが富裕層向けにオーダーメイドの仮想体験を創出するヒントとなる。宇宙旅行ではなく、未来のスマートシティや高度なモビリティソリューションに応用できるだろう。高精細ARインスタレーションのメディアチャネルは存在するが、コンテンツ戦略は日本の集合的価値観に響くようローカライズが必要だ。"
-      }
-    },
-    "source": {
-      "name": "Adweek",
-      "url": "https://www.adweek.com/agencies/creator-influencer-agency-mergers-acquisitions-2026/"
-    },
-    "sourceGuid": "https://www.adweek.com/?p=1971549",
-    "status": "published"
-  },
-  {
-    "slug": "human-expertise-as-the-uncopyable-content-edge",
-    "category": "brand",
-    "issue": "Vol. 06",
-    "publishedAt": "2026-11-25T13:18:00.000Z",
-    "readingMinutes": 6,
-    "feature": true,
-    "cover": {
-      "src": "https://martech.org/wp-content/uploads/2025/12/marketing-team-office-marketers-800x452.png",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "Human Expertise as the Uncopyable Content Edge",
-      "ja": "AI時代における「模倣不能なコンテンツ」としての人間的専門性"
-    },
-    "dek": {
-      "en": "As AI commoditizes content creation, brands find new differentiation in capturing authentic human judgment and personal stories through video.",
-      "ja": "AIがコンテンツ制作をコモディティ化する中、ブランドは本物の人間的判断と個人的な物語を動画で捉え、新たな差別化を図る。"
-    },
-    "author": {
-      "en": "ADVERTISE TOKYO Editors",
-      "ja": "ADVERTISE TOKYO 編集部"
-    },
-    "location": {
-      "en": "November 25, 2026",
-      "ja": "2026年11月25日"
-    },
-    "tags": [
-      {
-        "en": "content marketing",
-        "ja": "コンテンツマーケティング"
-      },
-      {
-        "en": "AI",
-        "ja": "AI"
-      },
-      {
-        "en": "brand strategy",
-        "ja": "ブランド戦略"
-      },
-      {
-        "en": "video content",
-        "ja": "動画コンテンツ"
-      }
-    ],
-    "body": {
-      "en": [
-        "MarTech.org recently highlighted the strategic use of video interviews to create proprietary content, positioning it as a defense against generic AI-generated material. This approach emphasizes capturing unique human expertise and personal narratives that artificial intelligence currently cannot replicate.",
-        "The argument centers on differentiation. As AI tools proliferate and content creation becomes commoditized, marketers face a challenge in producing material that stands out. The suggested mechanism involves recording genuine conversations with subject matter experts, customers, and internal thought leaders. This process extracts nuanced insights, real-world experiences, and individual perspectives.",
-        "The practical application involves structured video interviews that delve into specific problems, solutions, and outcomes. Instead of scripted marketing copy, the output is raw, authentic dialogue. This content can then be repurposed across various channels—from long-form articles and podcasts to short social video clips—all while retaining the original speaker's voice and authority.",
-        "> The strategy emphasizes capturing professional judgment, real customer stories, and personal perspectives that AI cannot provide.",
-        "This strategy pushes back against a growing trend of relying on large language models for rapid content generation. While AI excels at synthesizing existing information, it struggles with generating novel insights, expressing empathy, or sharing truly unique personal anecdotes. Competitors relying solely on AI risk producing content that is technically correct but lacks distinctiveness and emotional resonance.",
-        "The underlying premise is that human judgment and lived experience remain the ultimate competitive advantage in content marketing. Brands that invest in capturing these unique assets will build deeper trust and authority. The challenge lies in scaling this human-intensive process without losing authenticity.",
-        "In an era where algorithms increasingly define our digital interactions, the pursuit of truly unique human expression becomes more critical than ever. This drive to capture the irreducible essence of human thought, experience, and creativity extends beyond marketing; it hints at a fundamental human need to leave an uncopyable mark, much like the enduring human impulse to explore frontiers, whether artistic, scientific, or literally off-world."
-      ],
-      "ja": [
-        "MarTech.org は最近、AI 生成コンテンツとの差別化を図る戦略として、動画インタビューの活用を推奨した。これは、人工知能には再現できない独自の人間的専門知識や個人的な物語を捉えることに焦点を当てている。",
-        "この議論の中心は「差別化」にある。AI ツールが普及し、コンテンツ制作がコモディティ化する中で、マーケターは際立つ素材を生み出すという課題に直面している。提案されているメカニズムは、専門家、顧客、社内のソートリーダーとの真の対話を録画することだ。このプロセスを通じて、ニュアンスのある洞察、実世界の経験、そして個々の視点が引き出される。",
-        "具体的な実践としては、特定の問題、解決策、成果に深く踏み込む構造化された動画インタビューを実施する。スクリプトに沿ったマーケティングコピーではなく、生々しく、本物の対話が成果物となる。このコンテンツは、長文記事やポッドキャスト、短いソーシャル動画クリップなど、様々なチャネルで再利用でき、語り手本来の声と権威を保つことができる。",
-        "「> AI には提供できない、専門家の判断、顧客のリアルな物語、そして個人的な視点を捉える。」",
-        "この戦略は、高速なコンテンツ生成のために大規模言語モデルに依存する傾向が高まる現状へのアンチテーゼとなる。AI は既存情報の統合には優れるが、新たな洞察の生成、共感の表現、あるいは真にユニークな個人的な逸話の共有には限界がある。AI のみに頼る競合他社は、技術的には正確でも、独自性と感情的な響きを欠くコンテンツを量産するリスクを抱える。",
-        "根本的な前提は、コンテンツマーケティングにおいて、人間の判断と生きた経験が究極の競争優位であり続けるということだ。これらのユニークな資産を捉えることに投資するブランドは、より深い信頼と権威を築くだろう。課題は、真正性を失うことなく、この人間集約的なプロセスをいかにスケールさせるかにある。",
-        "アルゴリズムがデジタルインタラクションをますます定義する時代において、真にユニークな人間的表現の追求はこれまで以上に重要になる。この、人間の思考、経験、創造性の還元不能な本質を捉えようとする衝動は、マーケティングの枠を超え、芸術的、科学的、あるいは文字通りの「地球外」への探求といった、人間が持つ未踏の領域に足跡を残そうとする根源的な欲求を示唆している。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "The concept of leveraging unique human expertise through video to create uncopyable content resonates strongly in a market like Tokyo, which values authenticity and deep knowledge, yet often defaults to highly polished, carefully scripted communications. While Japanese brands and agencies like Dentsu and Hakuhodo are adept at producing high-quality video content, the emphasis here is less on production value and more on raw, unedited personal judgment. This shifts the focus from a \"campaign\" to a continuous stream of expert insights.",
-        "For a brand manager at a Japanese enterprise, this means re-evaluating internal subject matter experts not just as sources for internal reports, but as public faces of the brand's unique intellectual capital. The challenge lies in overcoming the cultural hesitation to appear \"imperfect\" or unscripted on camera. Agencies like CyberAgent or Septeni, with their strong performance marketing and content creation arms, could find a new niche in developing frameworks for extracting and packaging these expert insights, moving beyond templated blog posts or AI-assisted summaries.",
-        "The real question for Tokyo marketers is whether the Japanese consumer or B2B buyer, accustomed to formal presentations and meticulously crafted messages, will embrace content that prioritizes raw authenticity over polish. The trend towards creator-led content on platforms like YouTube and TikTok suggests a growing appetite for genuine voices. Therefore, the opportunity lies in adapting this video interview approach to suit local nuances, perhaps by pairing it with more structured Q&A formats or leveraging key opinion leaders (KOLs) who are already comfortable sharing personal perspectives, thereby creating a distinct, Japan-specific version of \"uncopyable content.\""
-      ],
-      "ja": [
-        "AI時代における「模倣不能なコンテンツ」として人間的専門性を活用するという考え方は、真正性と深い知識を重んじつつも、しばしば高度に洗練され、慎重にスクリプト化されたコミュニケーションに傾倒しがちな東京市場において、強い共感を呼ぶ。電通や博報堂といった日本の大手代理店は高品質な動画コンテンツ制作に長けているが、ここで強調されるのは、制作価値よりも、加工されていない生の個人的な判断である。これは、「キャンペーン」から専門家の洞察を継続的に発信するストリームへと焦点を移すことを意味する。",
-        "日本の大企業でブランドマネージャーを務める者にとって、これは社内の専門家を単なる内部報告のソースとしてではなく、ブランド独自の知的資本を体現する公の顔として再評価することを意味する。課題は、カメラの前で「不完全」に見えたり、台本なしで話すことへの文化的な抵抗を乗り越えることにある。サイバーエージェントやSepteniのような、パフォーマンスマーケティングとコンテンツ制作に強みを持つ代理店は、テンプレート化されたブログ記事やAI支援の要約を超え、これらの専門家の洞察を引き出し、パッケージ化するための新しいフレームワークを開発することで、新たなニッチを見出すことができるだろう。",
-        "東京のマーケターにとっての本当の問いは、形式的なプレゼンテーションや綿密に作成されたメッセージに慣れ親しんだ日本の消費者やB2Bバイヤーが、洗練さよりも生の真正性を優先するコンテンツを受け入れるかどうかだ。YouTubeやTikTokのようなプラットフォームでのクリエイター主導コンテンツの傾向は、本物の声に対する需要の高まりを示唆している。したがって、この動画インタビューのアプローチを日本のニュアンスに合わせて調整する機会がある。例えば、より構造化されたQ&A形式と組み合わせたり、個人的な視点を共有することに既に慣れているKOL（キーオピニオンリーダー）を活用したりすることで、日本特有の「模倣不能なコンテンツ」バージョンを創造できるだろう。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Human judgment: the last uncopyable content asset.",
-        "ja": "人間の判断：最後の模倣不能なコンテンツ資産。"
-      },
-      "whoForWhat": {
-        "en": "For a Tokyo-based content strategist or brand manager aiming to elevate their brand's thought leadership beyond generic AI-generated copy, seeking methods to capture truly unique insights.",
-        "ja": "AI生成コンテンツからの差別化を目指す東京のコンテンツ戦略担当者やブランドマネージャーが、真に独自の洞察を捉える手法を探る際に。"
-      },
-      "vsJapanPlay": {
-        "en": "This contrasts with the typical Japanese B2B content strategy often relying on text-heavy whitepapers or interviews that are then heavily edited, offering a more direct, authentic video-first approach than usually seen.",
-        "ja": "日本のB2Bコンテンツ戦略は、テキスト中心のホワイトペーパーや編集されたインタビューに頼ることが多いが、これはより直接的で本物の動画ファーストのアプローチを提示する。"
-      },
-      "tokyoTake": {
-        "en": "While Japanese marketers value authenticity, the cultural preference for highly polished content might initially resist raw video interviews. However, as AI content floods the market, the imperative to stand out with genuine human voice will likely drive adoption, especially for brands targeting discerning B2B audiences or high-trust consumer segments.",
-        "ja": "日本のマーケターも真正性を重視するが、高度に洗練されたコンテンツを好む文化が、生の動画インタビューの導入を躊躇させるかもしれない。しかし、AIコンテンツが市場に溢れるにつれ、本物の人間の声で差別化する必然性が高まり、特に目の肥えたB2B層や高い信頼性が求められる消費者セグメントをターゲットとするブランドでは採用が進むだろう。"
-      }
-    },
-    "source": {
-      "name": "MarTech.org",
-      "url": "https://martech.org/how-to-create-expert-content-your-competitors-cant-copy/"
-    },
-    "sourceGuid": "https://martech.org/?p=414690",
     "status": "published"
   }
 ]
