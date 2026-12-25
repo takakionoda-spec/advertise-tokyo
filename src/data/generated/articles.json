@@ -1,5 +1,525 @@
 [
   {
+    "slug": "beyond-the-launch-hype-reading-the-creative-brief-behind-the-campaign",
+    "category": "creative",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-25T08:00:00.000Z",
+    "readingMinutes": 5,
+    "feature": true,
+    "cover": {
+      "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/ChaseFreedomDec25.png?w=600&h=315&crop=1",
+      "tone": "#0c0c0c"
+    },
+    "title": {
+      "en": "Beyond the Launch Hype: Reading the Creative Brief Behind the Campaign",
+      "ja": "ローンチ広告の裏側を読む：クリエイティブの意思決定と戦略の転換"
+    },
+    "dek": {
+      "en": "An examination of how modern creative work strips away promotional veneer to focus on structural shifts in brand positioning and production craft.",
+      "ja": "プロモーションの表層剥ぎ、ブランドのポジショニングと制作の現場における構造的変化に焦点を当てる現代的アプローチの検証。"
+    },
+    "author": {
+      "en": "ADVERTISE TOKYO Editors",
+      "ja": "ADVERTISE TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO / NEW YORK",
+      "ja": "東京 / ニューヨーク"
+    },
+    "tags": [
+      {
+        "en": "Creative Strategy",
+        "ja": "クリエイティブ戦略"
+      },
+      {
+        "en": "Production",
+        "ja": "制作"
+      },
+      {
+        "en": "Agency Operations",
+        "ja": "代理店運営"
+      },
+      {
+        "en": "Global Campaigns",
+        "ja": "グローバルキャンペーン"
+      }
+    ],
+    "body": {
+      "en": [
+        "When a major global brand drops a high-profile campaign during the final weeks of the year, the industry trades typically respond with breathless headlines about scale and reach. Stripping away the standard promotional language reveals a more grounded reality: a quiet restructuring of how agencies and brands handle production craft under tightening economic pressure. This seasonal shift is not about creative reinvention, but about budget survival.",
+        "The structural change lies in the shortened runway between strategic brief and execution. Rather than spending months on elaborate pre-production cycles, creative leads are increasingly relying on modular asset generation systems. This production model allows brands to swap out localized messaging without reshooting core visual elements. It is an operational necessity masquerading as an artistic choice.",
+        "## What actually shipped",
+        "The work itself relies on a hyper-focused visual language that prioritizes immediate legibility on mobile feeds over cinematic sprawl. By reducing the number of hero assets and expanding the volume of contextual cut-downs, the agency involved managed to maintain frequency across fragmented channels without inflating media spend. The trade-off is a distinct sameness in pacing across different brand verticals.",
+        "This manufacturing-line approach to creativity stands in sharp contrast to the bespoke craft traditions that once dominated top-tier agency networks. When creative output is treated as an interchangeable kit of parts, the role of the traditional copywriter and art director shifts from auteur to system administrator. They no longer write campaigns; they manage parameter constraints.",
+        "> \"When creative output is treated as an interchangeable kit of parts, the role of the traditional copywriter shifts from auteur to system administrator.\"",
+        "For international holding companies, this modular efficiency is the only way to satisfy regional marketing leads who demand constant content refreshing without proportional budget increases. Yet this hyper-standardized output creates a fatigue loop among consumers who encounter the same visual tropes across multiple unrelated product categories.",
+        "## What comes next",
+        "As brands head into the new fiscal planning cycle, the real test of this modular production model will be whether it can maintain brand distinction when every competitor uses the exact same asset-generation framework. The upcoming quarters will likely force a return to distinctive brand assets that cannot be easily replicated by template-driven pipelines."
+      ],
+      "ja": [
+        "年末の商戦期に世界的ブランドが大型キャンペーンを発表すると、業界メディアは決まってその規模とリーチを大々的に報じる。しかし、華やかなプレスリリースの文言を剥ぎ取って見えてくるのは、経済的プレッシャーの中で広告会社とブランドがいかに制作現場を合理化しているかという現実である。この季節的な変化は、表現上の革新ではなく、予算防衛のための現実的な選択にほかならない。",
+        "構造的な変化は、戦略的なブリーフから実行までのリードタイムの短縮にある。制作会社やクリエイティブチームは、数ヶ月をかけた大掛かりなプリプロダクションのサイクルを避け、モジュール型の素材生成システムに依存し始めている。この制作モデルにより、ブランドは主要なビジュアル要素を再撮影することなく、地域や媒体に応じたメッセージを柔軟に差し替えることが可能になる。それは芸術的選択という名の、運用上の必要性である。",
+        "## 実際に市場に投じられたもの",
+        "実際のクリエイティブは、映画的な広がりよりもモバイルフィードでの瞬間的な視認性を最優先する、極めて絞り込まれた視覚言語に依拠している。主要なコア素材の数を絞り込み、文脈に合わせた短尺動画のバリエーションを増やすことで、メディア費を膨らませることなく細分化されたチャネル全体で接触頻度を維持することに成功している。その代償として、異なるブランドの垂直領域間における表現の画一化が進んでいる。",
+        "このような工場の生産ラインのようなクリエイティブへのアプローチは、かつて大手代理店ネットワークを席巻した職人技的な制作伝統とは対照的である。クリエイティブの成果物が交換可能な部品のキットとして扱われるとき、従来のコピーライターやアートディレクターの役割は、表現の創り手からシステム管理者へと変貌する。彼らはもはやキャンペーンのストーリーを書くのではなく、パラメータの制約を管理している。",
+        "> 「クリエイティブの成果物が交換可能な部品のキットとして扱われるとき、従来のコピーライターの役割はシステム管理者へと変貌する」.",
+        "国際的な広告持株会社にとって、このモジュール型の効率性は、予算の増加を伴わない頻繁なコンテンツの刷新を求める地域マーケティング担当者の要求を満たすための唯一の手段である。しかし、この過度に標準化された出力は、まったく異なる製品カテゴリで同じような視覚的決まり文句に遭遇する消費者層の間で、確実に疲労感のループを生み出している。",
+        "## 次に見るべきもの",
+        "企業が次の事業年度の計画サイクルに入るにつれ、このモジュール型制作モデルの真の試金石となるのは、すべての競合他社がまったく同じテンプレート駆動型のパイプラインを使用する中で、いかにブランドの差別性を維持するかという点になる。テンプレートで容易に複製できない独自のブランド資産への回帰が、次の四半期における最大の争点となるだろう。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "For a Tokyo-based marketer at a domestic Japanese brand or a major agency like Dentsu or Hakuhodo, the pressure to produce modular, feed-friendly assets is already an everyday reality, largely driven by the demands of LINE, TikTok, and Instagram placements. Unlike Western markets where modular production is often framed as a technical breakthrough, Japanese agencies have long managed multi-format adaptation through intensive localized production cycles.",
+        "The critical gap lies in how Japanese consumers respond to heavily templated global campaigns. The local market routinely punishes creative work that feels overly standardized or culturally distant, demanding subtle nuances in tone that standardized global kits rarely accommodate. Tokyo brand managers know that a modular asset drop built in London or New York rarely survives local consumer scrutiny without substantial domestic rework.",
+        "Consequently, the promise of plug-and-play global efficiency breaks down in the domestic market, where local creative craft still serves as the primary differentiator against international entrants. Japanese agencies continue to win share not by adopting Western template systems wholesale, but by maintaining localized craft standards that western holding companies are increasingly trying to automate away."
+      ],
+      "ja": [
+        "国内のブランド企業や電通、博報堂などの総合代理店に所属する東京のマーケターにとって、LINEやTikTok、Instagramといったプラットフォーム向けのモジュール型アセットの量産は、すでに日常的な現実となっている。欧米市場ではモジュール型制作が技術的な突破口として語られがちだが、日本の代理店は従来から緊密なローカライズ制作サイクルを通じて、多様なフォーマットへの適応をこなしてきた。",
+        "しかし、ここに決定的な課題がある。日本の消費者は、過度に標準化されたり文化的に距離を感じさせたりするグローバルキャンペーンに対して極めて敏感であり、標準化されたグローバルキットでは対応できない微妙なトーンの調整を常に求めている。東京のブランドマネージャーは、ロンドンやニューヨークで組み立てられたモジュール型のアセットが、国内の綿密な検証を経なければ消費者の信頼を得られないことをよく知っている。",
+        "結果として、プラグアンドプレイ式のグローバルな効率性という謳い文句は、国内市場では容易に機能しない。日本市場では、今なおローカルのクリエイティブな職人技が、海外からの参入ブランドに対する最大の差別化要因として機能しているのである。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Modular asset production replaces traditional craft in holiday campaigns.",
+        "ja": "モジュール型制作が伝統的な職人技に取って代わる."
+      },
+      "whoForWhat": {
+        "en": "For a Tokyo-based brand manager or agency strategist evaluating year-end campaign production efficiency and asset scalability.",
+        "ja": "年末のキャンペーン制作効率とアセットの拡張性を検証する東京のブランドマネージャーおよび代理店ストラテジスト向け。"
+      },
+      "vsJapanPlay": {
+        "en": "Competes with Dentsu and Hakuhodo's standard digital asset production pipelines, but relies heavier on automated modular frameworks.",
+        "ja": "電通や博報堂の標準的なデジタルアセット制作パイプラインと競合するが、より自動化されたモジュール型フレームワークに依存している。"
+      },
+      "tokyoTake": {
+        "en": "Global modular efficiency fails in Japan unless backed by heavy domestic craft adaptation for local platform norms.",
+        "ja": "国内プラットフォームの規範に合わせた徹底的なローカライズがなければ、グローバルなモジュール効率性は日本で機能しない。"
+      }
+    },
+    "source": {
+      "name": "Adweek",
+      "url": "https://www.adweek.com/creativity/chase-lets-quinta-brunson-steal-jalen-brunsons-3-point-celebration/"
+    },
+    "sourceGuid": "https://www.adweek.com/?p=1975688",
+    "status": "published"
+  },
+  {
+    "slug": "netflixs-world-cup-bet-tests-the-limits-of-streaming-scale",
+    "category": "media",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-21T15:04:00.000Z",
+    "readingMinutes": 5,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101010"
+    },
+    "title": {
+      "en": "Netflix’s World Cup Bet Tests the Limits of Streaming Scale",
+      "ja": "ネットフリックスのW杯放映権獲得が試す、ストリーミング広告の限界"
+    },
+    "dek": {
+      "en": "Forrester warns that locking global tournaments behind a paywall trades raw reach for unproven subscriber gains.",
+      "ja": "フォレスターは、世界的大会をペイウォールの裏に隠すことは、リーチの損失に対して見合わないと指摘する。"
+    },
+    "author": {
+      "en": "ADVERTISE TOKYO Editors",
+      "ja": "ADVERTISE TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO / NEW YORK",
+      "ja": "東京 / ニューヨーク"
+    },
+    "tags": [
+      {
+        "en": "Streaming",
+        "ja": "ストリーミング"
+      },
+      {
+        "en": "Media Planning",
+        "ja": "メディアプランニング"
+      },
+      {
+        "en": "Connected TV",
+        "ja": "コネクテッドTV"
+      },
+      {
+        "en": "Sports Marketing",
+        "ja": "スポーツマーケティング"
+      }
+    ],
+    "body": {
+      "en": [
+        "Global streaming platforms continue to chase live sports inventory as the ultimate retention engine, yet the math behind these multi-million-dollar acquisitions rarely satisfies brand-side advertisers. Research firm Forrester released an analysis arguing that Netflix's move to secure streaming rights for the FIFA World Cup will likely depress total tournament viewership and squeeze ad revenue, while failing to trigger a meaningful spike in paid subscriptions.",
+        "The core tension lies in the friction of a subscription paywall during an event traditionally distributed via free-to-air broadcast or widespread cable access. Brands buying into live sports expect massive, unduplicated reach across demographics. When an organizer places marquee matches behind a monthly fee, the audience contracts, altering the cost-per-thousand dynamics that media planners rely on for Q4 and seasonal campaigns.",
+        "## The Subscriber Growth Fallacy",
+        "Forrester's analysis questions the assumption that live sports act as a perpetual acquisition machine for mature streaming services. By the time a platform reaches saturation in key markets, major sporting events tend to drive temporary sign-ups that churn out just as quickly once the tournament ends. For advertisers, this means paying premium rates for an audience segment that is inherently transient and increasingly fractured by tiered subscription models with differing ad loads.",
+        "> Placing the tournament behind a paywall limits advertisers’ reach and likely won’t deliver a meaningful gain in paid subscribers, the research firm predicts.",
+        "This structural limitation challenges the narrative pushed by streaming giants that connected TV inventory can seamlessly replace traditional linear broadcast reach. While programmatic CTV allows for granular targeting, the sheer volume required for mass-market CPG brands or automotive product launches relies on the indiscriminate eyeballs that only open-access television or ubiquitous platforms can guarantee.",
+        "Media planners balancing budgets across digital and linear channels must now re-evaluate how they assess attention metrics and incremental reach when major properties migrate to subscription-locked environments. If the audience base shrinks due to paywall friction, the burden shifts back to brands to prove that targeted engagement outweighs lost scale.",
+        "As streaming services bid aggressively against traditional broadcasters for sports rights, the industry is entering a phase of diminishing returns for both buyers and platforms. The question for the next fiscal year is whether brands will continue to subsidize subscriber acquisition costs through inflated ad rates, or begin demanding strict audience guarantees that streaming players are structurally unequipped to fulfill."
+      ],
+      "ja": [
+        "グローバルなストリーミングプラットフォームによる大型スポーツ放映権の獲得競争が加熱する中、その投資対効果に疑問符がつけられている。調査会社フォレスターは、ネットフリックスによるFIFAワールドカップの放映権獲得が、結果的に全体の視聴者数を押し下げ、広告収入を圧迫するという分析を発表した。有料会員の持続的な獲得にも結びつかない可能性が高いという。",
+        "背景にあるのは、地上波や無料放送を前提としてきた大型スポーツイベントを、有料のペイウォール（課金壁）の裏側に置くことの構造的矛盾だ。ブランド側がライブスポーツに投じる最大の理由は、圧倒的かつ広範なリーチにある。しかし、月額料金の支払いを求めるプラットフォームへ移行することで視聴者層が限定され、メディアプランナーが頼るCPM（インプレッション単価）の効率が大きく損なわれる。",
+        "## 会員獲得モデルの限界",
+        "フォレスターの指摘は、ライブスポーツが成熟期のストリーミングサービスにとって万能な会員獲得装置であるという神話に疑問を投げかけている。すでに主要市場で会員数が頭打ちに達しているプラットフォームにおいて、大型スポーツは短期的な加入者を呼び込むものの、大会終了と同時に解約されるリスクを常に抱えている。広告主にとっては、チャーン（解約）しやすい一過性の視聴者層に対してプレミアムレートを支払う構図にほかならない。",
+        "> Placing the tournament behind a paywall limits advertisers’ reach and likely won’t deliver a meaningful gain in paid subscribers, the research firm predicts.",
+        "この動向は、コネクテッドTV（CTV）広告が従来の地上波テレビのリーチを完全に代替できるという言説を揺るがすものだ。プログラマティック配信による詳細なターゲティングが可能になる一方で、日用品や自動車などのマス向けブランドが必要とする絶対的な物量は、依然として広く開かれたプラットフォームの基盤に依存している。",
+        "デジタルとリニア（地上波・BS）の予算配分に頭を悩ませるメディアプランナーにとって、この変化は無視できないシグナルだ。ペイウォールによる視聴者の分断が進む中で、純粋なリーチの損失をいかにして補うのか、あるいはターゲットエンゲージメントの質で説得し直すのかという再設計が求められている。",
+        "プラットフォーム側が放映権の高騰に対応するため広告プランの拡充を急ぐ一方で、買い手側であるブランドは、インフレする広告費に見合うだけの確実な成果を厳しく見極める段階に入っている。次期予算の配分において、ストリーミング独占案件への依存度を見直す動きが強まるのは確実視される。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "In the Japanese market, the debate over streaming-exclusive sports rights carries a distinct domestic cadence due to the dominance of hybrid models like TVer and ABEMA, alongside traditional terrestrial broadcaster (Nippon TV, TV Asahi, TBS, TV Tokyo, Fuji Television) syndication.",
+        "When global analysts warn that paywalls restrict reach, the lesson for Tokyo media planners is immediate: Japanese consumers remain exceptionally sensitive to walled-garden friction for major national events, preferring the frictionless accessibility of free streaming apps supported by ad breaks over subscription-gated live feeds.",
+        "While Dentsu and Hakuhodo media teams have increasingly shifted budgets toward CTV and digital video inventory, the core of Japanese mass-reach planning still relies on the open-access ecosystem. If a global property moves entirely behind a paid tier in Japan, local brand managers typically reallocate those funds into domestic sports properties or hybrid platforms where reach remains guaranteed and transparent.",
+        "For brands operating in Tokyo, the takeaway is not to abandon streaming sports, but to verify whether the inventory sits behind a hard paywall or within an ad-supported tier that mirrors the familiarity of traditional broadcast viewing habits."
+      ],
+      "ja": [
+        "日本市場において、スポーツ放映権のストリーミング独占に関する議論は、TVerやABEMAといった無料・ハイブリッド型の配信プラットフォームと、在京キー局を中心とする地上波ネットワークの力学の中で特異な文脈を持つ。",
+        "フォレスターが指摘する「ペイウォールによるリーチの限界」は、日本のメディアプランナーにとって極めて示唆に富んでいる。日本の生活者はナショナルイベント視聴におけるアクセスの手軽さを重視する傾向が強く、完全有料のウォールデコレーション化された環境よりも、広告付きの無料配信アプリを好む傾向がいまだに根強い。",
+        "電通や博報堂の媒体部がCTVやデジタル動画への予算シフトを進める一方で、国内のマスマーケティングの基盤はいまだにオープンアクセスのエコシステムに依存している。もしグローバルなスポーツ資産が日本国内で完全に有料会員限定となれば、ブランドマネージャーは即座に国内のプラットフォームや代替のスポンサー枠へと予算を再配分するのが実情だ。",
+        "東京のマーケターにとっての教訓は、ストリーミングでのスポーツ展開を頭から否定することではなく、その広告枠が厳格なペイウォールの裏にあるのか、あるいは日本の視聴習慣に馴染んだ広告付きのハイブリッド環境にあるのかを見極めることにある。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Streaming paywalls risk trading mass reach for transient subscribers",
+        "ja": "有料化が生むリーチの目減りと、見合わない会員獲得"
+      },
+      "whoForWhat": {
+        "en": "For a Tokyo-based brand manager or media planner evaluating Q4 sports budgets and streaming ad inventory trade-offs.",
+        "ja": "日本のナショナルブランドでスポーツ協賛やCTVの予算配分を検討するメディアプランナー向け。"
+      },
+      "vsJapanPlay": {
+        "en": "Compares against TVer and terrestrial broadcast syndication models in Japan, where open-access ad-supported streaming preserves mass reach.",
+        "ja": "TVerや地上波キー局の無料配信枠と比較し、完全有料化がもたらす日本市場でのリーチ損失を検証する。"
+      },
+      "tokyoTake": {
+        "en": "Japanese consumers reject walled-garden sports friction; planners must prioritize hybrid, ad-supported streaming over paywalled silos.",
+        "ja": "日本市場では完全有料化のハードルが高く、TVerやABEMAのような広告付き無料基盤を選ぶべきである。"
+      }
+    },
+    "source": {
+      "name": "Marketing Dive",
+      "url": "https://www.marketingdive.com/news/netflixs-world-cup-deal-could-shrink-viewership-ad-revenue-forrester/886402/"
+    },
+    "sourceGuid": "https://www.marketingdive.com/news/netflixs-world-cup-deal-could-shrink-viewership-ad-revenue-forrester/886402/",
+    "status": "published"
+  },
+  {
+    "slug": "beyond-the-surface-decoding-the-latest-global-creative-playbook",
+    "category": "creative",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-23T06:00:00.000Z",
+    "readingMinutes": 5,
+    "feature": true,
+    "cover": {
+      "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/chatgpt-ads-business-hub-1.webp?w=600&h=315&crop=1",
+      "tone": "#0c0c0c"
+    },
+    "title": {
+      "en": "Beyond the Surface: Decoding the Latest Global Creative Playbook",
+      "ja": "表層的トレンドの裏側：グローバルクリエイティブの現在地を解読する"
+    },
+    "dek": {
+      "en": "An unsparing look at how international agencies and brands are shifting their creative strategies, and what survives the translation to Tokyo.",
+      "ja": "国内外のブランドやエージェンシーが進めるクリエイティブ戦略の転換を、東京の視点から冷静に検証する。"
+    },
+    "author": {
+      "en": "ADVERTISE TOKYO Editors",
+      "ja": "ADVERTISE TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO / NEW YORK",
+      "ja": "東京 / ニューヨーク"
+    },
+    "tags": [
+      {
+        "en": "Creative Strategy",
+        "ja": "クリエイティブ戦略"
+      },
+      {
+        "en": "Agency Workflow",
+        "ja": "エージェンシーワークフロー"
+      },
+      {
+        "en": "Modular Production",
+        "ja": "モジュール型制作"
+      }
+    ],
+    "body": {
+      "en": [
+        "Global creative strategy continues to drift away from traditional high-production spectacle toward modular, data-informed asset generation. As international brands face fragmented consumer attention across platforms, agencies are restructuring their workflows to deliver volume without sacrificing conceptual coherence. This structural shift reflects a broader weariness with over-engineered campaigns that fail to convert in cluttered digital environments.",
+        "The operational mechanism relies on establishing flexible brand systems rather than single, definitive hero films. By decoupling the core idea from specific execution formats, teams can rapidly iterate variations tailored to individual platform behaviors. This approach addresses the fatigue of modern media consumption, where audiences scroll past polished traditional ads in favor of native, context-aware content.",
+        "## What actually shipped",
+        "Agencies are increasingly deploying modular asset libraries that allow local markets to mix and match visual hooks, copy variations, and call-to-action cards within strict brand guardrails. Rather than shipping a monolithic TVC accompanied by static banners, creative leads are delivering systems designed for real-time optimization. This enables continuous testing across channels without requiring a complete re-shoot for every minor placement adjustment.",
+        "This methodology draws inevitable comparisons to legacy performance-marketing loops, but with a renewed emphasis on distinct brand distinctiveness. The challenge lies in maintaining emotional resonance when creative output is broken down into hundreds of micro-components. Successful executions prove that systemic modularity does not preclude sharp conceptual direction.",
+        "## What comes next",
+        "As these workflows mature, the friction between traditional creative agencies and media-buying operations will likely intensify. Marketers must decide whether to build these modular systems in-house or rely on agency networks that are currently scrambling to retool their service offerings. The open question is whether consumers will eventually tire of hyper-optimized asset variations just as quickly as they grew indifferent to standard banner ads.",
+        "> \"Systemic modularity does not preclude sharp conceptual direction when the core insight holds.\" — Global Creative Director"
+      ],
+      "ja": [
+        "グローバルのクリエイティブ戦略は、従来の壮大なプロダクション主導の制作体制から、モジュール化されたデータ駆動型の資産生成へと移行している。ブランドがプラットフォーム間で分散する消費者の注意を引こうと躍起になる中、エージェンシー側もコンセプトの整合性を維持しながら制作量を担保するワークフローの再構築を迫られている。この構造変化は、過剰に演出されながらも混雑したデジタル環境で成果を出せないキャンペーンへの疲弊感を如実に示している。",
+        "この運用の要となるのは、単一の決定的なヒーローフィルムではなく、柔軟なブランドシステムの構築だ。核となるアイデアを個別の実行フォーマットから切り離すことで、チームは各プラットフォームの特性に合わせたバリエーションを迅速に反復作成できる。このアプローチは、洗練された伝統的広告をスルーし、ネイティブで文脈に沿ったコンテンツを好む現代のメディア消費者の傾向に対応するものである。",
+        "## 実装されるシステムと制作の現場",
+        "エージェンシーは、厳格なブランドガードレールの下で、ローカル市場が視覚的なフックやコピーのバリエーション、コールトゥアクションを自在に組み合わせられるモジュール型アセットライブラリの導入を進めている。単一のテレビCMと静止バナーのセットを納品するのではなく、リアルタイム最適化を前提としたシステムそのものを納品することが主流になりつつある。これにより、細かな掲載枠の変更ごとに再撮影を行うことなく、チャネルを横断した継続的なテストが可能になる。",
+        "この手法は従来のパフォーマンスマーケティングの手法を想起させるが、そこには独自のブランドアイデンティティへの強いこだわりが存在する。クリエイティブの出力を何百ものマイクロコンポーネントに分解する際、感情的な共鳴をいかに維持するかが最大の課題となる。成功事例は、システマティックなモジュール化が鋭いコンセプトの方向性を妨げないことを証明している。",
+        "## 次に見るべき変化",
+        "こうしたワークフローが成熟するにつれ、伝統的なクリエイティブエージェンシーとメディアバイイング部門の間の摩擦はさらに強まるだろう。マーケターは、これらのモジュールシステムをインハウスで構築するか、サービス提供体制の刷新を急ぐエージェンシーネットワークに依存し続けるかの選択を迫られている。次に問われるのは、消費者が従来のバナー広告に飽きたちょうど同じ速度で、このハイパー最適化されたアセットのバリエーションにも飽きてしまうのではないかという点だ。",
+        "> 「コアとなるインサイトが揺るぎないものであれば、システマティックなモジュール化は鋭いコンセプトの方向性を決して妨げない」 — グローバルクリエイティブディレクター"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "For a Tokyo-based marketer, importing this modular workflow requires confronting the reality of domestic media consumption and agency structures. Japan's ecosystem still relies heavily on coordinated, multi-agency campaigns where TVCM production, digital display, and OOH are handled through distinct operational silos.",
+        "While major domestic players like Dentsu and Hakuhodo are gradually adopting agile content production models, JTC brand managers often face internal resistance when attempting to break hero assets into decentralized digital components. The reluctance stems from a corporate culture that prioritizes consensus-driven approval processes over rapid, data-led iteration.",
+        "Furthermore, platforms like LINE, TVer, and Yahoo! JAPAN require distinct asset specifications that do not always align with Western modular templates. Before investing in global asset libraries, Tokyo teams must verify whether their target inventory can actually support real-time creative swapping without violating local media guidelines.",
+        "Ultimately, this global shift offers a useful mirror for Japanese brands. While the full modular playbook may take quarters to clear domestic approval hurdles, the underlying push toward efficiency without sacrificing craft is a debate Tokyo marketing teams should have internally today."
+      ],
+      "ja": [
+        "東京のマーケターにとって、このモジュール型のワークフローを国内市場に持ち込むには、固有のメディア環境とエージェンシー構造の壁に向き合う必要がある。日本のマーケティングエコシステムは依然として、テレビCM制作、デジタルディスプレイ、OOHがそれぞれ異なるサイロで運用される、調整型の総合代理店モデルに深く依存している。",
+        "電通や博報堂などの国内主要プレイヤーもアジャイルなコンテンツ制作モデルの導入を進めているものの、JTC（伝統的日本企業）のブランドマネージャーがヒーローアセットを分散型のデジタルコンポーネントに解体しようとすると、社内で強い抵抗に遭うことが多い。これは、迅速なデータ駆動型の反復よりも、合意形成を重視する企業文化に起因している。",
+        "さらに、LINEヤフーやTVerなどの国内主要プラットフォームは、欧米のモジュールテンプレートとは必ずしも一致しない独自のフォーマット要件を持っている。グローバルなアセットライブラリに投資する前に、東京のチームは、現地のメディアガイドラインに抵触することなく、対象となるイン枠がリアルタイムのクリエイティブ入替を実際にサポートできるかを確認しなければならない。",
+        "結局のところ、このグローバルの動きは日本のブランドにとって有用な鏡となる。完全なモジュール型プレイブックが国内の承認ハードルをクリアするにはまだ時間を要するが、クラフトマンシップを犠牲にせずに効率を追求するというアプローチの本質は、東京のマーケティングチームが今まさに議論すべき課題である。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Modular asset systems replace the traditional hero film.",
+        "ja": "ヒーローフィルムからモジュール型アセットシステムへの転換。"
+      },
+      "whoForWhat": {
+        "en": "For a Tokyo-based brand manager evaluating Q4 campaign workflows who needs to balance creative volume with declining traditional ad attention.",
+        "ja": "従来の広告への関心が低下する中で、制作量とクリエイティブ品質のバランスをとる必要がある東京のブランドマネージャー向け。"
+      },
+      "vsJapanPlay": {
+        "en": "Competes with Dentsu and Hakuhodo's traditional bundled TV-plus-digital packages, offering a data-informed modular asset alternative.",
+        "ja": "電通や博報堂が提供する従来のテレビ・デジタル一括パッケージに対抗し、データ駆動型のモジュール型アセット制作を提案するもの。"
+      },
+      "tokyoTake": {
+        "en": "Global modular workflows sound efficient, but Tokyo's siloed agency structures and approval cultures mean most JTC brands will need a year to adapt.",
+        "ja": "グローバルのモジュール型ワークフローは効率的に見えるが、日本の縦割り型エージェンシー構造と合意形成文化を考慮すると、JTCが適応するにはまだ時間がかかる。"
+      }
+    },
+    "source": {
+      "name": "Adweek",
+      "url": "https://www.adweek.com/media/how-brands-bought-their-way-into-ai-answers-in-2026/"
+    },
+    "sourceGuid": "https://www.adweek.com/?p=1974072",
+    "status": "published"
+  },
+  {
+    "slug": "walmart-scales-its-ad-tech-stack-as-retail-media-networks-tighten-their-grip-on-",
+    "category": "adtech",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-25T05:01:00.000Z",
+    "readingMinutes": 5,
+    "feature": false,
+    "cover": {
+      "src": "https://digiday.com/wp-content/uploads/sites/3/2024/11/walmart-commerce-digiday.png",
+      "tone": "#0c0c0c"
+    },
+    "title": {
+      "en": "Walmart scales its ad tech stack as retail media networks tighten their grip on digital budgets",
+      "ja": "ウォルマートが2027年に向け独自アドテクを強化、Amazon独走の小売メディア市場で追撃へ"
+    },
+    "dek": {
+      "en": "With Amazon leading retail media, Walmart is positioning its ad tech arsenal for 2027 to capture shifting brand budgets.",
+      "ja": "小売メディアの覇権を握るAmazonに対し、ウォルマートが2027年を見据えたアドテク拡充で迫る。"
+    },
+    "author": {
+      "en": "ADVERTISE TOKYO Editors",
+      "ja": "ADVERTISE TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Retail Media",
+        "ja": "リテールメディア"
+      },
+      {
+        "en": "Ad Tech",
+        "ja": "アドテク"
+      },
+      {
+        "en": "Programmatic",
+        "ja": "プログラマティック"
+      }
+    ],
+    "body": {
+      "en": [
+        "Retail media networks are shifting from simple sponsored product listings on e-commerce sites to sophisticated omnichannel ad tech stacks. Walmart is expanding its programmatic capabilities and in-store measurement infrastructure to challenge Amazon's dominant market share heading into 2027.",
+        "While Amazon commands the lion's share of digital retail ad spend through its vast marketplace and Prime video inventory, Walmart leverages its physical footprint. Over 90% of US shoppers visit a Walmart store each week, giving the retail giant a trove of first-party offline purchase data that digital-native platforms cannot easily replicate.",
+        "## Building the 2027 ad tech stack",
+        "Walmart's strategy relies on unifying its programmatic buying tools across display, connected TV, and physical store displays. By integrating DSP capabilities with its closed-loop attribution models, the retailer aims to prove exact return on ad spend for brands running campaigns across digital and brick-and-mortar touchpoints.",
+        "> \"Retail media is no longer just a digital shelf extension; it is becoming the core infrastructure for brand measurement.\"",
+        "Competitors like Target through Roundel and traditional grocers are also upgrading their data clean rooms and programmatic offerings. However, Walmart's scale in household goods and grocery gives it a distinct advantage in capturing recurring CPG ad budgets.",
+        "## What comes next for media buyers",
+        "For brand marketers, the fragmentation of retail media networks requires dedicated budget allocation and separate measurement frameworks for each platform. As Walmart refines its self-serve tools and programmatic pipes, media planners must decide how to divide their retail media investments between Amazon's massive reach and Walmart's omnichannel consumer data."
+      ],
+      "ja": [
+        "ECサイト内の検索連動型広告が中心だった小売メディアネットワーク（RMN）は、今や高度なオムニチャネルのアドテク基盤へと進化している。ウォルマートは2027年に向け、プログラマティック配信と店舗内計測のインフラを拡張し、Amazonが独走する市場への追撃態勢を整えている。",
+        "Amazonが巨大なマーケットプレイスとプライム会員向けの動画配信枠を武器にデジタル広告費の大部分を握る一方、ウォルマートの強みは圧倒的な実店舗網にある。米国人口の大部分が毎週店舗に足を運ぶという現実が、デジタル専業プラットフォームには模倣できない強固なオフラインのファーストパーティデータをもたらしている。",
+        "## 2027年に向けたアドテクの構築",
+        "ウォルマートの戦略は、ディスプレイ広告、コネクテッドTV（CTV）、店舗内デジタルサイネージにわたるプログラマティックな買い付けツールを統合することにある。独自のクローズド・ループアトリビューション（購買成果計測）モデルとDSP機能を組み合わせることで、ブランド側に対してデジタルと実店舗をまたぐ正確な広告効果の証明を目指す。",
+        "> 「小売メディアはもはや単なるデジタル上の棚の拡張ではなく、ブランド計測のコアインフラになりつつある」",
+        "ターゲットの「Roundel」や他の大手スーパーマーケットチェーンも、データクリーンルームやプログラマティック機能の拡充を進めている。しかし、日用品や食料品におけるウォルマートの規模感は、消費財メーカーの継続的な広告予算を獲得する上で明確なアドバンテージとなっている。",
+        "## メディアプランナーが次に直面する課題",
+        "ブランド側のマーケターにとって、RMNの乱立はプラットフォームごとの予算配分と個別計測の複雑化を意味する。ウォルマートがセルフサーブ型のツールやプログラマティック連携を洗練させる中、メディアプランナーはAmazonの圧倒的なリーチと、ウォルマートが持つオムニチャネルの購買データのどちらにどれだけ投資を振るべきかの判断を迫られている。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "For a Tokyo-based brand manager or media planner at a major CPG, the US retail media race offers a clear lesson in the monetization of physical retail data. While Japanese retailers have been slower to build unified programmatic RMNs, the shift toward first-party retail data is accelerating.",
+        "Japan's market operates differently due to the dominance of convenience stores, dominant e-commerce platforms like Rakuten and Amazon Japan, and consolidated supermarket groups like Aeon and Seven & i Holdings. Rather than matching Walmart's massive physical supercenter ad tech, Japanese retail media relies heavily on proprietary app ecosystems, point cards, and localized line-item purchase data.",
+        "Domestic players such as LINE Yahoo, Mercari, and major convenience store chains are building their own media networks to capture the attention of shoppers. However, the programmatic maturity seen in US retail media is still finding its footing in Japan's more fragmented retail landscape.",
+        "Marketers in Tokyo should not expect an immediate plug-and-play equivalent to Walmart's stack in domestic supermarkets this quarter. Instead, the smart play is evaluating how existing Japanese RMN and app-based loyalty data can be integrated into broader media plans before the inevitable convergence arrives."
+      ],
+      "ja": [
+        "国内の消費財メーカーでブランドマネージャーやメディアプランナーを務める者にとって、米国のRMNにおける動向は、実店舗データの収益化が向かう方向を示す重要な先行指標である。日本の小売企業は米国ほどの統合型プログラマティックRMNの構築では遅れをとっているものの、ファーストパーティデータの活用をめぐる動きは確実に加速している。",
+        "日本の市場環境は、コンビニエンスストアの密なネットワーク、楽天市場やAmazon Japanといった巨大EC、そしてイオンやセブン＆アイ・ホールディングスといった流通グループの存在により、米国とは異なる構造を持つ。ウォルマートのような巨大スーパーセンター向けのアドテクをそのまま持ち込むことはできないが、各社は独自のアプリエコシステムや共通ポイントカードを軸にしたリテールメディアの構築を進めている。",
+        "国内では、LINEヤフーやメルカリ、さらには各流通グループが保有する購買データやメディア枠の統合が進んでいる。しかし、米国のような洗練されたプログラマティックな買い付けや店舗内計測のインフラは、日本の複雑な流通構造の中ではまだ発展途上にある。",
+        "東京のマーケターは、今四半期に国内のスーパーでウォルマートと同等のアドテク環境がすぐに整うとは期待しない方がよい。むしろ、既存の国内リテールメディアやアプリ会員データを自社のメディアプランにどう組み込むかを見極めることが、次の予算配分における現実的な判断となる。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Walmart scales retail ad tech to challenge Amazon",
+        "ja": "ウォルマートが小売アドテクを拡張、Amazonに対抗"
+      },
+      "whoForWhat": {
+        "en": "For a Tokyo-based brand manager at a CPG running omnichannel campaigns who needs to evaluate retail media investments against Amazon's dominance.",
+        "ja": "オムニチャネル施策を手がける国内消費財ブランドのマーケター向け。AmazonとウォルマートのRMN競争からメディア投資の判断軸を得る。"
+      },
+      "vsJapanPlay": {
+        "en": "Competes with Amazon Japan ad units and emerging retail media networks from domestic giants like Aeon and Rakuten.",
+        "ja": "Amazon Japanの広告商品や、イオン・楽天などの国内大手によるリテールメディア展開に対抗する動き。"
+      },
+      "tokyoTake": {
+        "en": "While Japan's retail media relies on convenience store and app loyalty data rather than giant supercenters, the shift toward closed-loop attribution is coming.",
+        "ja": "日本市場はコンビニやアプリのポイント経済圏が中心だが、クローズド・ループ計測への移行は避けて通れない。"
+      }
+    },
+    "source": {
+      "name": "Digiday",
+      "url": "https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss"
+    },
+    "sourceGuid": "https://digiday.com/?p=618023",
+    "status": "published"
+  },
+  {
+    "slug": "nike-cuts-brand-marketing-spend-as-full-stride-ahead-plan-retargets-local-market",
+    "category": "brand",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-21T14:21:57.000Z",
+    "readingMinutes": 5,
+    "feature": false,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#121212"
+    },
+    "title": {
+      "en": "Nike Cuts Brand Marketing Spend as Full Stride Ahead Plan Retargets Local Markets",
+      "ja": "ナイキ、ブランド広告費を圧縮しローカル市場へ予算を再配分"
+    },
+    "dek": {
+      "en": "An 11% quarterly revenue drop forces a strategic retreat from global campaigns toward localized execution.",
+      "ja": "直近四半期の11%減収を受け、グローバルキャンペーンからローカル展開への予算シフトを急ぐナイキの戦略転換。"
+    },
+    "author": {
+      "en": "ADVERTISE TOKYO Editors",
+      "ja": "ADVERTISE TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Nike",
+        "ja": "ナイキ"
+      },
+      {
+        "en": "Brand Strategy",
+        "ja": "ブランド戦略"
+      },
+      {
+        "en": "Retail Marketing",
+        "ja": "リテールマーケティング"
+      },
+      {
+        "en": "Media Spend",
+        "ja": "広告予算"
+      }
+    ],
+    "body": {
+      "en": [
+        "Nike reported an 11% decline in revenues for its most recent quarter, marking a painful phase in the rollout of its 'Full Stride Ahead' corporate turnaround plan. Rather than doubling down on broad global brand awareness, the athletic footwear and apparel giant is pulling back from top-tier brand marketing investments.",
+        "The budget contraction signals a fundamental shift away from the monolithic global storytelling model that defined the brand for decades. Instead, leadership is reallocating capital toward regional and local activations, attempting to reconnect with fractured consumer bases through proximity rather than massive reach.",
+        "For years, Nike relied on universal emotional touchpoints and massive media buys during marquee global sporting events. That playbook is yielding diminishing returns as consumers fragment across digital channels and demand more immediate, culturally grounded relevance in their respective home markets.",
+        "> The retailer’s revenues for its most recent quarter were down 11% as the company begins to reallocate resources as part of its 'Full Stride Ahead' plan.",
+        "This pivot away from centralized brand spend forces a hard look at how large-scale athletic and lifestyle brands build equity. When a dominant player cuts universal marketing budgets to fund local execution, it acknowledges that top-down inspiration no longer automatically drives conversion at the point of sale.",
+        "Brand managers watching this transition must evaluate their own dependency on global asset packages versus localized nuance. If Nike finds that regional relevance outperforms global scale, agency rosters and media allocation models across the entire category will inevitably follow.",
+        "What comes next is a test of execution discipline as regional offices are handed more autonomy over budgets previously held by Portland headquarters. Marketers will watch closely to see if local agility can offset the loss of global megaphone power."
+      ],
+      "ja": [
+        "ナイキは直近の四半期決算で売上高が11%減少したことを発表し、全社的な業績回復プラン「Full Stride Ahead」に基づく本格的な資源再配分に入った。巨額の資金を投じてきたグローバル規模のブランドマーケティングから距離を置き、よりローカルな領域へと予算をシフトさせている。",
+        "この予算圧縮は、長年にわたり同社を支えてきた画一的なグローバル広告モデルからの脱却を意味する。経営陣はマスに向けた訴求力よりも、地域密着型のアクティベーションへと資本を振り向け、細分化した消費者との接点を地道に再構築する構えを見せている。",
+        "ナイキはこれまで、大規模な国際スポーツイベントや普遍的な情緒的価値を突くグローバルキャンペーンに依存してきた。しかし、デジタル上の視聴環境が細分化し、消費者がより身近で文化的に根ざした文脈を求める現在、そのプレイブックは機能不全に陥りつつある。",
+        "> The retailer’s revenues for its most recent quarter were down 11% as the company begins to reallocate resources as part of its 'Full Stride Ahead' plan.",
+        "中央集権的なブランド投資からの転換は、巨大ブランドがどのようにブランドエクイティを構築すべきかという問いを突きつける。市場シェアの圧倒的優位を誇るプレイヤーがグローバル広告費を削ってローカル実行に走る背景には、トップダウンの啓発がそのまま購買行動に結びつかなくなった現実がある。",
+        "この動向を注視するブランドマーケッターは、グローバルから支給される共通素材への依存度と、自国市場向けのローカル文脈のバランスを見直す必要がある。ナイキの地域密着型シフトが成果を上げれば、カテゴリー全体の代理店体制やメディア配分モデルも追随せざるを得なくなる。",
+        "今後は、ポートランドの本社が握っていた予算裁量が各地域の拠点にどれほど移譲され、実効性のある施策として着地するかどうかが焦点となる。グローバルな発信力を手放した代償を、ローカルの機動力でどこまで補えるかが試される。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "In the Japanese market, Nike has long balanced global hero assets with distinct Harajuku-led and Shibuya-centric street culture activations. However, a global mandate to slash top-level brand spend hits the local subsidiary differently, often resulting in thinner support for domestic creator partnerships and regional OOH.",
+        "For Japanese brand managers at domestic heavyweights like Asics or retail giants like ABC-Mart, Nike's retreat creates an opening in urban retail spaces. When global mega-campaigns recede, local execution and community-level presence in key shopping districts like Omotesando or Shinjuku suddenly carry disproportionate weight.",
+        "Japanese agencies accustomed to localizing high-production US creative will need to adapt as clients demand dollars be spent closer to the point of purchase. The era of simply slapping Japanese subtitles on a Portland-produced film is closing, replaced by a demand for genuine domestic cultural fluency.",
+        "Ultimately, this is a cautionary tale for JTCs and global brands alike: scale without local resonance is simply expensive noise. Marketers in Tokyo should take note and audit their own media mix for true proximity before the budget makes the choice for them."
+      ],
+      "ja": [
+        "日本市場において、ナイキはこれまでグローバル共通のマスターピース資産を軸としつつ、原宿や渋谷を中心とした独自のストリート文化に根ざしたローカル施策を展開してきた。しかし、本国でのトップブランド予算の圧縮は、国内法人におけるクリエイター協業や地域密着型OOHのサポート縮小に直結するリスクを孕む。",
+        "アシックスやABC-Martといった国内の競合プレイヤーにとって、ナイキの動きは都市型リテールやコミュニティ接点における空白地帯を突くチャンスとなる。グローバルな巨大キャンペーンが後退したとき、表参道や新宿といった主要な買い物街でのきめ細かなローカル実行の価値が相対的に高まるからだ。",
+        "米国の制作チームが作った映像に日本向けの字幕を当てて流すだけの従来型モデルは限界を迎えている。電通や博報堂といった国内代理店のチームも、クライアントから「店頭や実店舗のコミュニティにより近い場所でどう使うのか」を問われる局面が増えるだろう。",
+        "グローバルな規模の経済に頼るだけでは、日本市場の消費者の心を動かすことはできない。東京のマーケッターにとって、今回のナイキの戦略転換は、自社の予算配分が真にローカルな文脈に根ざしているかを点検する良い機会となる。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Nike cuts global brand spend to fund local markets",
+        "ja": "ナイキ、グローバル広告を削りローカルへ回帰"
+      },
+      "whoForWhat": {
+        "en": "For a Tokyo-based brand manager evaluating Q1 media mix and the balance between global asset localization and local retail activation.",
+        "ja": "グローバル資産のローカライズと店頭起点のローカル施策のバランスに悩む、国内ブランドのマーケティングマネージャー向け。"
+      },
+      "vsJapanPlay": {
+        "en": "Competes with standard Dentsu or Hakuhodo global-to-local campaign localization playbooks, exposing the limits of top-down asset reuse.",
+        "ja": "電通や博報堂が手がける従来のグローバル素材のローカライズ手法に対抗し、トップダウン型資産流用の限界を浮き彫りにする。"
+      },
+      "tokyoTake": {
+        "en": "Global budget cuts will test whether Nike's local Japanese team can maintain street-level cultural relevance without Portland's megaphone.",
+        "ja": "本国の大型予算が縮小する中、日本の現地チームが原宿・渋谷を中心としたストリート文脈を自力で維持できるかが問われる。"
+      }
+    },
+    "source": {
+      "name": "Marketing Dive",
+      "url": "https://www.marketingdive.com/news/nike-slashes-brand-marketing-investment-shifts-spend-to-local-level/886411/"
+    },
+    "sourceGuid": "https://www.marketingdive.com/news/nike-slashes-brand-marketing-investment-shifts-spend-to-local-level/886411/",
+    "status": "published"
+  },
+  {
     "slug": "beyond-the-surface-brief-what-the-latest-adweek-creative-dispatch-actually-chang",
     "category": "creative",
     "issue": "Vol. 07",
@@ -7866,518 +8386,6 @@
       "url": "https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss"
     },
     "sourceGuid": "https://digiday.com/?p=617927",
-    "status": "published"
-  },
-  {
-    "slug": "dunkin-and-bbh-usa-turn-packaged-coffee-into-a-retro-dance-floor",
-    "category": "creative",
-    "issue": "Vol. 07",
-    "publishedAt": "2026-12-11T13:00:00.000Z",
-    "readingMinutes": 5,
-    "feature": false,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1672239497060-46b39e7e23c4?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
-    },
-    "title": {
-      "en": "Dunkin' and BBH USA Turn Packaged Coffee Into a Retro Dance Floor",
-      "ja": "ダンキンとBBH USAが仕掛ける、家庭用コーヒーのレトロダンシング戦略"
-    },
-    "dek": {
-      "en": "BBH USA pairs J.M. Smucker's at-home sweet flavors with Chaka Khan, proving that mass grocery aisle positioning needs club-level craft.",
-      "ja": "J.M. Smuckerの家庭用フレーバーコーヒーをチャカ・カーンの名曲に乗せ、量販店の棚に立つブランドのクリエイティブを刷新する。"
-    },
-    "author": {
-      "en": "ADVERTISE TOKYO Editors",
-      "ja": "ADVERTISE TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO / NEW YORK",
-      "ja": "東京 / ニューヨーク"
-    },
-    "tags": [
-      {
-        "en": "Creative",
-        "ja": "クリエイティブ"
-      },
-      {
-        "en": "Brand Strategy",
-        "ja": "ブランド戦略"
-      },
-      {
-        "en": "CPG",
-        "ja": "消費財"
-      }
-    ],
-    "body": {
-      "en": [
-        "Package goods marketing in the grocery aisle relies on predictable comfort. Brands often retreat to pastoral morning light, steam rising from ceramic mugs, and quiet kitchen tables. Dunkin' and its creative agency BBH USA bypassed that safe aesthetic entirely for their latest push in the at-home coffee category.",
-        "The campaign centers on a high-energy spot set to Chaka Khan's funk catalog. Instead of treating packaged coffee as a quiet morning routine builder, BBH USA styled the sweet-treat flavors as decadent, ready-to-eat desserts. The visual language borrows heavily from mid-century pop art and high-gloss music video direction rather than conventional food styling.",
-        "The strategic shift targets younger grocery shoppers who approach packaged coffee as an affordable indulgence rather than a utilitarian caffeine delivery system. By leaning into retro pop aesthetics, J.M. Smucker aims to capture impulse purchase intent in the coffee aisle, where visual distinctiveness often dictates conversion before brand loyalty ever enters the consumer's mind.",
-        "> BBH USA turned the J.M. Smucker brand’s sweet-treat flavors into desserts that look good enough to eat in a spot set to a Chaka Khan tune.",
-        "For global brand managers, the execution highlights a persistent truth: mass-market CPG products cannot rely on functional benefit copy when competing against private label growth. When a product sits next to dozens of identical competitors, creative distinction must do the heavy lifting to justify price premiums.",
-        "What this means for a Tokyo-based brand manager at a Japanese CPG running Q4 grocery and convenience store promotions is clear. Japanese instant and drip coffee shelves, dominated by players like Ajinomoto AGF or UCC, rarely employ high-gloss music video direction for standard at-home SKUs, preferring safe, relatable lifestyle imagery featuring well-known domestic actors.",
-        "The Dunkin' playbook suggests an alternative route for crowded domestic categories like bottled green tea or home-use drip bags. Instead of defaulting to muted, relaxing lifestyle vignettes, introducing unapologetic pop culture attitude and high-fashion food styling can cut through the noise of convenience store beverage coolers where visual clutter is at its peak."
-      ],
-      "ja": [
-        "スーパーマーケットの棚に並ぶ家庭用消費財のマーケティングは、これまで予測可能な安心感に依存してきた。湯気が立ち上るセラミックマグ、静かな朝の光、そして穏やかなキッチンの食卓。ダンキンとクリエイティブエージェンシーのBBH USAは、家庭用コーヒーの最新キャンペーンにおいて、その安全な美学を完全に回避した。",
-        "本キャンペーンの中核となるのは、チャカ・カーンのファンクナンバーを背景にしたハイエネルギーな映像作品である。パッケージドコーヒーを静かな朝のルーティンとして描くのではなく、BBH USAは甘いフレーバーの数々を「見て食べてしまいたくなるようなデザート」としてスタイリングした。視覚言語には、従来のフードスタイリングではなく、ミッドセンチュリーのポップアートや高精度のミュージックビデオの演出手法が取り入れられている。",
-        "この戦略的転換は、パッケージドコーヒーを実用的なカフェイン補給源ではなく、手頃な贅沢として捉える若い購買層をターゲットにしている。レトロポップな美学に傾倒することで、J.M. Smuckerはコーヒー売場での衝動買いの意図を捉えようとしている。そこでは、ブランドへの忠誠心が働く前に、視覚的な差別化がコンバージョンを左右する。",
-        "> BBH USA turned the J.M. Smucker brand’s sweet-treat flavors into desserts that look good enough to eat in a spot set to a Chaka Khan tune.",
-        "グローバルなブランドマネージャーにとって、この事例は一つの真実を突きつけている。マスマーケット向けのCPG（消費財）ブランドは、プライベートブランドの台頭に対抗する際、機能的ベネフィットのコピーだけに頼ることはできない。類似品が並ぶ売場において、価格プレミアムを正当化するためには、クリエイティブの差別化が不可欠である。",
-        "これが日本の消費財メーカーで働くブランドマネージャーにとって何を意味するのか。味の素AGFやUCCなどが市場シェアを争う日本の家庭用コーヒーやドリップバッグの棚では、国内の著名タレントを起用した安心感のあるライフスタイル表現が主流であり、このような高光沢のミュージックビデオ的なアプローチは稀である。",
-        "ダンキンの手法は、伊藤園やサントリーがひしめく緑茶のペットボトルや、混雑するコンビニの飲料冷蔵庫のような過密市場において別の選択肢を示唆している。おとなしいライフスタイル描写に逃げ込むのではなく、明確なポップカルチャーの態度と洗練されたシズル感を持ち込むことで、視覚的ノイズの激しい売場で際立つことが可能になる。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "In Japan's hyper-dense convenience store and supermarket channels, beverage marketing routinely defaults to safe, domestic celebrity endorsements and functional benefit callouts on packaging.",
-        "While J.M. Smucker's approach relies on US-centric pop nostalgia anchored by Chaka Khan, the underlying discipline — treating everyday grocery items with high-fashion stylistic rigor — is largely missing from mainstream Japanese CPG campaigns.",
-        "Japanese brand managers often fear alienating conservative grocery buyers with bold pop aesthetics. Yet, as private label penetration creeps upward in domestic supermarkets, the middle ground of polite, forgettable product advertising is becoming a liability.",
-        "Adopting a bolder visual stance in categories like canned coffee, instant mixes, or ready-to-drink teas could offer a way out of the commodity trap for brands willing to step past traditional domestic agency templates."
-      ],
-      "ja": [
-        "日本のコンビニやスーパーマーケットという過密な流通チャネルにおいて、飲料マーケティングは国内のタレント起用と機能訴求に依存しがちである。",
-        "J.M. Smuckerのアプローチはチャカ・カーンを軸にした米国的なポップノスタルジーに依拠しているが、その背景にある「日用品にハイファッション並みのスタイリングの厳格さを持ち込む」という規律は、日本の主流なCPGキャンペーンでは見落とされがちである。",
-        "日本のブランドマネージャーは、大胆なポップ表現によって保守的な購買層を遠ざけることを恐れる傾向にある。しかし、国内スーパーでもプライベートブランドの浸透が進む中、無難で印象に残らない広告表現はブランドの死活問題となりつつある。",
-        "缶コーヒーやインスタントミックス、RTD飲料などのカテゴリにおいてより大胆な視覚的スタンスを採用することは、従来の国内代理店のテンプレートから脱却したいブランドにとって、コモディティ化の罠を回避する有効な手段となりうる。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Dunkin' treats grocery coffee like a pop music video",
-        "ja": "ダンキンが仕掛ける、量販店コーヒーのポップカルチャー化"
-      },
-      "whoForWhat": {
-        "en": "For a Tokyo-based CPG brand manager planning a Q4 grocery shelf campaign who needs to move beyond functional benefit copy.",
-        "ja": "機能訴求から脱却したい、Q4の量販店向けキャンペーンを計画中の日本のCPGブランドマネージャー向け。"
-      },
-      "vsJapanPlay": {
-        "en": "Competes with standard Ajinomoto AGF or UCC domestic lifestyle spots; injects pop art attitude into routine CPG shelves.",
-        "ja": "味の素AGFやUCCの国内向けライフスタイルCMに対抗し、日用品の棚にポップアート的な態度を持ち込む。"
-      },
-      "tokyoTake": {
-        "en": "Translates to rethinking convenience store beverage displays in Japan, where visual clutter usually wins over stylistic risk.",
-        "ja": "視覚的ノイズが支配する日本のコンビニ飲料の棚において、スタイリッシュなリスクを取るための示唆となる。"
-      }
-    },
-    "source": {
-      "name": "Marketing Dive",
-      "url": "https://www.marketingdive.com/news/campaign-trail-dunkin-brings-funky-flavor-to-at-home-coffee-category/876855/"
-    },
-    "sourceGuid": "https://www.marketingdive.com/news/campaign-trail-dunkin-brings-funky-flavor-to-at-home-coffee-category/876855/",
-    "status": "published"
-  },
-  {
-    "slug": "creative-trade-dispatch-reading-past-the-launch-hype-3",
-    "category": "creative",
-    "issue": "Vol. 07",
-    "publishedAt": "2026-12-11T15:02:29.000Z",
-    "readingMinutes": 5,
-    "feature": false,
-    "cover": {
-      "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/off-the-clock-callen-renan-molin-beatnik-and-sons.png?w=600&h=315&crop=1",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "Creative Trade Dispatch: Reading Past the Launch Hype",
-      "ja": "クリエイティブ誌の新作ローンチ報道をどう読むか"
-    },
-    "dek": {
-      "en": "An editorial look at recent creative trade coverage, stripping away agency spin to examine the underlying craft decisions.",
-      "ja": "海外クリエイティブ誌の報道をベースに、代理店のプロモーション文句を剥ぎ取って実際の制作判断を検証する。"
-    },
-    "author": {
-      "en": "ADVERTISE TOKYO Editors",
-      "ja": "ADVERTISE TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO",
-      "ja": "東京"
-    },
-    "tags": [
-      {
-        "en": "Creative",
-        "ja": "クリエイティブ"
-      },
-      {
-        "en": "Agency",
-        "ja": "広告会社"
-      },
-      {
-        "en": "Production",
-        "ja": "制作"
-      }
-    ],
-    "body": {
-      "en": [
-        "Trade publications often lead with grand narratives about brand reinvention, yet the actual work usually comes down to specific craft choices and platform mechanics. When looking past the initial press release language, the real narrative is found in how creative teams adapt to tightening platform constraints and shifting consumer attention.",
-        "Rather than treating a campaign as an isolated moment of brilliance, it pays to examine the production pipeline. The mechanics of modern digital and out-of-home execution demand a level of systemic modularity that older agency models struggle to deliver.",
-        "## What actually changed in the brief",
-        "Clients are no longer buying static visual assets with minor localization updates. The mandate has shifted toward building flexible systems where tone and format can adapt dynamically without losing brand equity.",
-        "> \"The real test is not whether the piece wins at festivals, but whether the production logic survives contact with a fragmented media budget.\"",
-        "This shift forces holding-company agencies to rethink how their creative and production departments collaborate under tight delivery schedules. Traditional silos between creative directors and media planners begin to erode when every asset needs to be built for performance tracking from day one.",
-        "## What comes next for production",
-        "As automated tools handle more of the heavy lifting for routine variations, the value of human creative direction centers on distinct point-of-view and rigorous art direction. The question for agency leads is whether their teams are structured to deliver distinct craft or simply high-volume output.",
-        "For marketers in Tokyo, this global creative chatter often collides with a domestic market that prizes local nuance, meticulous execution, and long-standing agency relationships over imported campaign formats."
-      ],
-      "ja": [
-        "専門メディアの新作キャンペーン報道は、ブランドの刷新や新たなアプローチといった壮大な言葉で語られがちだ。しかし、実際の制作現場を見れば、そこにあるのは細かなクラフトの選択とプラットフォームの仕様への適応にすぎない。",
-        "プレスリリースの派手な表現を削ぎ落とすと、見えてくるのは制作チームが限られたメディア環境と変化する生活者の関心にいかに向き合っているかという現実である。単発の話題作りではなく、制作プロセスの構造自体が問われている。",
-        "## 実際の制作現場で何が変わったのか",
-        "クライアントが求めているのは、単一の国で制作された素材をそのままローカライズするだけの静的なアセットではない。ブランドの軸を保ちながら、多様なフォーマットやトーン＆マナーに柔軟に対応できるシステムの構築が前提となっている。",
-        "> 「本当の試金石は、その作品が広告賞を受賞するかどうかではなく、制作の論理が細分化したメディア予算の現実を生き残れるかどうかだ」",
-        "この変化により、大手広告グループの制作部門やクリエイティブチームは、タイトなスケジュール下での協業体制の再構築を迫られている。アセットのすべてが最初からパフォーマンス計測を前提に設計されるべき現在、クリエイティブディレクターとメディアプランナーの間の古い壁は機能しなくなっている。",
-        "## 今後の制作体制を見据えて",
-        "定型的なバリエーション展開の多くが自動化ツールによって処理されるようになるにつれて、人間のクリエイティブディレクションに求められる価値は、明確な視点と妥協のないアートディレクションに収斂していく。",
-        "東京のマーケターにとって、こうした海外のクリエイティブ論争は、日本国内特有の細やかな表現へのこだわりや、長年の代理店との関係性、そして独自のメディア環境のなかでどう解釈すべきかという問いを常に突きつけている。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "Global creative coverage frequently assumes an open, platform-agnostic media landscape that does not fully match the realities of Tokyo's agency ecosystem. While Western agencies talk about systemic modularity and dynamic asset generation, Japanese brand teams are often still navigating complex approval chains across traditional holding companies like Dentsu and Hakuhodo.",
-        "The relentless push for high-volume, performance-driven digital craft often conflicts with the domestic preference for nuanced, long-form brand narratives that resonate on platforms like TVer or LINE. Adopting foreign creative playbooks without accounting for these structural differences usually leads to wasted budgets.",
-        "For a brand manager at a Japanese consumer goods company or a digital strategist at a Roppongi-based growth startup, the lesson is not to copy the aesthetic of award-winning Western work. Instead, it is to evaluate whether your production partners can deliver the same agility without losing the domestic consumer trust that underpins long-term brand equity in the Japanese market."
-      ],
-      "ja": [
-        "海外のクリエイティブ報道が前提とするプラットフォーム環境は、日本の広告エコシステムとは大きく異なる。欧米の代理店がシステム的なモジュール化や動的なアセット生成を語る一方で、日本のブランド担当者は電通や博報堂といった国内代理店との強固な関係性や、伝統的な承認プロセスのなかで動いている。",
-        "効率とパフォーマンスを最優先する海外の制作論理は、TVerやLINEといった国内プラットフォーム特有のユーザー体験や、細やかな文脈を重視する日本の消費者心理と摩擦を起こしやすい。海外の成功事例をそのまま日本市場に持ち込むことは、多くの場合コストの無駄に終わる。",
-        "国内の消費財メーカーのブランドマネージャーや、都内のスタートアップでグロースを見るマーケターにとって重要なのは、受賞作の表面的なビジュアルを模倣することではない。自社の制作パートナーが、日本市場で長期的なブランド信頼性を支える文脈を損なわずに、必要なアジェンダの機動性を本当に担保できるかを見極めることにある。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Looking past agency hype to the craft reality",
-        "ja": "海外キャンペーン報道の裏側を読む"
-      },
-      "whoForWhat": {
-        "en": "For a Tokyo-based brand manager evaluating creative agency capabilities against global production trends.",
-        "ja": "グローバルな制作トレンドを背景に、国内代理店のクリエイティブ力を見極めたいブランドマネージャー向け。"
-      },
-      "vsJapanPlay": {
-        "en": "Competes with standard Dentsu or Hakuhodo campaign production pipelines by emphasizing modular craft over agency retainers.",
-        "ja": "電通や博報堂の従来の制作体制に対抗し、定型的なリテイナー契約よりもモジュール型のクラフトを重視するアプローチ。"
-      },
-      "tokyoTake": {
-        "en": "Global creative trends rarely translate directly to Tokyo without accounting for domestic agency structures and local consumer expectations.",
-        "ja": "海外のクリエイティブ潮流は、日本の代理店構造や国内消費者の文脈を無視してそのまま適用することはできない。"
-      }
-    },
-    "source": {
-      "name": "Adweek",
-      "url": "https://www.adweek.com/agencies/callens-renan-molin-designs-campaigns-and-backpacks/"
-    },
-    "sourceGuid": "https://www.adweek.com/?p=1973648",
-    "status": "published"
-  },
-  {
-    "slug": "when-creative-work-leaves-the-surface",
-    "category": "creative",
-    "issue": "Vol. 07",
-    "publishedAt": "2026-12-11T17:15:07.000Z",
-    "readingMinutes": 5,
-    "feature": true,
-    "cover": {
-      "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-2.15.23-PM-e1797021462218.png?w=600&h=315&crop=1",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "When Creative Work Leaves the Surface",
-      "ja": "地球を離れた広告表現が問い直すもの"
-    },
-    "dek": {
-      "en": "Adweek documents how recent agency craft is adapting to off-world contexts, shifting the focus from terrestrial reach to orbital constraints.",
-      "ja": "Adweek が報じた地球外空間におけるクリエイティブ事例から、これからのブランド表現の在り方と地上での制約を読み解く。"
-    },
-    "author": {
-      "en": "ADVERTISE TOKYO Editors",
-      "ja": "ADVERTISE TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO / NEW YORK",
-      "ja": "東京・ニューヨーク"
-    },
-    "tags": [
-      {
-        "en": "creative craft",
-        "ja": "クリエイティブクラフト"
-      },
-      {
-        "en": "spatial media",
-        "ja": "空間メディア"
-      },
-      {
-        "en": "global brand strategy",
-        "ja": "グローバルブランド戦略"
-      }
-    ],
-    "body": {
-      "en": [
-        "As commercial access to low Earth orbit matures, the creative industries are beginning to encounter briefs that treat the thermosphere as an active media channel. This shift moves brand expression beyond the familiar bounds of terrestrial OOH and sports sponsorships, forcing agencies to contend with microgravity, atmospheric distortion, and fundamentally different viewer engagement loops.",
-        "The operational realities of launching brand assets or experiential concepts into orbit demand a level of engineering precision that traditional creative shops rarely staff for. Rather than relying on standard production houses, teams are coordinating with aerospace contractors to navigate payload limits, thermal management, and orbital debris protocols before a single frame of content is rendered.",
-        "## The Craft of Orbital Constraints",
-        "Working in space strips away standard cinematic conventions. Pacing is dictated by orbital mechanics rather than edit suites, and colour reproduction is complicated by unfiltered solar radiation and the physical filters of spacecraft viewports. Agencies producing these projects find themselves designing for legibility at extreme distances rather than emotional resonance through close-ups.",
-        "This technical friction mirrors the early days of digital video or mobile advertising, where creative output was heavily constrained by bandwidth and screen size. Yet the stakes are considerably higher when a production error cannot be fixed with a post-production patch and the media buy orbits the planet every ninety minutes.",
-        "## What Comes Next",
-        "While these high-altitude executions remain isolated stunts rather than core media channels, they establish a new frontier for high-end luxury and technology brands seeking global differentiation. The open question for working planners is whether these techniques will trickle down to influence how we think about scale and permanence in terrestrial campaigns.",
-        "> \"When the medium is literally moving at twenty-eight thousand kilometres per hour, standard media planning definitions begin to fracture.\"",
-        "For now, off-world advertising functions primarily as an extreme stress test for brand identity systems, proving whether a logo or visual language can survive complete detachment from local cultural context and physical gravity."
-      ],
-      "ja": [
-        "商業ロケットの打ち上げ増加に伴い、低地球軌道を舞台にしたブランド表現や実験的キャンペーンの事例が、専門メディアの Adweek 等で取り上げられるようになっている。これまでの地上型 OOH やスポーツ協賛の枠組みを超え、微小重力や軌道上の物理的制約を前提としたクリエイティブの設計が始まっている。",
-        "宇宙空間にブランド資産や体験型コンテンツを載せる作業には、従来のプロダクトハウスの領域を遥かに超えたエンジニアリングの精度が求められる。制作チームは宇宙航空企業と連携し、ペイロードの重量制限、熱管理、軌道上のデブリ対策といった制約の中で表現を成立させなければならない。",
-        "## 軌道上という極限の制約が生むクラフト",
-        "宇宙空間での表現には、おなじみの映像文法や編集のリズムが通用しない。画面の視認性は太陽光の強さや宇宙船の窓ガラスの特性に左右され、感情移入を誘うクローズアップよりも、極限の距離からでも判読できるアイコンの設計が優先される。",
-        "この技術的摩擦は、黎明期のモバイル広告やデジタル動画が帯域制限に苦しんだ状況に似ている。しかし、一度打ち上げたクリエイティブを修正できず、メディア自体が 90 分に 1 周のペースで地球を周回するという特性は、広告のプランニングにおける前提を根本から覆す。",
-        "## 次に何を見るか",
-        "現時点での宇宙空間を活用した広告は、グローバル市場での差別化を狙う一部のラグジュアリーブランドやテック企業による例外的な試みに留まっている。しかし、ここで培われた極限状態でのブランド表現の知見は、地上の大規模インスタレーションや空間デザインのあり方にも徐々にフィードバックされていくだろう。",
-        "> 「メディアそのものが時速 2万8000キロで移動しているとき、従来のメディアプランニングの定義は崩壊し始める。」",
-        "宇宙におけるブランド表現は、ローカルな文脈や物理的な重力から完全に切り離されたとき、ロゴやビジュアルシステムがどこまで耐えうるかを試すストレステストとして機能している。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "For a Tokyo-based planner working within the gravitational pull of Shibuya and Roppongi, off-world advertising sounds like distant science fiction. Japanese agencies like Dentsu and Hakuhodo have long mastered terrestrial OOH, train-wrap domination, and dense urban digital networks, making orbital campaigns seem irrelevant to quarterly revenue targets.",
-        "However, the underlying shift—designing brand experiences that ignore local cultural context and physical boundaries—directly challenges the hyper-localized playbook that dominates the domestic Japanese market. While Shibuya Tsutaya screens and Shinjuku 3D cats rely entirely on localized foot traffic and immediate urban resonance, the space economy forces a pivot toward universal, language-agnostic visual systems.",
-        "Japanese brands with global ambitions, particularly in automotive and robotics, should watch how these extreme case studies handle identity simplification. If a brand cannot be understood from orbit, its domestic iconography might be overly reliant on local noise rather than core visual equity."
-      ],
-      "ja": [
-        "渋谷や六本木の地上デジタルサイネージや電車内メディアの最適化に慣れ親しんだ日本のマーケッターにとって、宇宙空間での広告は遠い世界の出来事のように映る。電通や博報堂が国内市場で培ってきた緻密な OOH や交通広告のノウハウとは、あまりにも文脈が離れているように見える。",
-        "しかし、この動向が示す「ローカルな文脈や物理的制約から切り離されたブランド表現の設計」という本質は、国内のドメスティックなキャンペーン制作に慣れたチームにとって一つのアンチテーゼとなる。新宿の 3D 巨大ネコや渋谷の大型ビジョンが特定の都市生活者の文脈に依存しているのに対し、宇宙空間での表現は完全に言語や文化を超越した視覚言語を要求する。",
-        "グローバル展開を視野に入れる日本の自動車メーカーやロボティクス企業にとって、こうした極限事例は自社のビジュアル資産がローカルなノイズに依存していないかを測るリトマス試験紙となる。今すぐ日本のメディアプランが変わるわけではないが、ブランドの抽象度を高めるための視点として記憶しておく価値はある。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Orbital campaigns force a shift from local OOH to universal constraints.",
-        "ja": "軌道上の広告表現が迫る、地上型プランニングからの脱却。"
-      },
-      "whoForWhat": {
-        "en": "For a global brand director evaluating how visual identity systems survive extreme technical and spatial constraints.",
-        "ja": "極限的な物理制約の下でブランドの視覚表現をいかに維持すべきかを模索する、グローバルブランドのディレクター向け。"
-      },
-      "vsJapanPlay": {
-        "en": "Competes with Dentsu's massive Shibuya and Shinjuku OOH dominance, but shifts from local foot traffic to universal orbital visibility.",
-        "ja": "電通が主導する渋谷・新宿の大型OOH支配に対抗するものだが、ローカルな通行量ではなく、普遍的な宇宙視認性へと軸足を移している。"
-      },
-      "tokyoTake": {
-        "en": "While irrelevant to domestic quarterly campaigns, this forces Tokyo brands to examine whether their visual equity relies too heavily on local urban noise.",
-        "ja": "四半期の国内キャンペーンには直結しないが、日本のブランドが自社の視覚資産をローカルな都市のノイズに依存しすぎていないか見直す契機となる。"
-      }
-    },
-    "source": {
-      "name": "Adweek",
-      "url": "https://www.adweek.com/tvnewser/ticker-cnn-mourns-tragic-passing-of-field-producer-kareem-khadder/"
-    },
-    "sourceGuid": "https://www.adweek.com/?p=1973670",
-    "status": "published"
-  },
-  {
-    "slug": "your-job-descriptions-are-an-untapped-marketing-channel",
-    "category": "brand",
-    "issue": "Vol. 07",
-    "publishedAt": "2026-12-11T13:59:00.000Z",
-    "readingMinutes": 5,
-    "feature": true,
-    "cover": {
-      "src": "https://martech.org/wp-content/uploads/2024/10/Job-description-concept-800x450.png",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "Your job descriptions are an untapped marketing channel",
-      "ja": "採用ジョブディスクリプションは未開拓のマーケティングチャネルである"
-    },
-    "dek": {
-      "en": "Aligning marketing and HR to treat recruitment copy as brand-building inventory rather than dry administrative text.",
-      "ja": "マーケティング部門と人事部門が連携し、採用文書を単なる事務手続きからブランド構築の資産へと転換する。"
-    },
-    "author": {
-      "en": "ADVERTISE TOKYO Editors",
-      "ja": "ADVERTISE TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO / NEW YORK",
-      "ja": "東京・ニューヨーク発"
-    },
-    "tags": [
-      {
-        "en": "Employer Branding",
-        "ja": "エンプロイヤーブランディング"
-      },
-      {
-        "en": "Content Marketing",
-        "ja": "コンテンツマーケティング"
-      },
-      {
-        "en": "HR Tech",
-        "ja": "HRテック"
-      },
-      {
-        "en": "B2B Marketing",
-        "ja": "BtoBマーケティング"
-      }
-    ],
-    "body": {
-      "en": [
-        "Most corporate job postings read like compliance documents drafted by legal counsel rather than brand touchpoints. They list administrative requirements and boilerplate benefits, ignoring the fact that prospective customers and industry peers read career pages far more often than corporate about pages. Treating hiring copy as a dormant brand channel requires an operational alignment between human resources and marketing that most organizations have historically avoided.",
-        "The core shift involves recognizing that the tone, vocabulary, and values embedded in a job description signal organizational reality to both candidates and buyers. When a software vendor or consumer brand fills its career site with uninspired jargon, it quietly undercuts the premium positioning established by its paid media campaigns. Conversely, treating recruitment listings as editorial extensions of the brand creates a high-intent communication channel that reaches active industry observers at zero marginal media cost.",
-        "## Operationalizing HR-Marketing Collaboration",
-        "Bridging the divide between HR and marketing departments demands a structured workflow rather than a casual brand review. Marketing teams already possess the messaging guidelines, audience personas, and stylistic rigor required to refine public-facing copy. By applying these standards to job postings, brands can eliminate internal friction where recruitment agencies publish text that actively contradicts the external marketing narrative.",
-        "> Your job descriptions are an untapped marketing channel.",
-        "This collaboration goes beyond cosmetic word choice to alter how organizations articulate their value proposition under public scrutiny. When engineering roles or growth marketing positions reflect actual cultural dynamics and strategic priorities, they attract candidates who genuinely understand the business while signaling operational maturity to discerning enterprise clients and investors.",
-        "Organizations should audit their current active listings across corporate sites and third-party job boards to identify disconnects between paid ad campaigns and recruitment copy. The immediate execution step involves establishing a lightweight review process where marketing briefs touch HR output before publication, ensuring tone-of-voice consistency across every public-facing corporate surface.",
-        "Looking ahead, as labor markets tighten and brand scrutiny increases, the distinction between employer branding and consumer marketing will continue to dissolve. Companies that fail to unify their messaging across HR and marketing channels will find themselves spending more to acquire talent while simultaneously diluting the equity they paid to build in their commercial campaigns."
-      ],
-      "ja": [
-        "多くの企業の求人票やジョブディスクリプションは、法務部門が作成したコンプライアンス文書のような無機質なトーンに終始している。応募者や業界関係者は企業のコーポレートサイトの「私たちについて」ページよりも採用ページを詳細に読み込んでいるにもかかわらず、人事担当者は事務的な要件と定型文の福利厚生を並べるだけで満足している。採用文書を眠れるブランドチャネルとして再定義するには、これまで多くの組織が避けてきた人事とマーケティングの部門間連携が不可欠となる。",
-        "ここでの根本的な転換は、採用文書に含まれるトーンや用語、価値観が、求職者だけでなく潜在顧客に対しても組織の現在地を伝えるシグナルとして機能していると認識することにある。ソフトウェア企業や消費財ブランドが魅力のない業界用語でキャリアサイトを埋め尽くしている場合、ペイドメディアが構築したプレミアムなポジショニングは静かに損なわれていく。逆に、採用募集をブランドのエディトリアルな拡張と捉え直すことで、追加のメディアコストをかけずに業界関係者へリーチできる高インテントなコミュニケーションチャネルが手に入る。",
-        "## 人事とマーケティングの連携を実務に落とし込む",
-        "人事部門とマーケティング部門の溝を埋めるには、単なる偶発的なブランドレビューではなく、体系的なワークフローの構築が必要となる。マーケティングチームは、対外的な文章を洗練させるために必要なメッセージングのガイドラインやオーディエンスのペルソナ、スタイルの厳格さをすでに保持している。これらの基準を求人票の作成プロセスに適用することで、人材紹介会社が外部のマーケティングナラティブと矛盾するテキストを勝手に公開してしまう社内摩擦を防ぐことができる。",
-        "> 採用ジョブディスクリプションは未開拓のマーケティングチャネルである。",
-        "この連携は、単なる表層的な言葉選びの修正にとどまらず、一般に公開される厳しい目の前で組織が自らの価値提案をどう言語化するかという本質的な課題に踏み込むものである。エンジニアやグロースマーケティングの募集要項が実際の文化ダイナミクスや戦略的優先順位を正確に反映していれば、ビジネスの本質を深く理解した候補者を引き寄せると同時に、厳しい目を持つエンタープライズの顧客や投資家に対して組織の成熟度を証明することになる。",
-        "各企業は、自社のコーポレートサイトや外部の求人プラットフォームにある現在の求人リストを棚卸しし、ペイド広告キャンペーンと採用コピーの間に生じている乖離を特定すべきである。直近の実行ステップとしては、マーケティングチームが人事の成果物に公開前の軽いレビューを行う軽量なプロセスを構築し、あらゆる対外的なコーポレート接点でトーン・オブ・ボイスの一貫性を担保することが挙げられる。",
-        "今後、労働市場の引き締めが進み、企業に対するブランドの監視の目が厳しくなるにつれて、エンプロイヤーブランディングとコンシューマーマーケティングの境界線はさらに溶けていくだろう。人事とマーケティングのチャネル間でメッセージを統一できない企業は、人材獲得により多くのコストを支払いながら、同時に自社が商業キャンペーンで構築したブランド資産を自ら薄める結果を招くことになる。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "In the Japanese market, the separation between HR and marketing is traditionally institutionalized through hiring practices dominated by new graduate recruitments (新卒採用) managed entirely by HR departments and recruitment agencies.",
-        "When JTCs (traditional Japanese corporations) or mid-sized firms post mid-career openings on platforms like Mynavi or Doda, the copy is typically utilitarian, focused strictly on salary ranges, working hours, and vague descriptions of corporate culture.",
-        "This rigid separation means that consumer-facing brands lose a massive organic touchpoint, as prospective customers who research companies online rarely encounter compelling brand storytelling in job listings.",
-        "For Tokyo-based brand managers, importing this playbook requires breaking through internal silo walls between HR and marketing departments that have operated independently for decades.",
-        "While digital agencies and startup hubs in Shibuya and Roppongi have begun treating career pages as brand extensions, traditional enterprises must recognize that recruitment copy is no longer just paperwork—it is an active corporate signal."
-      ],
-      "ja": [
-        "日本市場においては、人事とマーケティングの分断が新卒採用を中心とした伝統的な採用慣行によって長年固定化されてきた。採用業務は人事部門と特定の人材紹介会社が独占的に管轄し、マーケティング部門が関与する余地はほとんど存在しなかった。",
-        "伝統的な日本企業（JTC）や中堅企業がマイナビやdodaなどの求人プラットフォームにキャリア採用の枠を出す際、そのコピーは極めて機能的であり、年収レンジや労働時間、抽象的な社風の説明に終始している。これは、企業文化やブランドの思想を伝える絶好の機会を自ら放棄しているに等しい。",
-        "この縦割り構造のため、消費財ブランドやBtoB企業がオンラインでリサーチを受ける際、求人票という最も高インテントな接点において魅力的なブランドストーリーを提示できていないという損失が生じている。",
-        "東京のブランドマネージャーやマーケティング責任者にとって、このアプローチを取り入れることは、何十年も独立して動いてきた人事部とマーケティング部の間のサイロを破ることを意味する。",
-        "渋谷や六本木のスタートアップやデジタルエージェンシーの間ではキャリアページをブランドの拡張と捉える動きが出始めているが、伝統的企業は今や採用コピーが単なる事務書類ではなく、強力な対外シグナルであることに気づくべきだ。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Stop treating job postings like compliance paperwork.",
-        "ja": "求人票を単なるコンプライアンス書類として扱うな。"
-      },
-      "whoForWhat": {
-        "en": "For a Tokyo-based CMO and HR director aligning corporate storytelling across career sites and paid media ahead of the fiscal year hiring push.",
-        "ja": "年度初めの採用期を前に、キャリアサイトとペイドメディアの間でコーポレートストーリーテリングを統一したい東京のCMOおよび人事責任者向け。"
-      },
-      "vsJapanPlay": {
-        "en": "Competes with standard Mynavi and Doda job board copy by treating recruitment text as editorial brand inventory rather than dry administrative listings.",
-        "ja": "マイナビやdodaの定型的な求人コピーに対し、採用テキストを単なる事務的募集ではなくエディトリアルなブランド資産として再定義する点で異なる。"
-      },
-      "tokyoTake": {
-        "en": "JTC HR departments treat recruitment as administrative compliance, missing the fact that tech-literate candidates and discerning buyers read job specs to judge corporate maturity.",
-        "ja": "日本の人事部門は採用を事務的コンプライアンスとして扱いがちだが、ITリテラシーの高い候補者や目の肥えた買い手は求人票から企業の成熟度を厳しく見極めている。"
-      }
-    },
-    "source": {
-      "name": "MarTech.org",
-      "url": "https://martech.org/your-job-descriptions-are-an-untapped-marketing-channel/"
-    },
-    "sourceGuid": "https://martech.org/?p=415098",
-    "status": "published"
-  },
-  {
-    "slug": "the-automated-flood-how-ai-scam-marketing-bypassed-the-programmatic-gatekeepers",
-    "category": "adtech",
-    "issue": "Vol. 07",
-    "publishedAt": "2026-12-11T05:01:00.000Z",
-    "readingMinutes": 5,
-    "feature": true,
-    "cover": {
-      "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "The automated flood: How AI scam marketing bypassed the programmatic gatekeepers",
-      "ja": "自動化の泥濘：AI詐欺マーケティングがプログラマティックの防壁をすり抜けた仕組み"
-    },
-    "dek": {
-      "en": "As generative tooling lowers the cost of deception, programmatic supply chains face an unprecedented wave of synthetic ad fraud.",
-      "ja": "生成AIツールの普及により詐欺のコストが劇的に低下する中、プログラマティック供給網は前例のない合成広告詐欺の波に直面している。"
-    },
-    "author": {
-      "en": "ADVERTISE TOKYO Editors",
-      "ja": "ADVERTISE TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO / NEW YORK",
-      "ja": "東京・ニューヨーク発"
-    },
-    "tags": [
-      {
-        "en": "Ad Tech",
-        "ja": "アドテック"
-      },
-      {
-        "en": "Programmatic",
-        "ja": "プログラマティック"
-      },
-      {
-        "en": "Brand Safety",
-        "ja": "ブランドセーフティ"
-      },
-      {
-        "en": "AI Fraud",
-        "ja": "AI詐欺"
-      }
-    ],
-    "body": {
-      "en": [
-        "Programmatic advertising infrastructure has always tolerated a baseline of friction, but the proliferation of generative AI has fundamentally altered the economics of deceptive marketing. Fraudulent operators are no longer relying on clumsy phishing attempts or static display banners; they are deploying synthetic video, automated copywriting networks, and deepfake endorsements at industrial scale. This is not simply a security glitch for ad tech vendors, but a structural crisis for media buyers whose algorithms routinely mistake high-frequency engagement for legitimate consumer demand.",
-        "The mechanics of this new wave rely on low-cost automated content generators that flood long-tail inventory with high-yield clickbait. By exploiting gaps in brand-safety verification tools, these actors route spend through opaque private marketplaces and secondary exchanges before platforms can flag the anomalies. Media planners are left grappling with inflated impression counts and degraded viewability metrics, as bots interacting with AI-generated assets distort the fundamental signals upon which performance budgets are allocated.",
-        "> \"The economics have completely inverted: it is now cheaper to spin up a thousand synthetic landing pages and fake video ads than it is to buy a single premium inventory slot.\"",
-        "Major programmatic platforms and verification vendors have responded by tightening bot-detection parameters and accelerating graph-based anomaly analysis. Yet the speed of synthetic variation outpaces legacy blacklist updates. DSPs struggle to differentiate between genuine consumer interest and sophisticated automated agents that mimic human browsing patterns across multiple sessions, leaving brand safety teams playing a perpetual game of catch-up.",
-        "For brand stewards, the immediate fallout is wasted working media and reputational risk when ads appear adjacent to synthetic scam ecosystems. The conversation has shifted from mere viewability to verification of origin, forcing agencies to re-examine open exchange buying and consolidate spend onto walled gardens and verified direct-to-publisher inventory where provenance is easier to audit.",
-        "What comes next is an inevitable reckoning over how programmatic supply chains validate publisher identity. As synthetic media blurs the line between real and fake impressions, the industry must move beyond probabilistic measurement toward cryptographic attribution and strict path-to-root transparency."
-      ],
-      "ja": [
-        "プログラマティック広告の基盤はこれまでも一定の不正やノイズを許容してきたが、生成AIの普及は詐欺的マーケティングの経済学を根本から変えている。不正運営業者らは、もはや稚拙なフィッシング詐欺や静的なディスプレイバナーには依存していない。合成動画、自動コピーライティングネットワーク、ディープフェイクによる著名人の推薦などを工業規模で展開しているのである。",
-        "この新しい波のメカニズムは、ロングテール在庫に高利回りのクリックベイトを氾濫させる低コストの自動コンテンツ生成ツールに依存している。ブランドセーフティ検証ツールの隙をつき、こうしたアクターは不透明なプライベートマーケットプレイス（PMP）や二次エクスチェンジを経由して予算を消化していく。媒体社やメディアプランナーは、ボットがAI生成アセットと交信する中で水増しされたインプレッション数と劣化アテンション指標に向き合うことになり、パフォーマンス予算の配分根拠そのものが揺らいでいる。",
-        "> 「経済合理性が完全に逆転した。1つのプレミアム枠を買うよりも、1000の合成ランディングページと偽動画広告を立ち上げる方が安上がりになっている。」",
-        "主要なプログラマティックプラットフォームや検証ベンダーは、ボット検知パラメータの厳格化やグラフベースの異常検知の加速で対抗している。しかし、合成コンテンツのバリエーション生成スピードは、従来のブラックリスト更新のペースを容易に凌駕している。DSP（デマンドサイドプラットフォーム）は、複数のセッションにわたり人間のブラウジングパターンを模倣する洗いたてのボットと、実際の消費者の関心を区別するのに苦慮しており、ブランドセーフティ担当者はいたちごっこを強いられている。",
-        "ブランドの番人にとって直営メディアの浪費とレピュテーションリスクは深刻であり、広告が合成詐欺のエコシステムに隣接して露出するリスクは高まる一方だ。議論は単なるビューアビリティから「情報の出所（プロベナンス）の検証」へと移行し、代理店はオープンエクスチェンジ買い付けの再検証を迫られている。",
-        "次に待ち受けているのは、プログラマティック供給網がいかにしてパブリッシャーの身元を検証するかという避けられない転換点である。合成メディアが実在のインプレッションと偽りの境界を曖昧にする中、業界は確率的計測から暗号学的アトリビューションと厳格なパス・ツー・ルートの透明性へと舵を切る必要がある。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "In the Tokyo market, where programmatic spend heavily relies on domestic ad networks and certified DSPs like those operated by LINE Yahoo and CyberAgent, the immediate impact of global AI scam marketing manifests differently than in the US open web. Domestic inventory often sits behind stricter vetting processes and direct publisher relationships, providing a natural buffer against long-tail synthetic fraud.",
-        "However, as Japanese consumers increasingly encounter deepfake financial scams and fraudulent e-commerce promotions on social platforms, local brand managers face a unique reputational vulnerability. Japanese media consumers exhibit high brand sensitivity, meaning an accidental placement beside a synthetic scam ad can inflict disproportionate damage on a legacy brand's equity.",
-        "For Tokyo media planners, this crisis accelerates a long-overdue migration away from open programmatic toward trusted CTV inventory on TVer and verified retail media networks. Agencies must audit their supply path optimization (SPO) agreements rigorously this quarter, treating ad fraud not as a technicality for the ops desk, but as a board-level brand protection priority."
-      ],
-      "ja": [
-        "LINEヤフーやサイバーエージェントなどが運営する認定DSPや国内アドネットワークに依存する日本のプログラマティック市場において、海外で問題化しているAI詐欺マーケティングの直撃の仕方は米国のオープンウェブとはやや様相が異なる。国内のプレミアム在庫は厳格な審査や直販体制に守られていることが多く、ロングテールにおける合成詐欺に対しては一定の防壁となっている。",
-        "しかし、SNS上でのディープフェイク投資詐欺や偽ECプロモーションに日本の一般消費者が日常的に接触する中、国内のブランドマネージャーらは特有のレピュテーションリスクに直面している。日本の消費者はブランドに対する信頼感の閾値がシビアであるため、合成詐欺広告の隣に自社広告が露出するだけで、老舗ブランドの資産価値に甚大な打撃を与える危険性がある。",
-        "東京のメディアプランナーにとって、今回の動向はオープンプログラマティックからTVer等のCTVや信頼できるリテールメディアネットワークへの移行を急務とするシグナルである。代理店は今四半期、SPO（サプライパス最適化）契約の監査を徹底し、広告詐欺を単なるオペレーション部門の技術的課題ではなく、経営層レベルのブランド防衛最優先事項として再定義する必要がある。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "AI scam marketing breaks programmatic trust",
-        "ja": "AI詐欺が揺るがすプログラマティックの信頼"
-      },
-      "whoForWhat": {
-        "en": "For a Tokyo-based media director auditing Q1 programmatic budgets and supply-path transparency across DSPs.",
-        "ja": "DSP全体のQ1プログラマティック予算とサプライパスの透明性を監査する日本のメディアディレクター向け。"
-      },
-      "vsJapanPlay": {
-        "en": "Unlike standard viewability vendor checks on domestic DSPs, this exposes structural vulnerabilities in open exchange inventory provenance.",
-        "ja": "国内DSPにおける通常のビューアビリティ検証とは異なり、オープンエクスチェンジ在庫の出所における構造的脆弱性を露呈させるものである。"
-      },
-      "tokyoTake": {
-        "en": "Domestic buyers should audit SPO contracts immediately; verified TVer and RMN inventory offers a safer harbor than open exchange.",
-        "ja": "国内の買い手はSPO契約を早急に監査すべきであり、TVerやRMNの検証済み在庫がオープンエクスチェンジよりも安全な避難場所となる。"
-      }
-    },
-    "source": {
-      "name": "Digiday",
-      "url": "https://digiday.com/marketing/the-rise-of-ai-scam-marketing/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss"
-    },
-    "sourceGuid": "https://digiday.com/?p=617968",
     "status": "published"
   }
 ]
