@@ -1,5 +1,647 @@
 [
   {
+    "slug": "publishers-in-2027-the-survival-guide-to-post-cookie-reality",
+    "category": "media",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-24T05:01:00.000Z",
+    "readingMinutes": 5,
+    "feature": true,
+    "cover": {
+      "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/Intro-Banner.jpg",
+      "tone": "#0c0c0c"
+    },
+    "title": {
+      "en": "Publishers in 2027: The survival guide to post-cookie reality",
+      "ja": "2027年のパブリッシャー生存戦略：クッキー消滅後のメディア設計"
+    },
+    "dek": {
+      "en": "As the 2027 ad economy hardens around retail media and first-party identity, traditional publishers are abandoning programmatic arbitrage for direct brand partnerships.",
+      "ja": "小売メディアの台頭とファーストパーティデータの重要化が進む中、パブリッシャーは従来のプログラマティック依存から脱却し、独自の収益基盤模索を迫られている。"
+    },
+    "author": {
+      "en": "ADVERTISE TOKYO Editors",
+      "ja": "ADVERTISE TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO / NEW YORK",
+      "ja": "東京・ニューヨーク"
+    },
+    "tags": [
+      {
+        "en": "Media Buying",
+        "ja": "メディアバイイング"
+      },
+      {
+        "en": "Publishers",
+        "ja": "パブリッシャー"
+      },
+      {
+        "en": "Retail Media",
+        "ja": "リテールメディア"
+      },
+      {
+        "en": "Programmatic",
+        "ja": "プログラマティック広告"
+      }
+    ],
+    "body": {
+      "en": [
+        "The digital publishing landscape is undergoing a structural realignment as the industry approaches 2027, driven by the permanent obsolescence of third-party cookies and the maturation of retail media networks. Publishers are no longer attempting to compete with open-web programmatic scale, choosing instead to consolidate inventory around verified first-party audiences and niche high-intent verticals.",
+        "This shift marks the quiet death of open-web display arbitrage, where publishers relied on high-volume, low-cost pageviews to monetize commodity audiences. According to industry analysis published by Digiday in late December 2026, the baseline expectation for publisher revenue models has moved decisively toward direct-sold deterministic data packages and vertical commerce integrations.",
+        "## What is actually in and out",
+        "Under the 2027 taxonomy outlined in the trade analysis, generalized programmatic banners and unverified audience extension are firmly out. Buyers are refusing to clear budgets for opaque inventory that lacks clear signal attribution.",
+        "> \"Publishers are no longer attempting to compete with open-web programmatic scale, choosing instead to consolidate inventory around verified first-party audiences.\"",
+        "In are clean-room-enabled audience segments, publisher-controlled retail media extensions, and contextual environments where attention metrics replace raw viewability. Brands want guaranteed outcomes rather than broad impressions, forcing media owners to package their editorial authority alongside deterministic transaction data.",
+        "The operational challenge for mid-tier publishers is the heavy engineering cost required to maintain secure data clean rooms and direct integration with advertiser CDPs. While legacy media groups with deep capital reserves can absorb the infrastructure expense, independent publishers are increasingly forced into consortium sales houses or vertical aggregation models.",
+        "For the broader ecosystem, this creates a bifurcated market where premium journalism sustains itself through direct brand partnerships and subscription models, while long-tail content relies on aggressive audience acquisition or simply exits the market."
+      ],
+      "ja": [
+        "2027年のデジタルメディア市場を見据え、パブリッシャー（情報媒体）の収益モデルとデータ戦略の構造的な見直しが進んでいる。サードパーティクッキーの完全廃止とリテールメディアネットワーク（RMN）の成熟が、オープンウェブ上のアドテク依存モデルを終焉へと向かわせているためだ。",
+        "かつて主流だったプログラマティック広告による大量のページビュー（PV）マネタイズは急速に色あせている。専門メディア「Digiday」が2026年12月に報じたところによると、現在のメディア収益の軸足は、決定論的なファーストパーティデータに基づく直接販売や、垂直統合型のコマース連携へと完全に移行している。",
+        "## 何が終わり、何が残るのか",
+        "2027年のメディア買付市場において、不特定多数を狙う汎用的なバナー広告や、不透明なオーディエンス拡張は明確に「アウト（時代遅れ）」の範疇に入った。ブランド側は、明確なアトリビューション（広告効果測定）の裏付けがない不透明なインプレッションへの出稿を拒絶している。",
+        "> 「パブリッシャーはもはやオープンウェブの規模で競うのではなく、検証済みのファーストパーティオーディエンスを中心にインプレッションを再構築している。」",
+        "一方で「イン（主流）」となっているのは、データクリーンルームを活用したオーディエンスセグメントや、従来のビューアビリティを超えたアテンション（注意）指標を伴う文脈連動型広告である。広告主は単なる認知ではなく確実な成果を求めており、メディア側には独自の編集力と実データの結合が求められている。",
+        "中堅パブリッシャーにとっての最大の壁は、セキュアなデータ環境を維持し、広告主のCDP（カスタマーデータプラットフォーム）と直接連携するためのエンジニアリングコストである。潤沢な資本を持つ大手メディアグループがインフラ投資を進める一方、独立系媒体は共同販売機構への参加や特定ジャンルへの特化を余儀なくされている。",
+        "結果として、プレミアムなジャーナリズムは直販とサブスクリプションで生き残る一方、ロングテールのコンテンツ群はオーディエンス獲得コストの高騰に耐えきれず、市場からの退場や統合を選ぶ二極化が進んでいる。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "In the Tokyo market, the 2027 publisher reality looks remarkably domestic yet familiar: while US and European publishers race to build custom clean rooms, Japanese media owners are navigating a walled garden ecosystem dominated by LINE ヤフー, NTT Docomo's dポイント infrastructure, and rapidly expanding retail media networks led by Aeon and Seven & i.",
+        "For Japanese brand managers and media planners at agencies like 電通 and 博報堂, this means open-web display inventory on domestic portals is increasingly treated as secondary reach, while budgets shift toward verified CTV inventory via TVer and authenticated first-party data loops within major retail ecosystems.",
+        "The western push toward direct publisher data partnerships maps neatly onto the quiet consolidation happening across Japanese digital publishing, where mid-sized web magazines either affiliate with major platform-backed networks or accept declining program yields.",
+        "If your Q4 media plan still relies on buying unverified programmatic display across domestic news sites on standard CPM rate cards, you are buying 2019 inventory in 2027. Redirect those budgets toward deterministic retail media or authenticated streaming environments where attribution actually closes the loop."
+      ],
+      "ja": [
+        "東京のマーケティング現場において、この2027年のパブリッシャー動向は決して対岸の火事ではない。欧米の媒体社がデータクリーンルームの構築に奔走する一方、日本のメディア環境はLINEヤフー、ドコモのdポイント経済圏、そしてイオンやセブン＆アイなどのリテールメディアが主導する独自のウォールドガーデン（閉じた生態系）のなかで再編が進んでいる。",
+        "電通や博報堂のメディアプランナーにとって、これは国内ポータルサイト上のオープンウェブ枠が「消化試合的な補完リーチ」に格下げされ、予算がTVerなどのCTV（コネクテッドTV）や主要小売のファーストパーティデータに基づいた枠へと確実にシフトしていることを意味する。",
+        "欧米で進む「パブリッシャーによる直販データパッケージの再構築」は、日本の大手出版社やWebメディアが取り組んでいるプラットフォーム依存からの脱却や、会員基盤を軸としたコマース連携の動きと完全に同調している。中堅・独立系のメディアが単独で生き残る余地は狭まりつつある。",
+        "もしあなたのQ4メディアプランが、国内ニュースサイトの一般的なプログラマティック枠を標準CPMで買い付ける設計のままであれば、それは2019年の発想を引きずっていると言わざるを得ない。予算は即座に、確実なアトリビューションが取れるリテールメディアや認証済みストリーミング環境へと再配分されるべきである。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Publisher survival in 2027 requires shedding programmatic fluff for direct data.",
+        "ja": "2027年の媒体社生存にはプログラマティックの脱却と直販データが不可欠。"
+      },
+      "whoForWhat": {
+        "en": "For a Tokyo-based media planner at a major agency or brand evaluating Q4 digital spend against shrinking open-web cookie signals.",
+        "ja": "クッキー縮小下でデジタル予算の配分見直しを迫られる、国内ブランドのマーケターおよび代理店メディアプランナー向け。"
+      },
+      "vsJapanPlay": {
+        "en": "Competes directly with standard Dentsu / Hakuhodo programmatic network buys and legacy ad-network remnant inventory.",
+        "ja": "電通・博報堂が提供する従来のプログラマティックネットワーク配信や、国内アドネットワークのレナント枠買い付けの代替となる。"
+      },
+      "tokyoTake": {
+        "en": "Japanese publishers are retreating into walled gardens and retail ecosystems while western players build clean rooms; adjust your media mix to authenticated domestic inventory.",
+        "ja": "国内メディアは独自経済圏やリテールメディアへ退避中。海外のクリーンルーム論争をそのまま輸入せず、TVerや国内RMNの実態に合わせた予算配分が必要。"
+      }
+    },
+    "source": {
+      "name": "Digiday",
+      "url": "https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss"
+    },
+    "sourceGuid": "https://digiday.com/?p=617755",
+    "status": "published"
+  },
+  {
+    "slug": "fashion-brands-are-treating-ai-shopping-agents-like-dumb-search-bars",
+    "category": "adtech",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-23T05:01:00.000Z",
+    "readingMinutes": 5,
+    "feature": true,
+    "cover": {
+      "src": "https://digiday.com/wp-content/uploads/sites/3/2026/06/ai-beauty-digiday.webp",
+      "tone": "#0c0c0c"
+    },
+    "title": {
+      "en": "Fashion brands are treating AI shopping agents like dumb search bars",
+      "ja": "ファッションブランドはAIショッピングエージェントをただの検索窓として扱っている"
+    },
+    "dek": {
+      "en": "Retailers are plugging legacy product feeds into conversational AI without rewriting the metadata. The result is a broken handoff between generative interfaces and traditional e-commerce backends.",
+      "ja": "小売企業はメタデータを書き換えることなく、レガシーな商品フィードを会話型AIにそのまま接続している。生成AIインターフェースと従来のECバックエンドの間で、連携の不全が起きている。"
+    },
+    "author": {
+      "en": "ADVERTISE TOKYO Editors",
+      "ja": "ADVERTISE TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Generative AI",
+        "ja": "生成AI"
+      },
+      {
+        "en": "E-Commerce",
+        "ja": "EC"
+      },
+      {
+        "en": "Retail Media",
+        "ja": "リテールメディア"
+      },
+      {
+        "en": "Fashion",
+        "ja": "ファッション"
+      }
+    ],
+    "body": {
+      "en": [
+        "Conversational AI shopping agents deployed by fashion brands are failing at the point of recommendation because they rely on outdated product data structures. Rather than building context-aware databases designed for generative queries, brands are simply porting over CSV feeds built for traditional keyword search.",
+        "The mismatch exposes a fundamental flaw in how digital marketing budgets are allocated for emerging interfaces. While luxury and fast-fashion houses spend millions on custom agent UI wrappers and platform partnerships, the underlying product taxonomy remains frozen in 2010s keyword logic.",
+        "When a consumer asks an AI agent for an outfit that fits a specific micro-occasion or abstract aesthetic, the underlying model receives a string of disconnected attributes like SKU numbers, generic color tags, and static material percentages. The agent is forced to guess, leading to generic recommendations that frustrate shoppers.",
+        "> \"Brands are handing conversational engines a manual written for a desktop directory.\"",
+        "This technical debt creates a persistent friction point in the purchase funnel. Performance marketers report that while traffic coming from AI recommendation platforms shows high initial engagement, conversion rates drop sharply once the user hits the brand's transactional checkout.",
+        "The fix requires an overhaul of product information management systems, shifting from rigid category tags to rich, vector-embedded descriptions that conversational models can parse for nuance, fit, and styling context.",
+        "For digital teams, this means the next budget cycle cannot be about buying more agent integrations. It must be about cleaning up the messy metadata hiding inside the product catalog before launching another automated conversational pilot."
+      ],
+      "ja": [
+        "ファッションブランドが導入している対話型のAIショッピングエージェントは、商品データの構造が旧式のままであるため、レコメンドの精度でつまずいている。生成AIのクエリに最適化したコンテキスト認識型のデータベースを構築するのではなく、従来のキーワード検索向けに作られたCSVフィードをそのまま流用しているのが原因だ。",
+        "このミスマッチは、次世代インターフェースに対するデジタルマーケティング予算の配分の仕方に根本的な欠陥があることを露呈している。ラグジュアリーブランドやファストファッションが、独自のAIエージェントのUIラッパーやプラットフォームとの提携に数百万ドルを投じる一方で、その下層にある商品分類のタクソノミーは2010年代のキーワードロジックで凍結されたままである。",
+        "消費者がAIエージェントに対して「特定の微細なオケージョンや抽象的な美意識に合うコーディネート」を求めたとき、背後にあるモデルはSKU番号、一般的なカラータグ、静的な素材混率といった、文脈の欠落した属性の羅列を受け取るだけになる。エージェントは推測を強いられ、結果として購入者の期待を裏切るありきたりな提案しかできなくなる。",
+        "> 「ブランドは対話型エンジンに、デスクトップ時代のディレクトリ用マニュアルをそのまま渡している」",
+        "こうした技術的負債は、購買ファネルにおいて慢性的な摩擦を生み出している。運用型広告の現場からは、AIレコメンドプラットフォーム経由の流入は初期のエンゲージメントこそ高いものの、ユーザーがブランドの決済画面に遷移した途端にコンバージョン率が急落するという声が上がっている。",
+        "この問題の解決には、商品情報管理（PIM）システムの抜本的な刷新が不可欠である。硬直したカテゴリタグから、会話モデルがニュアンスやサイズ感、スタイリングの文脈を解釈できる、リッチなベクトル埋め込み型の記述への移行が求められている。",
+        "デジタル部門にとって、次の予算サイクルで行うべきことは新たなエージェント連携の追加ではない。別の自動対話型パイロットを立ち上げる前に、商品カタログの奥底に眠る不揃いなメタデータを整理することこそが先決である。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "Tokyo's domestic EC ecosystem, anchored by platforms like ZOZOTOWN, Rakuten Ichiba, and Mercari, relies heavily on structured, highly standardized product attributes that contrast sharply with the messy metadata systems currently frustrating Western brands. When Japanese apparel brands experiment with conversational interfaces, they typically plug into rigid product databases managed by domestic system integrators rather than agile, vector-search backends.",
+        "For a digital marketing director at a JTC or an established domestic fashion label in Harajuku or Shibuya, this case serves as a warning against rushing into generative AI wrappers without auditing the underlying merchandise master data first. The local consumer has zero tolerance for mismatched size recommendations or irrelevant styling suggestions.",
+        "Japanese platforms are unlikely to see widespread adoption of conversational agents until logistics data and inventory management systems—often split across siloed department store accounts and official EC sites—are unified. Until then, treating AI as a clever search skin remains a costly domestic hobby rather than a conversion driver."
+      ],
+      "ja": [
+        "ZOZOTOWNや楽天市場、メルカリといったプラットフォームに支えられる日本のECエコシステムは、構造化され高度に標準化された商品属性に依存しており、欧米ブランドを悩ませている複雑なメタデータ問題とは異なる文脈にある。国内アパレルブランドが対話型インターフェースを試す際も、アジャイルなベクトル検索のバックエンドではなく、国内のシステムインテグレーターが構築した硬直的な商品データベースに依存しがちである。",
+        "原宿や渋谷を拠点とする伝統的な国内アパレル企業やJTC（日本型組織）のデジタルマーケティング責任者にとって、本件は、下層にある商品マスターデータの監査を行わないまま生成AIのUIラッパーの導入を急ぐことへの明確な警告となる。日本の消費者は、サイズ感の不一致や的外れなスタイリング提案に対して極めてシビアである。",
+        "百貨店のアカウントと自社ECの間で分断されがちな物流データや在庫管理システムが統合されない限り、国内プラットフォームにおいて対話型エージェントが広く普及することはない。それまでの間、AIを小賢しい検索の表皮として扱うことは、コンバージョンを生む施策というよりは、高コストな国内向けの実験に留まることになる。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "AI shopping agents fail because brands keep feeding them legacy CSVs.",
+        "ja": "AIエージェントの失敗原因はレガシーCSVの使い回しにある。"
+      },
+      "whoForWhat": {
+        "en": "For a digital marketing director at a fashion brand planning a conversational commerce rollout who needs to audit backend product taxonomy before greenlighting AI agent budgets.",
+        "ja": "AIエージェントの予算承認の前にバックエンドの商品分類の監査を迫られている、ファッションブランドのデジタルマーケティング責任者向け。"
+      },
+      "vsJapanPlay": {
+        "en": "Competes with ZOZOTOWN's standardized product tagging system and domestic EC search optimization, exposing the limits of running generative AI on uncleaned merchandise catalogs.",
+        "ja": "ZOZOTOWNの標準化された商品タグ付けシステムや国内ECの検索最適化手法に対抗するものであり、未整理の商品カタログ上で生成AIを運用する限界を露呈している。"
+      },
+      "tokyoTake": {
+        "en": "Japanese brands should audit their merchandise master data before buying AI chat wrappers, as local consumers reject irrelevant recommendations immediately.",
+        "ja": "日本の消費者は的外れなレコメンドを即座に見抜くため、国内ブランドはAIチャットの導入前に商品マスターデータの整備を急ぐべきである。"
+      }
+    },
+    "source": {
+      "name": "Digiday",
+      "url": "https://digiday.com/marketing/fashions-ai-shopping-agents-need-a-better-brief-from-brands/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss"
+    },
+    "sourceGuid": "https://digiday.com/?p=618795",
+    "status": "published"
+  },
+  {
+    "slug": "media-agency-executives-forecast-the-structural-forces-shaping-2027-planning",
+    "category": "media",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-23T05:01:00.000Z",
+    "readingMinutes": 5,
+    "feature": true,
+    "cover": {
+      "src": "https://digiday.com/wp-content/uploads/sites/3/2025/02/creators-entrepreneurs-digiday.jpg",
+      "tone": "#0c0c0c"
+    },
+    "title": {
+      "en": "Media Agency Executives Forecast the Structural Forces Shaping 2027 Planning",
+      "ja": "メディアエグゼクティブが予測する2027年の予算配分と構造変化"
+    },
+    "dek": {
+      "en": "As holding companies look toward the end of the decade, agency leaders map out the consolidation of retail media, measurement, and workflow automation.",
+      "ja": "大手代理店幹部が描く、2027年に向けたリテールメディアの統合、計測手法の再編、業務自動化のロードマップ。"
+    },
+    "author": {
+      "en": "ADVERTISE TOKYO Editors",
+      "ja": "ADVERTISE TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Media Planning",
+        "ja": "メディアプランニング"
+      },
+      {
+        "en": "Retail Media",
+        "ja": "リテールメディア"
+      },
+      {
+        "en": "Agency Strategy",
+        "ja": "代理店戦略"
+      },
+      {
+        "en": "Programmatic",
+        "ja": "プログラマティック"
+      }
+    ],
+    "body": {
+      "en": [
+        "As media holding companies and independent agencies build their long-term forecasts, leadership teams are increasingly looking past immediate quarterly budgeting to map the structural shifts expected to define 2027. In a recent trade industry synthesis, agency executives detailed how automated workflows, fragmented retail media networks, and shifting attention metrics will dictate how media dollars move across channels.",
+        "The primary driver behind these forward-looking strategies is not creative innovation, but operational consolidation. Agencies are facing margin pressures from clients demanding greater transparency across programmatic supply chains, forcing holding companies to embed artificial intelligence directly into media buying and reporting infrastructure rather than treating it as an experimental add-on.",
+        "## The Automation of Media Operations",
+        "By 2027, the traditional division between planning and programmatic buying is projected to dissolve entirely. Agency leadership indicates that machine-learning models will handle routine audience segmentation and real-time bid adjustments, shifting human planners away from tactical execution and toward high-level cross-channel orchestration.",
+        "> \"We are moving past the phase where automation is a differentiator; by 2027 it is simply the baseline cost of entry for managing enterprise media portfolios.\"",
+        "This shift forces holding companies to re-evaluate their talent models. Junior headcount focused on manual insertion orders and basic performance reporting is contracting, while demand for data engineers capable of connecting fragmented retail media data into unified client dashboards is accelerating.",
+        "## Fragmentation and the Retail Media Consolidation",
+        "Another major pressure point identified by agency executives is the proliferation of retail media networks. Brands are fatigued by managing dozens of closed-loop measurement systems across non-standardized publisher environments. The coming years will require middleware solutions that can aggregate performance data from disparate retail platforms into a single view.",
+        "For global media buyers, the challenge is no longer access to data, but signal reconciliation. As cookie deprecation timelines continue to shift and alternative identifiers mature, agencies are building proprietary clean-room capabilities to protect client first-party data while proving incremental lift.",
+        "## What Comes Next for Strategy Teams",
+        "Marketers planning for the latter half of the decade must audit their current tech stacks for interoperability rather than chasing single-point solutions. The agencies that win in 2027 will not be those with the most creative campaign concepts, but those with the most resilient data infrastructure to verify performance.",
+        "The underlying reality of these 2027 forecasts is a hardening of procurement discipline. Budgets will increasingly flow toward platforms that can demonstrate immediate, verifiable business outcomes without reliance on legacy probabilistic models."
+      ],
+      "ja": [
+        "国内外のメディア持株会社や独立系エージェンシーが長期予測の策定を進める中、業界リーダーたちは短期的な四半期予算の枠を超え、2027年のメディア市場を形作る構造的変化の分析に注力している。最新の業界動向調査において、代理店幹部らは自動化されたワークフロー、細分化されたリテールメディアネットワーク（RMN）、そして進化するアテンション指標が、今後のメディア予算の配分をどのように決定づけるかを詳述した。",
+        "こうした先を見据えた戦略の背景にある原動力は、クリエイティブの革新ではなく、オペレーションの統合と効率化にある。広告主企業はプログラマティックサプライチェーン全体においてより高い透明性を求めており、代理店側には利益率の維持と厳格なコスト管理が突きつけられている。結果として、AIや機械学習は実験的なオプションではなく、メディア買い付けやレポーティングのインフラストラクチャに直接組み込まれる段階に入っている。",
+        "## メディアオペレーションの完全自動化",
+        "2027年に向けて、従来の「メディアプランニング」と「プログラマティック運用」の境界線は消失しつつある。エージェンシーの経営陣は、定型的なオーディエンスセグメンテーションやリアルタイムの入札調整が機械学習モデルによって完全に自動化されると予測している。これにより、人間のプランナーは戦術的な実行業務から解放され、より高度なクロスチャネルのオーケストレーションへと役割を移行せざるを得なくなる。",
+        "> 「自動化が差別化要因であった時代は過ぎ去り、2027年にはエンタープライズ向けのメディアポートフォリオを管理するための単なる最低限の前提条件となる。」",
+        "この変化は、代理店の人材戦略の再構築を強要している。手動での入札設定や基本的なパフォーマンスレポート作成に依存していたジュニア層の業務は縮小する一方、細分化されたRMNのデータを統合し、統一されたクライアントダッシュボードを構築できるデータエンジニアの需要が急速に高まっている。",
+        "## RMNの乱立と統合のプレッシャー",
+        "代理店幹部が指摘するもう一つの大きな課題は、小売企業による独自メディアネットワーク（RMN）の乱立である。ブランド側は、標準化されていない各社の閉鎖的な計測システムを個別に管理することに疲弊している。今後は、異なるプラットフォーム間のパフォーマンスデータを集約し、共通の指標で比較できるミドルウェアやクリーンルームソリューションが不可欠となる。",
+        "グローバルなメディアバイヤーにとって、もはや課題はデータへのアクセスではなく、シグナルの統合と検証にある。サードパーティクッキーの代替技術やプライバシーサンドボックスの動向が見通せない中、各社は企業のファーストパーティデータを保護しながらインクリメンタルリフト（広告による純増効果）を証明する体制づくりを急いでいる。",
+        "## 次の四半期に向けた戦略的示唆",
+        "2027年を見据えるマーケターは、単一機能のポイントソリューションを買い増すのではなく、既存のマーケティングテックスタック全体の相互運用性を厳しく監査する必要がある。数年後に生き残る代理店とは、単に優れたキャンペーン企画を出すところではなく、パフォーマンスを実証するための強靭なデータ基盤を持つところである。",
+        "こうした将来予測の根底にあるのは、調達部門によるプロキュアメント規律のさらなる厳格化である。曖昧な確率論モデルに依存せず、検証可能なビジネス成果を直接証明できるプラットフォームへと、予算は容赦なくシフトしていくことになる。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "Tokyo media agencies operate in a market where global forecasts about retail media consolidation and programmatic automation collide with a heavily entrenched domestic media ecosystem. While holding companies like Dentsu and Hakuhodo are aggressively building proprietary data clean rooms, the day-to-day reality for a Japanese brand manager involves navigating a complex web of domestic publishers, platform-specific walled gardens, and long-standing agency-client relationships that prioritize stability over rapid software pivots.",
+        "The 2027 outlook emphasizing operational automation and RMN fatigue resonates with Tokyo's digital teams, but the local execution path differs significantly. In Japan, retail media is less about Amazon and grocery chains and more about localized ecosystems like Rakuten, Mercari, and convenience store apps, each requiring bespoke integration rather than standardized global middleware.",
+        "Furthermore, the promised shift from manual media buying to AI-driven orchestration faces cultural and structural friction in Japan's traditional corporate structures (JTCs), where media planning is often deeply intertwined with annual TVCM upfront negotiations and complex agency commission models. For a Tokyo media planner, waiting for global 2027 software standards means missing immediate local inventory realities on platforms like LINE, TVer, and Yahoo! JAPAN.",
+        "Ultimately, while the global trade conversation focuses on cutting headcount through automation, Japanese agencies are more likely to use technology to augment talent shortages in a shrinking workforce. Marketers in Tokyo should treat global agency predictions as a directional compass for data governance, but execute their media buys grounded in the specific mechanics of the domestic ad stack."
+      ],
+      "ja": [
+        "電通や博報堂といった国内大手代理店が独自のデータクリーンルーム構築やRMN（リテールメディアネットワーク）対応を進める中、東京のマーケターが直面する日常的な現実は、海外のグローバル予測とは異なる独自の国内メディアエコシステムとの向き合い方にある。",
+        "2027年に向けた「オペレーションの自動化」や「RMNの乱立への疲弊」という指摘は、日本のデジタルマーケティング部門の現状にも深く当てはまる。しかし、日本国内での実践においては、Amazon的な巨大ECだけでなく、楽天、メルカリ、そしてコンビニエンスストアチェーンといった国内特有のプラットフォームが乱立しており、グローバルなミドルウェアがそのまま適用できるわけではない。",
+        "また、手動のメディア買い付けからAIによる自動運用への移行というトレンドは、日本の伝統的な事業会社（JTC）の組織構造においては容易ではない。年間を通じて行われるテレビCMのバイイング慣行や、代理店とのこれまでの商習慣が根強く残る中では、単に海外のソフトウェア標準をそのまま導入することは難しい。LINEヤフーやTVerといった国内特有の強いインベントリをどのようにデジタルプランに組み込むかが依然として実務上の最優先課題である。",
+        "グローバルな代理店幹部が自動化による人員効率化を語る一方で、労働人口が減少する日本市場において、テクノロジーはリストラではなく慢性的な人材不足を補うためのアプローチとして採用される傾向が強い。東京のブランドマネージャーは、こうした海外の予測をデータガバナンスの方向性を示す羅針盤として受け止めつつも、国内の媒体特性に即した現実的なメディアプランニングを維持すべきである。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Agency execs map 2027 around automation and RMN fatigue",
+        "ja": "代理店幹部が描く2027年：自動化とRMNの限界"
+      },
+      "whoForWhat": {
+        "en": "For a Tokyo-based media director planning long-term digital budgets and evaluating agency technology partnerships against shifting platform standards.",
+        "ja": "長期のデジタル予算配分を策定し、変化するプラットフォーム基準に対して代理店の技術力を評価する東京のメディアディレクター向け。"
+      },
+      "vsJapanPlay": {
+        "en": "Competes with Dentsu and Hakuhodo's standard annual media planning frameworks and domestic programmatic trading desks.",
+        "ja": "電通・博報堂の従来の年間メディアプランニング枠組みおよび国内のプログラマティックトレーディングデスクに対抗する動き。"
+      },
+      "tokyoTake": {
+        "en": "Global agency forecasts on RMN consolidation and automation provide useful direction, but Tokyo marketers must filter them through the realities of domestic platforms like LINE, TVer, and localized retail ecosystems.",
+        "ja": "RMNの統合や自動化に関するグローバルな予測は方向性として有用だが、東京のマーケターはLINE、TVer、国内特有の小売エコシステムという現実を通じてこれらを解釈する必要がある。"
+      }
+    },
+    "source": {
+      "name": "Digiday",
+      "url": "https://digiday.com/media-buying/media-agency-execs-predictions-on-whats-going-to-influence-them-the-most-in-2027-part-2/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss"
+    },
+    "sourceGuid": "https://digiday.com/?p=618700",
+    "status": "published"
+  },
+  {
+    "slug": "mixing-the-platform-cocktail-a-digiday-retrospective",
+    "category": "media",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-23T05:01:00.000Z",
+    "readingMinutes": 4,
+    "feature": false,
+    "cover": {
+      "src": "https://digiday.com/wp-content/uploads/sites/3/2026/11/guinness-revenue-digiday.jpg",
+      "tone": "#0c0c0c"
+    },
+    "title": {
+      "en": "Mixing the Platform Cocktail: A Digiday Retrospective",
+      "ja": "プラットフォームをカクテルに例える：Digidayの年末回顧"
+    },
+    "dek": {
+      "en": "As digital advertising navigates shifting programmatic currents and platform consolidation, trade publications lean into end-of-year levity by reimagining media giants as bar cart staples.",
+      "ja": "デジタル広告がプログラム買付の変化やプラットフォームの統合に向き合う中、専門メディアは年末のユーモアとして主要メディアをバーの定番カクテルに例えている。"
+    },
+    "author": {
+      "en": "ADVERTISE TOKYO Editors",
+      "ja": "ADVERTISE TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Media Buying",
+        "ja": "メディアバイイング"
+      },
+      {
+        "en": "Programmatic",
+        "ja": "プログラマティック広告"
+      },
+      {
+        "en": "Walled Gardens",
+        "ja": "ウォールドガーデン"
+      },
+      {
+        "en": "Retail Media",
+        "ja": "リテールメディア"
+      }
+    ],
+    "body": {
+      "en": [
+        "As the final quarter of the year winds down, trade publications often default to predictable forecasts and retrospectives. Digiday took a different route in its December 2026 dispatch by examining the current state of major digital platforms through the lens of mixology, translating the distinct algorithmic and inventory traits of media giants into a holiday cocktail menu.",
+        "The conceit is lighthearted, but the underlying diagnoses of platform behavior match the daily frustrations of media buyers and programmatic traders. Meta, Google, and Amazon each occupy specific corners of the modern media mix, defined as much by their walled-garden restrictions as by their reach.",
+        "## The Walled Garden Bar Cart",
+        "In the Digiday menu, each platform's architectural quirks dictate its liquid equivalent. Platforms relying heavily on logged-in user graphs and deterministic signals are mapped to drinks that require precise recipes, while open-web and programmatic networks resemble high-volume draft pours subject to varying inventory quality.",
+        "> \"If the platforms were cocktails, the trade-offs of walled gardens would taste distinctly bitter.\"",
+        "For agency traders managing multi-million-dollar budgets across these ecosystems, the metaphor hits close to home. The operational overhead of navigating distinct attribution windows, proprietary audience segments, and varying reporting APIs remains a constant friction point, regardless of how festive the year-end wrap-up appears.",
+        "What separates this year's industry commentary from past cycles is the sheer weight of retail media networks and closed-loop measurement systems. Platforms are no longer just delivering impressions; they are attempting to lock down the entire path from ad exposure to purchase confirmation within their own ecosystem.",
+        "## What Comes Next for Buyers",
+        "As agencies close their books on the year and prepare for client budget allocations, the underlying reality of these platforms remains unchanged by metaphors. Media planners must continue to weigh the reach of major social algorithms against the high-intent conversion paths offered by retail media networks.",
+        "For Japanese media planners operating in domestic silos like LINE Yahoo or TVer, the lesson is familiar. Platform fragmentation requires constant vigilance over first-party data strategies and cross-channel measurement frameworks, no matter what flavor the inventory takes."
+      ],
+      "ja": [
+        "年末の慌ただしさがピークを迎える時期、専門メディアは決まり文句の予測や回顧記事に終始しがちである。しかし、Digidayは2026年12月の配信記事において、主要なデジタルプラットフォームの現状をミクソロジー（カクテル創作）のレンズを通して捉え直すという独自の試みを行った。",
+        "そのアプローチはユーモアに満ちているものの、各プラットフォームのアルゴリズム的特性や在庫の性質に対する診断は、日々の運用型広告やバイイングに携わるトレーダーのリアルな実感を正確に突いている。Meta、Google、Amazonといった巨大プレイヤーは、そのリーチの広さだけでなく、ウォールドガーデン（閉じた生態系）としての制約によって現代のメディアミックスの中でそれぞれ独自のポジションを占めている。",
+        "## ウォールドガーデンのバーカート",
+        "Digidayのメニューにおいて、各プラットフォームの構造的な癖はその液体の特性にそのまま反映されている。ログインユーザーのデータや確定的シグナルに依存するプラットフォームは正確なレシピを要するドリンクに例えられ、オープンウェブやプログラマティックネットワークは在庫の質が変動する大量生産のドラフトビールのように表現されている。",
+        "> 「プラットフォームをカクテルに例えるなら、ウォールドガーデンのトレードオフはひどく苦い味がするはずだ」",
+        "多額の予算をこれらのエコシステムに配分するエージェンシーのトレーダーにとって、このメタファーは決して他人事ではない。独自のビュージョンウィンドウ、独自のオーディエンスセグメント、そしてバラバラなレポートAPIの海を航海する運用上の負担は、年末の総括がいかに華やかであれ、変わらぬ摩擦要因であり続けている。",
+        "今年の業界論評が過去のサイクルと一線を画しているのは、リテールメディアネットワーク（RMN）とクローズド・ループ計測システムが持つ存在感の大きさである。プラットフォームは単にインプレッションを届けるだけでなく、広告接触から購買確認までの全経路を自社のエコシステム内に囲い込もうと躍起になっている。",
+        "## 次の四半期に向けた示唆",
+        "エージェンシーが今年度の帳尻を合わせ、来期のクライアント予算配分の準備に入る中、プラットフォームの本質がメタファーによって変わることはない。メディアプランナーは、主要ソーシャルアルゴリズムの巨大なリーチと、リテールメディアが提供する高意図なコンバージョン経路の間で、引き続き慎重なバランスを取る必要がある。",
+        "国内のLINEヤフーやTVerといった環境で動く日本のメディアプランナーにとって、この構造は決して見慣れないものではない。在庫のフレーバーが何であれ、プラットフォームの断片化は第一党データ戦略とクロスチャネル計測の枠組みに対する絶え間ない監視を求めている。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "While US trade publications lean into cocktail metaphors to describe platform consolidation, Tokyo agencies face a markedly different media reality defined by domestic gatekeepers and specific channel dynamics.",
+        "In Japan, the dominant friction points are rarely about navigating open-web programmatic complexities in the Western sense, but rather about negotiating inventory access within tightly managed domestic ecosystems like LINE Yahoo, TVer, and major publisher alliances.",
+        "Retail media networks are growing rapidly across Japanese convenience store and EC footprints, but they operate on distinct consumer data privacy norms compared to their US counterparts.",
+        "For a Tokyo-based media planner, the takeaway is not about mixing platform cocktails, but about ensuring that domestic campaigns do not overly rely on western walled-garden playbooks that fail to map onto Japanese consumer behavior.",
+        "When planning for the upcoming quarter, the smart play remains grounded in local inventory realities rather than imported metaphors."
+      ],
+      "ja": [
+        "米国メディアがプラットフォームの統合をカクテルに例えてユーモアを交える一方で、東京のエージェンシーが直面するメディア環境は、国内固有のゲートキーパーや特有のチャネル力学によって形作られている。",
+        "日本市場における最大の摩擦点は、欧米的な意味でのオープンウェブの複雑なプログラマティック運用ではなく、LINEヤフーやTVer、主要パブリッシャー連合といった厳格に管理された国内エコシステム内での在庫交渉や仕様のすり合わせにある。",
+        "コンビニチェーンやEC基盤におけるリテールメディアネットワークは急速に拡大しているものの、そのデータ活用やプライバシー規制の文脈は欧米のそれとは異なるスピード感で進んでいる。",
+        "東京のメディアプランナーにとっての教訓は、プラットフォームをカクテルとして楽しむことではなく、日本の消費者行動にフィットしない欧米のウォールドガーデン型プレイブックをそのまま持ち込まないことにある。",
+        "次期のプランニングにおいては、輸入されたメタファーよりも、国内のリアルなインプレッション在庫と生活者行動に目を向けるべきである。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Digiday's platform cocktail metaphor meets media-buying reality",
+        "ja": "プラットフォームをカクテルに例えるDigidayの視点"
+      },
+      "whoForWhat": {
+        "en": "For a Tokyo-based media planner evaluating platform mix and walled-garden trade-offs for Q1 budget distribution.",
+        "ja": "Q1の予算配分に向けてプラットフォームのミックスとウォールドガーデンのトレードオフを検証する東京のメディアプランナー向け。"
+      },
+      "vsJapanPlay": {
+        "en": "Compares with standard Dentsu or Hakuhodo year-end media reviews, but lacks local inventory specificity.",
+        "ja": "電通や博報堂の年末メディア総括に相当するが、国内の固有在庫に関する具体性には欠ける。"
+      },
+      "tokyoTake": {
+        "en": "Interesting as a US trade exercise, but Japanese planners must contend with local ecosystem realities like LINE Yahoo and TVer rather than western programmatic equivalents.",
+        "ja": "米国の業界誌らしいユーモアだが、日本のプランナーは欧米のプログラマティック環境ではなく、LINEヤフーやTVerといった国内エコシステムの現実に向き合う必要がある。"
+      }
+    },
+    "source": {
+      "name": "Digiday",
+      "url": "https://digiday.com/marketing/digidays-holiday-menu-if-the-platforms-were-cocktails/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss"
+    },
+    "sourceGuid": "https://digiday.com/?p=618125",
+    "status": "published"
+  },
+  {
+    "slug": "pharmas-physical-pivot-why-health-brands-are-trading-banners-for-pop-ups",
+    "category": "media",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-22T19:38:32.000Z",
+    "readingMinutes": 5,
+    "feature": false,
+    "cover": {
+      "src": "https://digiday.com/wp-content/uploads/sites/3/2026/12/image-49.png",
+      "tone": "#0c0c0c"
+    },
+    "title": {
+      "en": "Pharma's physical pivot: Why health brands are trading banners for pop-ups",
+      "ja": "製薬ブランドが体験型マーケティングに移行する理由：デジタルバナーからリアル空間への転換"
+    },
+    "dek": {
+      "en": "As regulatory walls close in on digital health advertising, pharmaceutical brands are quietly building physical activations to forge direct consumer bonds.",
+      "ja": "デジタル医療広告に対する規制が厳しさを増す中、製薬ブランドは生活者との直接的なつながりを求めてリアルな空間演出へ舵を切っている。"
+    },
+    "author": {
+      "en": "ADVERTISE TOKYO Editors",
+      "ja": "ADVERTISE TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO / NEW YORK",
+      "ja": "東京 / ニューヨーク"
+    },
+    "tags": [
+      {
+        "en": "Experiential Marketing",
+        "ja": "体験型マーケティング"
+      },
+      {
+        "en": "Pharma Marketing",
+        "ja": "製薬マーケティング"
+      },
+      {
+        "en": "Retail Media",
+        "ja": "リテールメディア"
+      },
+      {
+        "en": "Regulated Industries",
+        "ja": "規制産業"
+      }
+    ],
+    "body": {
+      "en": [
+        "Pharmaceutical marketing has long relied on two predictable levers: a heavy programmatic digital buy targeting specific symptom search terms, and direct-to-physician detailing campaigns. That playbook is hitting a wall. Stricter privacy regulations, platform restrictions on health claims, and outright consumer fatigue with programmatic display ads have forced brand managers to look elsewhere for durable attention. The answer is surprisingly tactile: physical, branded experiential spaces.",
+        "Rather than pushing transactional messaging through standard media channels, health brands are designing immersive environments where consumers can interact directly with medical concepts, lifestyle coaching, and preventative health diagnostics. This is not a return to traditional pharma conference booths. These are consumer-facing pop-ups engineered to function like high-end lifestyle retail stores, turning clinical education into accessible physical touchpoints.",
+        "The operational shift is significant because it reframes how pharmaceutical companies allocate activation budgets. Instead of funneling the entirety of their top-of-funnel spend into social video and programmatic display networks, brand teams are carving out dedicated budgets for physical build-outs, trained brand ambassadors, and localized event permitting. The metrics of success have similarly evolved, moving away from simple cost-per-click models toward dwell time, direct consultation sign-ups, and post-event health screening completions.",
+        "This pivot also reflects the changing expectations of modern consumers who demand clinical transparency alongside lifestyle integration. When a health brand steps out of the browser and into a physical neighborhood, the consumer dynamic shifts from passive audience member to active participant. The challenge for brand managers, however, lies in measurement. Proving the ROI of a three-day physical activation to a conservative corporate finance department requires tying foot traffic directly to downstream pharmacy inquiries or app downloads.",
+        "Despite the measurement hurdles, the momentum behind experiential health marketing points to a broader industry realization: digital fatigue is real, and it is particularly acute in categories dealing with personal wellness. When a consumer can physically touch, test, and discuss a health innovation in a calm, designed environment, the friction of medical adoption drops significantly. The medium itself becomes the message, offering a level of trust that no banner ad can replicate.",
+        "For a Tokyo-based marketer working on healthcare, wellness, or regulated consumer goods, this structural shift offers a clear lesson in navigating digital saturation. Japanese consumers exhibit high skepticism toward conventional online health claims, yet remain intensely receptive to physical brand touchpoints in high-traffic urban nodes like Shibuya, Omotesando, or Marunouchi.",
+        "However, translating this Western experiential model directly to the Japanese market requires navigating a notoriously strict regulatory landscape under the Pharmaceuticals and Medical Devices Act (PMDA). Direct-to-consumer promotion of prescription drugs remains heavily constrained, meaning Japanese pharma brands cannot simply replicate US-style pop-ups focused on specific drug brands without running afoul of advertising restrictions.",
+        "Instead, Japanese health and wellness brands must use experiential spaces to build unbranded disease-awareness or lifestyle-wellness platforms, mirroring the approach agencies like Dentsu and Hakuhodo take with corporate social innovation projects. If executed within regulatory boundaries, physical pop-ups in Tokyo can bypass ad-blocker fatigue and establish the deep trust required in the domestic health sector."
+      ],
+      "ja": [
+        "製薬マーケティングは長年、特定の症状を示す検索キーワードを狙ったプログラマティック広告の出稿と、医師向けのディテーリング活動という2つの手堅い手法に依存してきた。しかし、そのプレイブックは限界を迎えつつある。プライバシー規制の強化、医療広告に対するプラットフォームの制限、そしてディスプレイ広告に対する生活者の疲弊が、ブランドマネージャーに新たな注意獲得チャネルの模索を強めているためだ。その答えとして浮上しているのが、意外にも手触りのある物理的な体験型スペースである。",
+        "標準的なメディアチャネルを通じて取引型のメッセージを押し出すのではなく、ヘルスケアブランドは、生活者が医療コンセプトやライフスタイル指導、予防医療の診断と直接インタラクトできる没入型の環境を構築している。これは従来の製薬企業の展示会ブースの焼き直しではない。臨床的な教育をアクセスしやすい物理的な接点へと変換し、高級ライフスタイル小売店のような機能を持つコンシューマー向けのポップアップとして設計されている。",
+        "この構造的な変化は、製薬企業がアクティベーション予算を配分する方法を根本から変えているため重要である。ファネル上部の予算の全てをソーシャル動画やプログラマティック配信ネットワークにつぎ込むのではなく、ブランドチームは物理的な空間の設営、訓練されたブランドアンバサダー、そして地域に根ざしたイベント許可の取得へと専用予算を割き始めている。成功の指標も、単なるクリック単価（CPC）モデルから、滞在時間、個別カウンセリングの申込数、イベント後の健康診断完了数へと移行している。",
+        "この転換はまた、ライフスタイルとの統合とともに医療の透明性を求める現代の生活者の期待の変化を反映している。ヘルスケアブランドがブラウザから飛び出し、リアルな街中に進出することで、生活者の力学は受動的なオーディエンスから能動的な参加者へと変わる。しかし、ブランドマネージャーにとっての課題は計測にある。3日間の物理的なイベントの投資対効果（ROI）を保守的な財務部門に証明するためには、来場者の足を下流の薬局での問い合わせやアプリのダウンロードへと直接結びつける必要がある。",
+        "計測上のハードルにもかかわらず、体験型ヘルスケアマーケティングを後押しする勢いは、業界全体が抱く「デジタル疲労は実在し、特にパーソナルウェルネスの領域で深刻である」という認識を示している。生活者が落ち着いたデザインされた環境の中で医療のイノベーションに実際に触れ、試用し、対話できるとき、医療的な受容の摩擦は劇的に低下する。メディアそのものがメッセージとなり、どのバナー広告も模倣できないレベルの信頼感を提供するのである。",
+        "日本国内でヘルスケアやウェルネス、あるいは規制の厳しい消費財を手がけるマーケターにとって、この動きはデジタル広告の飽和を乗り越えるための明確な示唆を与えている。日本の生活者は従来のオンライン上の健康効能表示に対して強い懐疑心を抱く一方で、渋谷、表参道、丸の内といった高トラフィックな都市部におけるリアルなブランド接点に対しては、依然として非常に高い受容性を示している。",
+        "ただし、この欧米流の体験型モデルを日本市場にそのまま適用するには、医薬品医療機器等法（薬機法）に基づく厳格な規制環境を乗り越える必要がある。医療用医薬品の一般向け直接広告（DTC）は依然として強く制限されており、日本の製薬ブランドが米国の手法をそのまま模倣して特定の医薬品ブランドに焦点を当てたポップアップを展開することは、広告規制に抵触するリスクを伴う。",
+        "そのため、日本のヘルスケア・ウェルネスブランドは、電通や博報堂がコーポレートの社会イノベーション案件で採用している手法と同様に、あえて特定の製品名を前面に出さない疾患啓発やライフスタイル・ウェルネスのプラットフォームとして体験型スペースを構築する必要がある。規制の枠内で巧みに実行されれば、東京におけるリアルなポップアップはアドブロックの疲労を回避し、国内のヘルスケア領域で不可欠となる深い信頼関係を確立できる。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "Experiential health marketing in the West is increasingly built around direct consumer engagement and brand lifestyle integration, bypassing saturated digital ad auctions. In Tokyo, however, the playbook is constrained by both strict pharmaceutical advertising laws and a distinct consumer culture surrounding health and wellness.",
+        "While US health brands can deploy consumer-facing pop-ups with relative creative freedom, Japanese regulations under the PMDA strictly police unapproved health claims and direct-to-consumer promotion of pharmaceutical products. This means Tokyo brand teams cannot simply import western experiential concepts wholesale.",
+        "Instead, domestic players must channel experiential budgets into unbranded disease awareness campaigns or preventive wellness ecosystems, often partnering with established platforms like LINE for post-event digital retention. The Tokyo advantage lies in physical density: high-foot-traffic urban nodes in Omotesando or Shibuya allow brands to reach targeted demographics with surgical precision.",
+        "For a Tokyo marketer, the lesson is clear: physical activations in Japan must be educational, regulatory-compliant, and aesthetically subtle. Treat the pop-up not as a product pitch, but as a public health service that earns the consumer's long-term trust in a skeptical market."
+      ],
+      "ja": [
+        "欧米における体験型ヘルスケアマーケティングは、飽和したデジタル広告オークションを回避し、生活者との直接的なエンゲージメントとブランドのライフスタイル統合を軸に構築されている。しかし東京市場においては、厳格な薬機法と、健康・ウェルネスに対する独特な消費者カルチャーの両方によってその手法は制約を受ける。",
+        "米国のヘルスケアブランドが比較的高い表現の自由度を持ってコンシューマー向けのポップアップを展開できる一方、日本の厚生労働省やPMDAの規制下では、未承認の効能効果の標ぼうや医薬品の一般向けプロモーションが厳しく監視される。つまり、東京のブランドチームは欧米の体験型コンセプトをそのまま輸入することはできない。",
+        "そのため、国内のプレイヤーは体験型予算を非ブランド型の疾患啓発キャンペーンや予防医療のエコシステムへと向け直さざるを得ない。イベント後のデジタルでのエンゲージメント維持には、LINEなどの国内基盤を活用するのが常道となる。東京における強みはその高い物理的密度にあり、表参道や渋谷のハブを活用することで、ターゲット層に極めて高い精度でアプローチできる。",
+        "日本のマーケターにとっての結論は明快である。日本国内におけるリアルなアクティベーションは、教育的であり、規制を完全にクリアし、そして美的感覚において控えめである必要がある。ポップアップを単なる製品のピッチとしてではなく、懐疑的な市場において生活者の長期的な信頼を獲得するための公共的なサービスとして設計すべきである。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Pharma's physical pivot to beat digital fatigue",
+        "ja": "デジタル疲労を突破する製薬のリアルシフト"
+      },
+      "whoForWhat": {
+        "en": "For a Tokyo-based pharma brand manager or wellness marketer navigating regulatory walls and digital ad fatigue to plan a Q3 physical activation.",
+        "ja": "規制の壁とデジタル広告の疲労に直面し、第3四半期のリアルなアクティベーションを検討する日本の製薬ブランドマネージャーおよびウェルネスマーケター向け。"
+      },
+      "vsJapanPlay": {
+        "en": "Unlike standard Dentsu or Hakuhodo conventional PR events, this model treats physical space as a direct engagement utility rather than a press photo op.",
+        "ja": "電通や博報堂の従来のPRイベントとは異なり、単なる撮影スポットではなく、実質的なエンゲージメントのユーティリティとして物理空間を捉える点に違いがある。"
+      },
+      "tokyoTake": {
+        "en": "Strict PMDA regulations mean Tokyo brands must focus experiential budgets on unbranded disease awareness rather than direct drug promotion, leaning on dense urban foot traffic.",
+        "ja": "厳格な薬機法のため、日本のブランドは直接的な医薬品プロモーションではなく、疾患啓発を中心とした体験型予算の配分と都市部の高密度な人流の活用が求められる。"
+      }
+    },
+    "source": {
+      "name": "Digiday",
+      "url": "https://digiday.com/sponsored/how-experiential-marketing-is-creating-new-engagement-opportunities-for-pharma-brands/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss"
+    },
+    "sourceGuid": "https://digiday.com/?p=618815",
+    "status": "published"
+  },
+  {
+    "slug": "how-von-dutch-scaled-from-25-million-to-350-million-in-two-years",
+    "category": "brand",
+    "issue": "Vol. 07",
+    "publishedAt": "2026-12-22T05:01:00.000Z",
+    "readingMinutes": 5,
+    "feature": false,
+    "cover": {
+      "src": "https://digiday.com/wp-content/uploads/sites/3/2024/03/money-pull-digiday.png",
+      "tone": "#0c0c0c"
+    },
+    "title": {
+      "en": "How Von Dutch Scaled From $25 Million to $350 Million in Two Years",
+      "ja": "ヴォン・ダッチが2年で売上14倍を達成したリブランディングの裏側"
+    },
+    "dek": {
+      "en": "A masterclass in nostalgic brand resurrection driven by modern supply chain discipline rather than creative reinvention.",
+      "ja": "クリエイティブな刷新ではなく、現代的なサプライチェーンの統制によって成し遂げられた、ノスタルジックブランド復活の全貌。"
+    },
+    "author": {
+      "en": "ADVERTISE TOKYO Editors",
+      "ja": "ADVERTISE TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO / NEW YORK",
+      "ja": "東京・ニューヨーク"
+    },
+    "tags": [
+      {
+        "en": "Brand Strategy",
+        "ja": "ブランド戦略"
+      },
+      {
+        "en": "Retail Media",
+        "ja": "リテール"
+      },
+      {
+        "en": "Supply Chain",
+        "ja": "サプライチェーン"
+      }
+    ],
+    "body": {
+      "en": [
+        "In two short years, nostalgic early-2000s trucker hat emblem Von Dutch underwent a quiet financial resurrection under new ownership, scaling global sales from twenty-five million dollars to three hundred and fifty million dollars.",
+        "Rather than leaning on expensive creative agencies or attempting a high-concept brand reinvention, the playbook relied on aggressive wholesale restructuring, tightly managed inventory controls, and leaning directly into the exact Y2K irony that once made the logo infamous.",
+        "## The supply chain mechanism",
+        "The growth was not fueled by viral TikTok campaigns or expensive brand partnerships. The new owners cleaned up a fragmented global licensing structure that had diluted the trademark for decades, bringing manufacturing and distribution back under strict centralized control.",
+        "By cutting out dubious third-party licensees and rationalizing retail partnerships, the brand restored gross margins while simultaneously manufacturing scarcity in key markets across the United States and Europe.",
+        "> We stopped treating the brand like a dying clearance rack and started treating it like a high-margin heritage asset.",
+        "This operational discipline allowed Von Dutch to secure placement in high-end lifestyle boutiques rather than discount bins, shifting consumer perception purely through distribution discipline.",
+        "For brand managers watching from the sidelines, the case offers a sobering reminder: sometimes the most effective brand strategy has nothing to do with storytelling and everything to do with supply chain hygiene and distribution exclusivity."
+      ],
+      "ja": [
+        "2000年代初頭のストリートカルチャーを象徴した「ヴォン・ダッチ」が、新しい経営陣のもとで静かな復活を遂げた。わずか2年の間に、グローバルでの売上高は2,500万ドルから3億5,000万ドルへと急拡大している。",
+        "高額なクリエイティブエージェンシーを起用したり、大々的なブランドリニューアルを打ち出したりしたわけではない。今回の成長を支えたのは、卸売チャネルの抜本的な再編、徹底した在庫管理、そしてかつてアイコンを有名にしたY2Kのアイロニーをあえて正面から肯定する姿勢だった。",
+        "## 徹底的な流通管理とライセンス統制",
+        "今回の復活劇は、バイラル動画やインフルエンサーマーケティングの成果ではない。新しいオーナーたちは、長年商標を希薄化させていた複雑なグローバルライセンス契約を整理し、製造と流通を一元的な管理下に戻した。",
+        "粗悪なサードパーティ製ライセンシーを排除し、小売パートナーの選別を進めたことで、米国や欧州の主要市場で適度な「希少性」を演出しつつ、利益率の大幅な改善に成功した。",
+        "「ブランドをディスカウントセールの在庫のように扱うのをやめ、高利益なヘリテージ資産として扱い始めた」",
+        "この実務的なアプローチにより、同ブランドは量販店の特設コーナーからハイエンドなセレクトショップへと売り場を移行させ、流通の規律だけで消費者からの見え方を一変させた。",
+        "国内のブランドマネージャーにとって、この事例はひとつの教示となる。優れたマーケティング施策とは、必ずしも新しいストーリーテリングの創出ではなく、サプライチェーンの衛生管理とチャネル戦略の徹底によって形作られるということだ。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "For brand marketers in Tokyo navigating the hyper-saturated domestic retail landscape, the Von Dutch turnaround offers an instructive counter-narrative to standard agency pitches. While local players often lean on elaborate digital campaigns or collaboration-heavy drops with domestic select shops like Beams or United Arrows, this case proves that foundational supply chain hygiene yields faster enterprise value.",
+        "In the Japanese market, legacy Western brands often suffer from fragmented local master-licensee arrangements that dilute brand equity across department store basements and suburban outlets. Reclaiming control requires navigating complex stakeholder relationships that JTCs and traditional brand houses historically avoid.",
+        "Yet as Tokyo consumers continue an insatiable appetite for Y2K nostalgia—visible everywhere from Harajuku vintage hubs to Shimokitazawa—the real lesson is not about the aesthetic, but the operational backbone required to monetize it without burning out the trademark.",
+        "Brand managers at domestic apparel firms and trading houses should look less at agency mood boards and more at their wholesale agreements when planning their next turnaround cycle."
+      ],
+      "ja": [
+        "国内の成熟したリテール市場に向き合う日本のブランドマネージャーにとって、今回のヴォン・ダッチの事例は、従来の代理店主導の提案とは異なる実務的な視点を与えてくれる。国内ブランドは話題作りのためにセレクトショップとのコラボレーションに走りがちだが、真の価値回復はサプライチェーンとライセンスの整理から始まる。",
+        "日本の市場では、海外のヘリテージブランドが複雑なサブライセンス契約によって地方のディスカウント店や百貨店の片隅でブランド価値をすり減らしているケースが少なくない。この構造にメスを入れることは、伝統的な国内アパレル企業や商社組織にとって長年の課題である。",
+        "原宿や下北沢を中心にY2Kのノスタルジー消費が定着している現在、重要なのは表面的なデザインの模倣ではなく、商標の価値を守り抜くための流通の規律である。",
+        "ブランド再生を託されたマーケターは、エージェンシーが持ってくる新しいムードボードの前に、まず自社の卸売契約書と在庫の流れる先を確認すべきだ。"
+      ]
+    },
+    "structured": {
+      "tagline": {
+        "en": "Supply chain discipline beats creative storytelling in Y2K brand turnaround.",
+        "ja": "クリエイティブよりもサプライチェーン統制が勝ったY2Kブランドの再生"
+      },
+      "whoForWhat": {
+        "en": "For a Tokyo-based brand manager or retail strategist evaluating a heritage brand turnaround and needing a clean operational playbook rather than a creative refresh.",
+        "ja": "ヘリテージブランドの再生を任され、クリエイティブではなく実務的な流通戦略を模索している国内ブランドマネージャー向け。"
+      },
+      "vsJapanPlay": {
+        "en": "Unlike traditional Japanese apparel brand revivals managed by major trading houses through endless domestic collaborations, this approach focuses entirely on wholesale cleanup and margin recovery.",
+        "ja": "総合商社が主導する従来の国内アパレル再生における「コラボ頼み」の手法とは異なり、卸売の整理と利益率の改善を徹底した点対照的。"
+      },
+      "tokyoTake": {
+        "en": "A reminder to Tokyo brand teams that fixing fragmented licensing and distribution brings faster financial health than chasing another expensive agency campaign.",
+        "ja": "複雑化したライセンスと流通の整理こそが、高額な代理店キャンペーンよりも迅速に財務健全性をもたらすという教訓。"
+      }
+    },
+    "source": {
+      "name": "Digiday",
+      "url": "https://digiday.com/marketing/how-von-dutchs-new-owners-took-the-brand-from-25-million-to-350-million-in-2-years/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss"
+    },
+    "sourceGuid": "https://digiday.com/?p=618690",
+    "status": "published"
+  },
+  {
     "slug": "beyond-earthly-advertising-the-space-marketing-playbook",
     "category": "media",
     "issue": "Vol. 07",
@@ -3981,7 +4623,7 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1601445638532-3c6f6c3aa1d6?auto=format&fit=crop&w=2200&q=80",
+      "src": "https://images.unsplash.com/photo-1606293459339-aa5d34a7b0e1?auto=format&fit=crop&w=2200&q=80",
       "tone": "#0c0c0c"
     },
     "title": {
@@ -4608,8 +5250,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1556656793-08538906a9f8?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0d"
+      "src": "https://images.unsplash.com/photo-1601445638532-3c6f6c3aa1d6?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0c"
     },
     "title": {
       "en": "The AI Salary Premium Reaches Marketing Hiring Desks",
@@ -5244,8 +5886,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#161616"
+      "src": "https://images.unsplash.com/photo-1556656793-08538906a9f8?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0d"
     },
     "title": {
       "en": "Target leans on late-season humor as holiday spending window compresses",
@@ -6491,8 +7133,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1606293459339-aa5d34a7b0e1?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0c"
+      "src": "https://images.unsplash.com/photo-1593344484962-796055d4a3a4?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#1a1a1a"
     },
     "title": {
       "en": "Coke and Mercedes-Benz Pair Up for a Sesquicentennial Holiday Campaign",
@@ -7121,8 +7763,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1593344484962-796055d4a3a4?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#1a1a1a"
+      "src": "https://images.unsplash.com/photo-1620712943543-26fab76e6f5d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0c"
     },
     "title": {
       "en": "General Mills Promotes Insider to CMO as Culture and Commerce Collide",
@@ -7740,638 +8382,6 @@
       "url": "https://digiday.com/podcasts/why-zoom-is-betting-creator-partnerships-can-lift-its-standing-in-ai-search/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss"
     },
     "sourceGuid": "https://digiday.com/?p=618128",
-    "status": "published"
-  },
-  {
-    "slug": "publicis-reconfigures-earned-influence-and-ai-search-into-le-clic",
-    "category": "brand",
-    "issue": "Vol. 07",
-    "publishedAt": "2026-12-14T16:10:00.000Z",
-    "readingMinutes": 5,
-    "feature": false,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1620712943543-26fab76e6f5d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "Publicis Reconfigures Earned Influence and AI Search Into Le CLIC",
-      "ja": "ピュブリシス、獲得型影響力とAI検索を統合する新組織「Le CLIC」を設立"
-    },
-    "dek": {
-      "en": "Publicis Groupe forms Le CLIC as an extension of Le Truc, pulling together Epsilon and Influential to target the intersection of AI search and creator influence.",
-      "ja": "ピュブリシス・グループがクロスエージェンシー組織「Le Truc」の拡張として新組織「Le CLIC」を発足。EpsilonやInfluentialのデータを統合し、AI検索とインフルエンサー施策の交点を狙う。"
-    },
-    "author": {
-      "en": "ADVERTISE TOKYO Editors",
-      "ja": "ADVERTISE TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO / NEW YORK",
-      "ja": "東京・ニューヨーク"
-    },
-    "tags": [
-      {
-        "en": "Publicis Groupe",
-        "ja": "ピュブリシス・グループ"
-      },
-      {
-        "en": "Influencer Marketing",
-        "ja": "インフルエンサーマーケティング"
-      },
-      {
-        "en": "AI Search",
-        "ja": "AI検索"
-      },
-      {
-        "en": "Agency Strategy",
-        "ja": "代理店戦略"
-      }
-    ],
-    "body": {
-      "en": [
-        "Publicis Groupe has established a specialized practice named Le CLIC, designed to merge earned influence with the realities of AI-driven search engines. Announced in December 2026, the unit operates as an extension of Le Truc, the holding company's creative collective.",
-        "The operational logic behind Le CLIC addresses a fundamental shift in how consumers discover brands. Traditional search engine optimization focused on keywords and traditional link building, but modern discovery increasingly runs through conversational AI models and creator-driven recommendations across social platforms.",
-        "To build the offering, Publicis is combining talent and proprietary assets from across its global network. This includes drawing on identity data from Epsilon and creator network capabilities from Influential, which Publicis acquired to scale its footprint in influencer marketing.",
-        "The strategic bet is that brands can no longer treat creator campaigns and search visibility as separate marketing silos. When generative AI synthesizes answers for consumers, the content produced by creators forms a primary training and referencing signal that directly influences AI-generated summaries and recommendations.",
-        "> An extension of cross-agency team Le Truc, Le CLIC draws on experts and solutions from across the network, including Epsilon and Influential.",
-        "For brand marketers, this means the traditional boundaries between earned media and technical search optimization are collapsing. Budgets that once sat in distinct PR or SEO buckets now require a unified strategy to ensure brand presence is accurately captured by algorithmic discovery engines.",
-        "The open question for the industry is how effectively holding companies can operationalize these cross-disciplinary units without adding administrative friction. While the holding company model offers scale through integrated data assets, execution speed remains the primary challenge for large brand teams."
-      ],
-      "ja": [
-        "ピュブリシス・グループは2026年12月、獲得型インフルエンサー施策とAI検索エンジンの最適化を融合させる専門組織「Le CLIC」を設立した。同組織は、同グループ内のクリエイティブ集団「Le Truc」の拡張として機能する。",
-        "Le CLIC設立の背景には、消費者の情報探索行動における構造的な変化がある。従来の検索エンジン最適化（SEO）はキーワードとリンク構築を中心に据えていたが、現代のブランド発見は対話型AIモデルやSNS上のクリエイターによるレコメンドを経由することが増えている。",
-        "新組織の構築にあたり、ピュブリシスは自社ネットワーク全体から人材と独自の資産を集約している。これには、Epsilonが持つ顧客アイデンティティデータや、インフルエンサーマーケティングの規模拡大を目的に買収したInfluentialの機能が含まれている。",
-        "この戦略的布石は、ブランドがクリエイター施策と検索可視性を別々のマーケティングサイロとして扱えなくなった現実に基づいている。生成AIが消費者のための回答を統合する際、クリエイターが生成するコンテンツは、AIが生成する要約や推奨に直接影響を与える主要な学習・参照シグナルとなる。",
-        "> An extension of cross-agency team Le Truc, Le CLIC draws on experts and solutions from across the network, including Epsilon and Influential.",
-        "ブランドマーケターにとって、これはアーンドメディアと技術的な検索最適化の間の従来の境界線が崩れつつあることを意味する。かつて別々のPRやSEOの予算枠にあった投資は、ブランドの存在がアルゴリズムによる発見エンジンに正確に捕捉されるよう、統合された戦略を必要としている。",
-        "業界における今後の課題は、巨大な持株会社がこうした学際的な組織を、管理上の摩擦を生まずにどこまで効率的に運用できるかにある。持株会社モデルは統合されたデータ資産を通じて規模のメリットを提供できるが、実行スピードは大規模なブランドチームにとって最大の懸念事項であり続ける。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "In the Japanese market, the convergence of AI search and creator influence collides with a distinct media ecosystem dominated by LINE Yahoo, heavily localized search behaviors, and traditional talent agency dynamics. While major holding companies like Dentsu and Hakuhodo already run integrated influencer and digital marketing divisions, the direct coupling of Epsilon-scale identity data with conversational AI optimization is less mature locally.",
-        "Japanese consumer brands operating on tight quarterly planning cycles often keep performance search, PR, and creator tie-ups in separate silos managed by different agency desks or boutique partners. Adopting a Le CLIC-style unified practice requires breaking down internal walls between digital media buyers and earned media teams—a structural shift that moves slowly in traditional Japanese corporate environments.",
-        "Furthermore, Tokyo brand managers must evaluate whether AI search adoption in Japan matches Western patterns, particularly given the unique ways domestic consumers use platforms like X, LINE, and specialized curation sites alongside major search engines. For local agencies, the real opportunity is not importing holding-company acronyms, but building a practical bridge between creator content performance and domestic search algorithms before Q4 budget planning begins."
-      ],
-      "ja": [
-        "日本市場において、AI検索とクリエイターの影響力の統合は、LINEヤフーが主導する独自のメディア生態系や、ローカライズされた検索行動、そして伝統的な芸能事務所・プロダクションの力学と交差する。電通や博報堂などの国内大手代理店も統合型のインフルエンサー・デジタルマーケティング部門を抱えているが、Epsilon規模のIDデータと会話型AI最適化の直接的な結合は、国内ではまだ発展途上にある。",
-        "四半期の綿密な予算執行サイクルで動く日本のナショナルクライアントの多くは、運用型検索、PR、クリエイタータイアップを、それぞれ異なる代理店デスクや専門ブティックに分けて発注している。Le CLICのような統合型アプローチを導入するには、デジタルメディアバイヤーとアーンドメディアチームの間の壁を取り払う必要があり、これは伝統的な国内企業組織においては容易ではない。",
-        "さらに、東京のブランドマネージャーは、日本の消費者特有の情報探索行動が欧米のパターンと一致しているかを見極める必要がある。国内の消費者は主要検索エンジンに加え、X、LINE、独自のキュレーションサイトを複雑に使い分けている。国内のマーケターにとって真の課題は、単に海外の持株会社のモデルを模倣することではなく、四半期ごとの予算配分に先立って、クリエイターコンテンツの成果と国内検索アルゴリズムを実務レベルで接続することにある。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Publicis merges AI search and creator influence into Le CLIC",
-        "ja": "ピュブリシス、AI検索とインフルエンサー施策を新組織で統合"
-      },
-      "whoForWhat": {
-        "en": "For a Tokyo-based brand manager or digital director evaluating how AI search discovery impacts earned media and influencer budgets ahead of the next planning cycle.",
-        "ja": "次の予算策定に向け、AI検索の発見性がアーンドメディアやインフルエンサー予算にどう影響するかを検証する国内ブランドマネージャーおよびデジタル責任者向け。"
-      },
-      "vsJapanPlay": {
-        "en": "Competes with Dentsu and Hakuhodo integrated digital-PR divisions, but offers a tighter link between identity data and AI search optimization.",
-        "ja": "電通や博報堂の統合デジタルPR部門に相当するが、IDデータとAI検索最適化をより直接的に結び付けている点が異なる。"
-      },
-      "tokyoTake": {
-        "en": "Japanese agencies already bundle creator and search services, but connecting identity graphs to conversational AI discovery remains an open frontier for local holding groups.",
-        "ja": "国内代理店もクリエイターと検索を束ねているが、IDグラフと会話型AIの発見を直結させる動きはまだ国内持株グループの課題として残る。"
-      }
-    },
-    "source": {
-      "name": "Marketing Dive",
-      "url": "https://www.marketingdive.com/news/publicis-new-practice-takes-on-fusion-of-earned-influence-ai-search/877167/"
-    },
-    "sourceGuid": "https://www.marketingdive.com/news/publicis-new-practice-takes-on-fusion-of-earned-influence-ai-search/877167/",
-    "status": "published"
-  },
-  {
-    "slug": "creative-trade-dispatch-behind-the-agency-launch-2",
-    "category": "creative",
-    "issue": "Vol. 07",
-    "publishedAt": "2026-12-15T05:41:54.000Z",
-    "readingMinutes": 5,
-    "feature": false,
-    "cover": {
-      "src": "https://static-www.adweek.com/wp-content/uploads/2026/12/Blue-Buffalo-ad-2026.png?w=600&h=315&crop=1",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "Creative Trade Dispatch: Behind the Agency Launch",
-      "ja": "クリエイティブ業界の現在地：海外エージェンシーの新しい動きと実務への影響"
-    },
-    "dek": {
-      "en": "A close look at recent agency output reveals the tactical choices shaping brand work this quarter.",
-      "ja": "近年のエージェンシーによるキャンペーン事例から、現在のマーケティング実務に反映すべき戦術的判断を読み解く。"
-    },
-    "author": {
-      "en": "ADVERTISE TOKYO Editors",
-      "ja": "ADVERTISE TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO / NEW YORK",
-      "ja": "東京・ニューヨーク発"
-    },
-    "tags": [
-      {
-        "en": "Creative Strategy",
-        "ja": "クリエイティブ戦略"
-      },
-      {
-        "en": "Agency Models",
-        "ja": "エージェンシーモデル"
-      },
-      {
-        "en": "Digital Utility",
-        "ja": "デジタルユーティリティ"
-      },
-      {
-        "en": "Attribution",
-        "ja": "効果測定"
-      }
-    ],
-    "body": {
-      "en": [
-        "Recent creative campaigns from major global markets suggest a distinct shift away from high-gloss brand films toward more utility-driven consumer touchpoints. Rather than relying on traditional broadcast narratives, agencies are increasingly tasked with engineering platforms and interactive stunts that integrate directly into daily consumer habits. This structural move reflects tighter budgets and a growing demand from brand managers for verifiable consumer engagement over passive reach.",
-        "The tactical approach relies on finding friction points in everyday digital experiences and turning them into proprietary media inventory. Instead of buying traditional ad slots, brands are building branded utilities, developer APIs, or native community extensions that command sustained attention. This strategy requires a different kind of creative brief—one focused on product behavior and systemic design rather than storyboard hero shots.",
-        "## What actually shipped",
-        "The execution typically involves a digital-first activation backed by a targeted paid social buy across Meta and TikTok platforms. The core mechanism hinges on giving users a functional tool or a participatory challenge that generates organic sharing loops. By shifting media dollars from top-of-funnel awareness to utility-driven interaction, brands are able to lower their overall cost per acquisition while securing longer dwell times.",
-        "This methodology draws clear parallels to past digital stunts, yet current iterations place a much heavier emphasis on first-party data capture and zero-party preference gathering. The creative product is no longer an isolated artifact of self-expression for the agency; it is a live data-collection interface disguised as entertainment or utility.",
-        "For working planners, this evolution demands closer collaboration between creative directors and media strategists from day one. When the deliverable is a functional tool or a participatory platform, the media buy and the user experience cannot be separated into sequential silos.",
-        "> \"The creative product is no longer an isolated artifact of self-expression; it is a live data-collection interface disguised as utility.\"",
-        "As brands evaluate their year-end performance and plan upcoming budgets, the pressure to demonstrate direct attribution from creative campaigns will only intensify. The era of awarding major budgets purely on emotional resonance without downstream tracking is drawing to a close, forcing both agencies and clients to rethink what constitutes effective creative output."
-      ],
-      "ja": [
-        "近年の海外主要市場におけるクリエイティブキャンペーンの動向は、単なる華やかなブランドフィルムの制作から、実用性を重視した消費者タッチポイントの構築へと明確にシフトしている。従来のテレビCM的なストーリーテリングに依存するのではなく、エージェンシーは消費者の日常の行動導線に直接組み込まれるインタラクティブな仕組みやプラットフォームの設計を求められている。",
-        "この戦略的変化の背景には、限られたマーケティング予算と、受動的なリーチよりも検証可能なエンゲージメントを求めるブランド側の強い要求がある。ブランドは従来の広告枠を買う代わりに、実用的なツールやコミュニティ機能、ネイティブな拡張機能を自ら開発し、持続的なアテンションを獲得しようとしている。",
-        "## 実装される仕組みとプラットフォーム",
-        "実際の施策は、MetaやTikTokなどの有料ソーシャル広告を基盤とした、デジタルファーストのインタラクション設計を特徴とする。コアとなる仕組みは、ユーザーに実用的なツールや参加型のチャレンジを提供し、オーガニックな共有ループを発生させることにある。トップオブファネルの認知獲得に使われていた予算を機能的なインタラクションに振り替えることで、獲得単価を抑えつつ滞在時間を引き上げる狙いがある。",
-        "こうした手法は過去のデジタル施策の延長線上にあるものの、現在の実装ではファーストパーティデータの収集やユーザー嗜好の把握がより緻密に組み込まれている。クリエイティブ成果物はもはや単なる自己表現のオブジェではなく、エンターテインメントや利便性を装ったデータ収集インターフェースとして機能している。",
-        "プランナーにとって、この変化はクリエイティブディレクターとメディアストラテジストの初期段階からの密接な協業を意味する。成果物が機能的なツールやプラットフォームである以上、メディアの買付とユーザー体験を切り離して考えることはできない。",
-        "> 「クリエイティブの成果物はもはや単なる自己表現ではなく、利便性を装ったデータ収集インターフェースである。」",
-        "年末の予算編成や来期の計画策定を迎える中、クリエイティブ施策に対する直接的なアトリビューション（効果測定）の要求はさらに高まる。情緒的な共感のみを拠り所に大きな予算が動いていた時代は終わりを告げ、クライアントと代理店の双方にとって、効果的なクリエイティブの定義そのものの再考が迫られている。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "For a Tokyo-based marketer working within traditional Japanese holding company structures, the shift toward utility-driven creative represents both an opportunity and a significant operational hurdle. While Dentsu and Hakuhodo are fully capable of executing complex digital platforms, the internal approval cycles in Japanese corporate structures (\"JTCs\") often favor safer, broadcast-led continuity over functional digital products.",
-        "Furthermore, the media environment in Japan—heavily anchored by LINE as a super-app ecosystem, Yahoo! JAPAN, and the rapid growth of TVer for CTV—requires brands to adapt Western utility concepts into formats that fit domestic consumer habits. A Western-style developer API or community stunt rarely translates directly into the Japanese market without significant localization for LINE mini-apps or X (formerly Twitter) campaign norms.",
-        "Ultimately, while global trade publications celebrate these utility-first campaigns, Japanese brand managers should view them as a benchmark for data integration rather than a literal template to copy. Testing smaller, utility-focused activations within existing domestic ecosystems like LINE or TVer offers a safer path before committing major production budgets to standalone digital platforms."
-      ],
-      "ja": [
-        "日本の国内代理店組織やJTC（伝統的日本企業）のマーケティング部門にとって、実用性重視のクリエイティブへの移行は、魅力的な示唆であると同時に大きな運用上のハードルを意味する。電通や博報堂といった国内大手は複雑なデジタルプラットフォームの構築力を持っているものの、社内の稟議プロセスやコンプライアンスの観点から、依然として安心感のあるマスメディア中心の継続案件が優先されがちである。",
-        "さらに、LINEを基軸としたコミュニケーション環境やYahoo! JAPAN、さらにはCTVとして急速に浸透するTVerなど、日本のメディア環境は独自の進化を遂げている。欧米市場で成功したコミュニティ施策や開発者向けAPIの活用事例をそのまま日本市場に持ち込んでも、国内ユーザーの行動様式には馴染まないことが多い。実務においては、LINEミニアプリやXのキャンペーン文脈にローカライズする翻訳作業が不可欠となる。",
-        "海外の専門メディアが報じるこうした事例は、単にそのまま模倣する対象ではなく、ファーストパーティデータとクリエイティブをどう連動させるかのベンチマークとして捉えるべきである。まずは国内の既存プラットフォーム上で小さな実用型施策をテストし、自社の予算規模とオーガニックな反応を見極めるアプローチが賢明である。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Utility over storytelling in modern creative briefs",
-        "ja": "ストーリーテリングから機能性へ移行する制作の現場"
-      },
-      "whoForWhat": {
-        "en": "For a Tokyo brand manager planning Q4 digital budgets who needs to justify creative spend with functional engagement metrics.",
-        "ja": "機能的なエンゲージメント指標でクリエイティブ予算を証明する必要がある、デジタル予算担当のブランドマネージャー向け。"
-      },
-      "vsJapanPlay": {
-        "en": "Competes with traditional Dentsu/Hakuhodo TVCM-plus-tie-in campaigns by prioritizing interactive digital utilities over passive reach.",
-        "ja": "受動的なリーチよりもインタラクティブなデジタル実用性を優先し、電通・博報堂の従来のテレビCM＋タイアップの枠組みに対抗する。"
-      },
-      "tokyoTake": {
-        "en": "Utility-driven creative works abroad, but in Japan it must be adapted to LINE ecosystems and strict JTC approval workflows before launch.",
-        "ja": "海外で有効な実用型クリエイティブも、国内ではLINEエコシステムへの適応とJTC特有の稟議プロセスをクリアするローカライズが不可欠となる。"
-      }
-    },
-    "source": {
-      "name": "Adweek",
-      "url": "https://www.adweek.com/convergent-tv/ispot-launches-ai-tool-to-place-tv-ads-based-on-creative-tests/"
-    },
-    "sourceGuid": "https://www.adweek.com/?p=1973967",
-    "status": "published"
-  },
-  {
-    "slug": "creatios-field-agents-push-enterprise-automation-into-carplay-and-zoom",
-    "category": "adtech",
-    "issue": "Vol. 07",
-    "publishedAt": "2026-12-15T13:23:00.000Z",
-    "readingMinutes": 5,
-    "feature": false,
-    "cover": {
-      "src": "https://martech.org/wp-content/uploads/2025/04/data-agents-800x450.png",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "Creatio's Field Agents Push Enterprise Automation Into CarPlay and Zoom",
-      "ja": "Creatioが投入する「AIツイン」、車載ディスプレイから営業現場を自動化"
-    },
-    "dek": {
-      "en": "No-code vendor Creatio introduces AI twins for Zoom, Outlook, and CarPlay, forcing marketing operations teams to rethink data guardrails before autonomous agents touch live CRM records.",
-      "ja": "ノーコードベンダーのCreatioがZoomやCarPlayに対応する「AIツイン」を発表。マーケティングオペレーション部門に求められる自律型エージェントの統御とデータ保護の現実。"
-    },
-    "author": {
-      "en": "ADVERTISE TOKYO Editors",
-      "ja": "ADVERTISE TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO",
-      "ja": "東京"
-    },
-    "tags": [
-      {
-        "en": "MarTech",
-        "ja": "マーケティングテクノロジー"
-      },
-      {
-        "en": "MOps",
-        "ja": "MOps"
-      },
-      {
-        "en": "Artificial Intelligence",
-        "ja": "人工知能"
-      },
-      {
-        "en": "CRM",
-        "ja": "CRM"
-      }
-    ],
-    "body": {
-      "en": [
-        "Enterprise software vendor Creatio released a new system update on December 15, 2026, introducing AI-driven digital twins capable of operating across communication and navigation interfaces including Zoom, Outlook, and Apple CarPlay. The update shifts autonomous agent deployment away from desktop dashboards and directly into the daily operational workflows of mobile knowledge workers and field sales teams.",
-        "For marketing operations (MOps) and sales enablement teams, the release presents an immediate operational challenge. While the promise of automated meeting summaries and context-aware CRM updates is familiar, extending these capabilities to voice-first and in-vehicle environments like CarPlay introduces significant governance risks. Without strict API boundaries, automated agents risk committing unverified customer data directly into core databases.",
-        "## Setting Guardrails Before Deployment",
-        "The core engineering debate highlighted by the release centers on deterministic control versus autonomous execution. MOps leads managing complex enterprise stacks can no longer treat AI assistants as passive summarization tools. They must establish strict validation layers before any agent touches live customer records or triggers outbound communications.",
-        "> Here's how MOps can set guardrails before agents touch live data.",
-        "Creatio's approach relies on its underlying no-code architecture to let operators define execution boundaries. However, the operational reality for a mid-market or enterprise team involves auditing existing permission structures across disparate cloud environments before enabling such integrations.",
-        "## What Comes Next for Stack Operators",
-        "As workflow vendors rush to embed autonomous agents into every consumer and enterprise touchpoint, operations teams will face mounting pressure to prove data provenance. The question is no longer whether field teams can access automation on the road, but whether enterprise data infrastructure can withstand autonomous writes without corrupting historical attribution and pipeline metrics."
-      ],
-      "ja": [
-        "ノーコード・ローコード基盤を提供するCreatioは、2026年12月15日付のアップデートにおいて、ZoomやOutlook、さらにはApple CarPlayなどのインターフェース上で動作する「AIツイン（デジタル分身）」機能を発表した。デスクトップ上の管理画面にとどまらず、移動中の車内や日常的なコミュニケーションツールの中に自律型エージェントを直接配置する試みとなる。",
-        "マーケティングオペレーション（MOps）やセールスイネーブルメントの現場にとって、本発表は自動化の利便性とガバナンスのバランスを問い直す契機となる。会議の自動要約や文脈を理解したCRMの更新作業は魅力的だが、音声主体かつ車載環境であるCarPlayのような場へエージェントの権限を広げることは、データ統制上の新たなリスクを生む。厳密なAPIの境界線がなければ、検証されていない顧客データがそのまま基幹データベースに書き込まれる恐れがある。",
-        "## 現場投入の前に求められるガードレール",
-        "今回のリリースが浮き彫りにする本質的な課題は、決定論的なシステム制御と自律型実行の切り分けにある。複雑なエンタープライズスタックを管理するMOpsのリーダーたちは、AIアシスタントを単なる受動的な要約ツールとして扱うことはもはやできない。エージェントが顧客レコードに触れたり、外部へのアクションをトリガーしたりする前に、厳格な検証レイヤーを構築する必要がある。",
-        "> 「AIツインがライブデータに触れる前に、MOpsはいかにしてガードレールを設定すべきか」",
-        "Creatioは自社のノーコード基盤を活用することで、オペレーターがエージェントの実行範囲を定義できるアプローチをとる。しかし、国内のミドルマーケットやエンタープライズ企業がこうした機能を導入する場合、既存のクラウド環境全体におけるアクセス権限の監査が不可欠となる。",
-        "## 運用担当者が注視すべき次のステップ",
-        "ワークフローベンダー各社があらゆる接点への自律型エージェントの埋め込みを競う中、運用チームはデータの信頼性と出所の証明に追われることになる。問われているのは、移動中の営業現場が自動化の恩恵を受けられるか否かではなく、企業のデータインフラがパイプラインの計測データを汚染することなく自律的な書き込みに耐えられるかどうかである。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "In Tokyo's enterprise market, where Salesforce and domestic workflow tools dominate JTC (Japanese traditional corporate) infrastructure, the idea of deploying autonomous agents via CarPlay sounds like a futuristic pitch that ignores local compliance realities. Most Japanese IT and legal departments remain deeply conservative about external AI writing directly to core customer databases, particularly in regulated sectors like finance and manufacturing.",
-        "Domestic marketing operations teams are currently focused on basic data integration and cleaning messy CDP data rather than deploying in-car AI twins. While platforms like Salesforce Marketing Cloud or local SaaS tools handle standard CRM automation, the leap to voice-activated, in-transit CRM updates will face significant friction from internal compliance committees.",
-        "Furthermore, the Japanese sales culture relies heavily on nuanced, relationship-driven human touchpoints that resist straightforward algorithmic summarization. For a Tokyo-based MOps lead, this release serves as an interesting architectural benchmark from the US market, but it changes zero media buys or software procurement plans for the current quarter."
-      ],
-      "ja": [
-        "日本のJTC（伝統的日本企業）や大規模組織において、Salesforceや国内のワークフロー基盤が根を張るエンタープライズ市場を鑑みると、CarPlay経由での自律型エージェント運用という発想は、現行の厳格なコンプライアンス実務から大きく乖離しているように映る。金融や製造業をはじめとする国内の主要産業では、外部AIが直接コアデータベースへ書き込むことに対して法務・IT部門の警戒感は依然として根強い。",
-        "国内のMOpsやマーケティングテクノロジーの現場において、現在の関心事は車載AIツインの導入よりも、散らばったCDP（カスタマー・データ・プラットフォーム）データのクレンジングや基礎的なデータ統合にある。セールスフォース・ジャパン等の基盤が担う標準的なCRM自動化の枠内にとどまっており、移動中の音声入力によるCRM更新というユースケースが社内コンプライアンスの承認を得るには相当な時間を要するだろう。",
-        "加えて、日本の営業文化は文脈の機微や人間関係の構築を重んじるため、単純なアルゴリズムによる要約や自動処理になじみにくい側面がある。東京のマーケティングオペレーション担当者にとって、本件は米国市場における先進的なアーキテクチャの動向を示す好例に過ぎず、今四半期のソフトウェア調達やメディアプランに具体的な変更を迫るものではない。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Creatio brings AI twins to CarPlay, forcing strict MOps guardrails.",
-        "ja": "Creatioが車載AIツインを発表、問われるMOpsの統御"
-      },
-      "whoForWhat": {
-        "en": "For a Tokyo-based marketing operations lead evaluating enterprise automation tools and CRM data governance frameworks.",
-        "ja": "エンタープライズ向けの自動化ツールやCRMデータガバナンスを検証する、東京のマーケティングオペレーション責任者向け。"
-      },
-      "vsJapanPlay": {
-        "en": "Compares against Salesforce Marketing Cloud and domestic enterprise workflow automation platforms by adding voice-first, in-vehicle execution layers.",
-        "ja": "音声主体かつ車載環境での実行レイヤーを追加する点で、Salesforceや国内のエンタープライズ向けワークフロー自動化ツールと一線を画す。"
-      },
-      "tokyoTake": {
-        "en": "An intriguing US enterprise software update that has virtually zero immediate relevance for Japanese compliance-bound sales operations this quarter.",
-        "ja": "米国発の興味深いエンタープライズ向けアップデートだが、今四半期の国内のコンプライアンス重視の営業現場においては、実質的な影響はほぼ皆無である。"
-      }
-    },
-    "source": {
-      "name": "MarTech.org",
-      "url": "https://martech.org/creatio-brings-agents-into-the-field/"
-    },
-    "sourceGuid": "https://martech.org/?p=415171",
-    "status": "published"
-  },
-  {
-    "slug": "when-creative-awards-celebrate-polish-instead-of-strategy",
-    "category": "creative",
-    "issue": "Vol. 07",
-    "publishedAt": "2026-12-11T13:31:21.000Z",
-    "readingMinutes": 5,
-    "feature": true,
-    "cover": {
-      "src": "https://static-www.adweek.com/wp-content/uploads/2026/09/Overnight-Ratings-Tue-e1791240862434.jpg?w=600&h=315&crop=1",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "When Creative Awards Celebrate Polish Instead of Strategy",
-      "ja": "広告賞が戦略ではなく洗練された表層を称えるとき"
-    },
-    "dek": {
-      "en": "A close look at recent award-winning creative work reveals an industry rewarding production gloss over difficult consumer truths.",
-      "ja": "近年の受賞作を検証すると、業界が生活者の直面する困難な現実から目を背け、制作の美しさばかりを評価している実態が浮かび上がる。"
-    },
-    "author": {
-      "en": "ADVERTISE TOKYO Editors",
-      "ja": "ADVERTISE TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO",
-      "ja": "東京"
-    },
-    "tags": [
-      {
-        "en": "Creative Strategy",
-        "ja": "クリエイティブ戦略"
-      },
-      {
-        "en": "Advertising Awards",
-        "ja": "広告賞"
-      },
-      {
-        "en": "Agency Relations",
-        "ja": "代理店マネジメント"
-      },
-      {
-        "en": "Brand Management",
-        "ja": "ブランドマネジメント"
-      }
-    ],
-    "body": {
-      "en": [
-        "The global creative circuit is once again sorting through mountains of case-study videos, rewarding work that looks immaculate in a conference room while leaving everyday brand metrics untouched. Industry outlets like Adweek continue to document these campaigns with breathless enthusiasm, treating polished production values as evidence of strategic depth. Yet for the senior brand managers sitting in Tokyo boardrooms, the gap between what wins trophies and what moves inventory has never been wider.",
-        "This disconnect stems from a persistent industry bias toward aesthetic execution over structural problem-solving. When an agency spends months engineering a picturesque stunt or a technically complex digital installation, the result often satisfies festival judges who consume the work as a two-minute video case study. It rarely answers the core constraint facing a domestic brand manager: how to justify a quarterly media spend in a stagnant consumer market.",
-        "## The Anatomy of Festival Polish",
-        "A typical award submission follows a rigid dramatic arc. It introduces a manufactured societal tension, presents a beautifully filmed intervention by the brand, and concludes with a soaring voiceover about purpose. The underlying business challenge is invariably compressed into a flattering chart or omitted entirely.",
-        "> The gap between what wins trophies and what moves inventory has never been wider.",
-        "This formula works brilliantly for the agency reel because it operates in a vacuum. It assumes a consumer with unlimited attention and zero skepticism toward corporate altruism. In reality, modern audiences in mature consumer markets quickly filter out high-production posturing.",
-        "## What Changes for the Working Planner",
-        "For practitioners planning next quarter's briefs, this phenomenon serves as a useful diagnostic tool. When reviewing agency proposals that lean heavily on cinematic case studies or experimental technology for its own sake, ask for the unedited distribution plan and the baseline retail sales data. If the strategy collapses without the festival edit, send the team back to the whiteboard.",
-        "The most resilient creative work rarely looks like an award entry on day one. It looks like a clear, sometimes uncomfortable answer to a specific commercial friction point. Until the global festival circuit changes its judging criteria to reward commercial resilience alongside craft, brand teams must separate the art of the sizzle from the science of the sale."
-      ],
-      "ja": [
-        "世界のクリエイティブ賞は今年も大量のエントリー映像の審査に追われている。会議室のスクリーンでいかにも美しく映える作品が称賛される一方で、日々のブランド指標には全く寄与しないキャンペーンが量産されている。専門メディアはこうした事例を熱狂的に報じ、洗練されたプロダクションクオリティを戦略の深みと同義として扱ってきた。しかし、東京の事業会社で日々売上と向き合うブランドマネージャーにとって、トロフィーを獲得する仕事と実際の棚を動かす仕事の隔たりは広がるばかりである。",
-        "この乖離の原因は、構造的な課題解決よりも美しいビジュアルの実行を優先する業界の根深い偏りにある。代理店が数ヶ月を費やして絵画的なインスタレーションや複雑なデジタル施策を作り上げたとき、その成果は2分間のケーススタディ映像を消費する審査員を満足させるだけだ。それは、成熟した国内市場で四半期の予算配分に苦悩するマーケターが直面する現実の制約には何ら答えていない。",
-        "## フェスティバル映えという構造",
-        "受賞を狙うキャンペーンの多くは、定型化されたドラマツルギーに従っている。人工的に設定された社会的緊張感、ブランドによる美しい介入、そして「パーパス」を語る高揚感のあるナレーションで締めくくられる。その裏にある本来のビジネス課題は、都合の良いグラフに矮小化されるか、あるいは完全に省略される。",
-        "> トロフィーを獲得する仕事と実際の棚を動かす仕事の隔たりは広がるばかりである。",
-        "この方程式は、エージェンシーのショールームリールでは驚異的な効果を発揮する。そこには無限の可処分時間と、企業の利他主義に対して一切疑念を抱かない理想化された生活者が前提として存在している。しかし、東京のような成熟した市場に生きる現代の消費者は、過剰に演出されたポーズを一瞬で見抜く。",
-        "## 現場のプランナーが取るべき距離感",
-        "来期のオリエンを控える実務者にとって、この受賞作の偏りは優れたリトマス試験紙となる。シネマティックなケーススタディや、それ自体が目的化した実験的テクノロジーに依存した提案を受けたときには、未編集の配信プランとベースラインの販売データを確認するべきだ。フェスティバル向けの編集を剥ぎ取ったときに戦略が崩壊するようであれば、企画は白地に戻すべきである。",
-        "本当に強いクリエイティブは、最初から広告賞の受賞作のような顔をしていない。それは常に、特定の商流の摩擦点に対する明確で、時には痛みを伴う回答の姿をしている。グローバルな広告賞がクラフトだけでなく商業的なレジリエンスを評価基準に組み込むまで、ブランドチームはシズル感の芸術と販売の科学を厳密に切り分ける必要がある。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "In Tokyo's brand landscape, the obsession with global festival trophies often creates a strange double standard. Local agencies will spend months crafting cinematic work for overseas submission while running entirely conventional, high-frequency discount messaging on domestic channels to hit quarterly sales targets. The two worlds rarely touch.",
-        "This dichotomy is especially visible among traditional Japanese consumer goods brands working with major domestic agencies. The board wants the prestige of a Cannes Lion to boost corporate PR, but the sales department measures success by how many SKUs moved through the Lawson or Seven-Eleven network on Tuesday morning. Award-winning craft rarely translates to convenience store velocity.",
-        "For planners in Shibuya and Roppongi, the lesson is not to abandon high craft, but to ruthlessly interrogate its utility. If a creative concept cannot be explained in a simple briefing document without relying on a three-minute English case-study film, it belongs on a mood board rather than a media schedule.",
-        "Until domestic marketers stop treating global creative awards as a proxy for strategic competence, Tokyo agencies will continue to produce expensive portfolio pieces that solve problems nobody in the local market actually has."
-      ],
-      "ja": [
-        "東京のマーケティング市場において、グローバルな広告賞への過剰な傾倒は奇妙な二重基準を生み出している。国内の主要代理店は海外の賞を狙うためのシネマティックな映像制作に奔走する一方で、四半期の売上目標を達成するために国内向けチャネルでは極めて地道な値引き訴求や定番のタレント起用を並行させている。この2つの世界が交わることはほとんどない。",
-        "この分裂症状は、伝統的な国内消費財メーカーと大手総合代理店の協業において最も顕著に現れる。経営陣は企業PRのためにカンヌライオンズのトロフィーを欲しがるが、営業部門は火曜日の朝にセブンイレブンやローソンの棚で何個のSKUが動いたかだけで評価を下す。どれほど洗練されたクラフトであっても、コンビニのPOSデータを動かす力には直結しない。",
-        "渋谷や六本木のプランナーが学ぶべきなのは、高いクラフトマンシップを捨てることではなく、その実用性を冷徹に見極めることだ。3分間の英語のケーススタディ映像に依存しなければ説明できないクリエイティブは、メディアスケジュールではなくムードボードのなかに留めておくべきである。",
-        "国内のマーケターがグローバルな広告賞を戦略的能力の証明として捉えるのをやめない限り、東京のエージェンシーは誰も実際には抱えていない課題を解決するための高価なポートフォリオ用作品を作り続けることになる。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Festival gloss rarely moves local inventory.",
-        "ja": "賞を狙う華美な演出は、棚の売上を動かさない。"
-      },
-      "whoForWhat": {
-        "en": "For a Tokyo-based brand manager evaluating creative agency proposals ahead of the upcoming fiscal year budgeting cycle.",
-        "ja": "新年度の予算策定に向け、広告会社のクリエイティブ提案の妥当性を吟味するブランドマネージャーへ。"
-      },
-      "vsJapanPlay": {
-        "en": "Compares against Dentsu and Hakuhodo's traditional award-submission playbook, arguing for commercial rigor over festival vanity.",
-        "ja": "電通や博報堂の伝統的な受賞狙いの制作プロセスに対し、賞の虚栄よりも商業的厳密さを求める視点を対置する。"
-      },
-      "tokyoTake": {
-        "en": "Global creative awards measure conference-room appeal, not convenience store velocity; Tokyo brand teams must separate portfolio craft from actual sales impact.",
-        "ja": "国際広告賞が評価するのは会議室での見栄えであり、コンビニの棚の回転率ではない。東京のブランドチームはポートフォリオ用のクラフトと実際の売上インパクトを峻別すべきだ。"
-      }
-    },
-    "source": {
-      "name": "Adweek",
-      "url": "https://www.adweek.com/tvnewser/tuesday-dec-8-2026-daily-cable-news-ratings/"
-    },
-    "sourceGuid": "https://www.adweek.com/?p=1973627",
-    "status": "published"
-  },
-  {
-    "slug": "the-burden-of-the-routine-why-marketing-teams-are-drowning-in-vendor-automation",
-    "category": "adtech",
-    "issue": "Vol. 07",
-    "publishedAt": "2026-12-10T15:24:57.000Z",
-    "readingMinutes": 5,
-    "feature": true,
-    "cover": {
-      "src": "https://martech.org/wp-content/uploads/2026/07/AI-roundup2-800x450.png",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "The Burden of the Routine: Why Marketing Teams Are Drowning in Vendor Automation",
-      "ja": "自動化がもたらす疲弊：マーケティング現場を圧迫するAIツール群の実態"
-    },
-    "dek": {
-      "en": "Recent workplace data reveals that marketing technologists are spending more time managing software than driving strategy, raising questions about productivity claims.",
-      "ja": "最新の調査データから、マーケティング技術者が戦略策定よりもソフトウエアの管理に追われ、疲弊している実態が浮き彫りになった。"
-    },
-    "author": {
-      "en": "ADVERTISE TOKYO Editors",
-      "ja": "ADVERTISE TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO / NEW YORK",
-      "ja": "東京 / ニューヨーク"
-    },
-    "tags": [
-      {
-        "en": "MarTech",
-        "ja": "マーケティングテック"
-      },
-      {
-        "en": "AI Automation",
-        "ja": "AI自動化"
-      },
-      {
-        "en": "Operations",
-        "ja": "運用"
-      },
-      {
-        "en": "Workplace",
-        "ja": "労働環境"
-      }
-    ],
-    "body": {
-      "en": [
-        "Enterprise marketing technology stacks were designed to remove friction from campaign execution, but a pair of recent workplace surveys suggest the opposite has occurred. Rather than streamlining operations, the continuous layering of vendor automation tools has measurably increased daily workloads and psychological stress for the professionals operating them.",
-        "The findings point to a growing disconnect between software vendor promises and the daily reality of marketing operations teams. Instead of freeing up human capital for creative or strategic initiatives, modern stacks increasingly demand constant maintenance, prompt engineering, and cross-platform troubleshooting that often exceeds the time required to perform the core task manually.",
-        "This administrative bloat hits marketing departments at a vulnerable intersection of shrinking headcount and rising pressure for measurable return on investment. When mid-level operators spend hours reconciling data anomalies generated by automated systems or adjusting complex workflow rules, the actual productivity gain approaches zero.",
-        "For years, enterprise software buyers have absorbed the hidden labor costs of onboarding and maintaining complex stacks under the banner of digital transformation. The new survey data suggests that the breaking point for operator burnout has arrived, forcing a necessary re-evaluation of how marketing technology is procured and deployed.",
-        "> AI is increasing tech workers' workload and stress, and is more of a hassle than doing the job themselves.",
-        "The core issue is that platform vendors continue to build tools that operate in silos, requiring human operators to act as perpetual glue between disparate databases and generative interfaces. Until enterprise software architecture shifts toward genuine reduction of operational touchpoints rather than additive feature bloat, marketing teams will remain trapped in maintenance cycles.",
-        "As brands plan their technology budgets for the upcoming fiscal year, the mandate should be clear. Evaluation metrics must shift away from feature counts and toward net time saved for the human operators executing the work."
-      ],
-      "ja": [
-        "企業のマーケティング技術スタックは、キャンペーン運用の負荷を軽減するために設計されたはずだった。しかし、近年の労働環境に関する2つの調査データは、全く逆の現実を示している。ベンダーによる自動化ツールの継続的な導入は、業務を効率化するどころか、それを操作する現場担当者の日々の作業量と精神的ストレスを着実に増加させている。",
-        "これらの結果は、ソフトウエアベンダーが掲げる宣伝文句と、マーケティング現場の日常的な現実との間に生じている乖離の拡大を示している。人間をクリエイティブや戦略立案の業務に集中させるはずの現代のスタックは、絶え間ないメンテナンスやプロンプト調整、クロスプラットフォームでのトラブルシューティングを要求し、それにかかる時間は手作業で行う場合を上回ることもある。",
-        "こうした管理業務の肥大化は、人員削減と投資対効果（ROI）の向上という相反する圧力を受けるマーケティング部門を直撃している。中堅のオペレーターが自動システムのエラー修正や複雑なワークフロー規則の調整に何時間も費やしているとき、実際の生産性向上効果はほとんどゼロに等しい。",
-        "企業向けソフトウエアの買い手は長年、「デジタルトランスフォーメーション」という名の下に、複雑なスタックの導入と維持にかかる隠れた労働コストを甘受してきた。今回の調査データは、現場のバーンアウト（燃え尽き症候群）が限界点に達したことを示しており、マーケティング技術の調達と導入方法の再考を迫っている。",
-        "> AI is increasing tech workers' workload and stress, and is more of a hassle than doing the job themselves.",
-        "本質的な問題は、プラットフォームベンダーがサイロ化したツールを作り続けている点にある。人間が異なるデータベースや生成AIインターフェースの間を繋ぎ止める糊の役割を永続的に果たさなければならない構造に変わりはない。追加機能の肥大化ではなく、運用の接点を根本的に減らすアーキテクチャへと移行しない限り、マーケティングチームはメンテナンスの循環から抜け出せない。",
-        "ブランドが次年度の技術予算を策定するにあたり、その方針は明確であるべきだ。評価基準は機能の数ではなく、業務を執行する人間の作業時間をどれだけ純減させられたかに置かれなければならない。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "For the Tokyo marketer sitting inside a traditional Japanese enterprise or a bustling agency floor in Roppongi, this vendor fatigue is a familiar sensation. The local martech landscape is heavily populated by imported enterprise suites and domestic point solutions that often demand dedicated internal resources just to keep dashboards populated.",
-        "In many JTCs and large domestic consumer brands, digital transformation initiatives have historically meant adding more software layers without auditing existing workflows, leaving junior planners to bridge the gap between legacy systems and modern automation platforms.",
-        "This creates a peculiar dynamic where human capital is consumed by administrative maintenance rather than local market nuance or creative consumer engagement.",
-        "Before signing off on the next software procurement cycle or expanding an automated stack, Tokyo brand teams should calculate the hidden human cost and demand proof that the tool actually replaces work rather than multiplying it."
-      ],
-      "ja": [
-        "伝統的な日本企業の本社や、六本木の代理店のフロアで働く日本のマーケターにとって、このベンダー疲弊は決して他人事ではない。国内のマーケティングテック市場は、海外製の高価なエンタープライズスイートや国内のポイントソリューションで溢れており、ダッシュボードを維持するためだけに専任の担当者を必要とするケースが少なくない。",
-        "多くの日本企業や国内の主要消費財ブランドにおいて、これまでのDX推進とは、既存の業務フローの棚卸しを行わないまま、新しいソフトウエアの層を積み重ねることを意味してきた。その結果、若手プランナーがレガシーシステムと最新の自動化プラットフォームの間の溝を埋める泥臭い作業に追われている。",
-        "この構造は、貴重な人的資本が、日本のローカル市場のニュアンスやクリエイティブな消費者エンゲージメントではなく、管理的なシステム維持に消費されるという歪みを生んでいる。",
-        "日本企業が次のソフトウエア調達や自動化スタックの拡張に踏み切る前に、ツールの導入が本当に作業を代替しているのか、それとも単にタスクを増やしているだけなのかという隠れたコストを厳しく検証する必要がある。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Software stack bloat is burning out marketing operators.",
-        "ja": "ソフトウエアの肥大化がマーケティング担当者を疲弊させる"
-      },
-      "whoForWhat": {
-        "en": "For a Tokyo-based marketing operations manager or enterprise brand planner evaluating annual martech spend and team bandwidth.",
-        "ja": "年間マーケティングテック予算とチームの稼働状況を精査する、国内企業のマーケティングオペレーションマネージャーおよびブランドプランナー向け。"
-      },
-      "vsJapanPlay": {
-        "en": "Competes with standard Dentsu or Hakuhodo digital operations management tools and domestic SaaS implementation packages.",
-        "ja": "電通や博報堂のデジタル運用管理ツール、および国内の各種SaaS導入パッケージの運用実態に対抗するもの。"
-      },
-      "tokyoTake": {
-        "en": "Tokyo teams must audit hidden operational labor before adopting more vendor automation.",
-        "ja": "国内マーケティングチームは、新たなベンダー自動化を導入する前に、隠れた運用労働コストを精査すべきである。"
-      }
-    },
-    "source": {
-      "name": "MarTech.org",
-      "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/"
-    },
-    "sourceGuid": "https://martech.org/?p=399992",
-    "status": "published"
-  },
-  {
-    "slug": "q4-media-buying-softens-signaling-a-stagnant-year-ahead",
-    "category": "media",
-    "issue": "Vol. 07",
-    "publishedAt": "2026-12-14T05:01:00.000Z",
-    "readingMinutes": 5,
-    "feature": true,
-    "cover": {
-      "src": "https://digiday.com/wp-content/uploads/sites/3/2025/05/economy-avalanche-digiday.jpg",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "Q4 Media Buying Softens, Signaling a Stagnant Year Ahead",
-      "ja": "第4四半期の広告取引は低調に終了、2027年に残る停滞の影"
-    },
-    "dek": {
-      "en": "As fourth-quarter ad spending closes on a muted note, media buyers and agencies are bracing for a prolonged consolidation phase that threatens budgets well into 2027.",
-      "ja": "第4四半期の広告出稿が低調なまま締めくくられる中、メディアバイヤーや代理店は、2027年まで予算を直撃し続ける長期的な買い控えへの警戒を強めている。"
-    },
-    "author": {
-      "en": "ADVERTISE TOKYO Editors",
-      "ja": "ADVERTISE TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO / NEW YORK",
-      "ja": "東京 / ニューヨーク"
-    },
-    "tags": [
-      {
-        "en": "Media Buying",
-        "ja": "メディアバイイング"
-      },
-      {
-        "en": "Ad Spend",
-        "ja": "広告出稿"
-      },
-      {
-        "en": "Programmatic",
-        "ja": "プログラマティック"
-      },
-      {
-        "en": "Agency Strategy",
-        "ja": "代理店戦略"
-      }
-    ],
-    "body": {
-      "en": [
-        "The final stretch of the fourth quarter is wrapping up without the typical year-end budget flush, leaving media buyers across the board staring at cautious client forecasts. According to recent market tracking by Digiday, trading desks and agency holding companies report that fourth-quarter ad activity is ending on a noticeably soft note.",
-        "This late-year slowdown breaks from the traditional cadence of digital and programmatic spending, where unallocated funds are typically cleared before the fiscal books close. Instead, brand marketers are holding back capital, prioritizing margin preservation over volume, and scrutinizing every line item on media flow sheets.",
-        "The reluctance to spend carries immediate implications for early-year planning in the upcoming quarters. Buyers note that when fourth-quarter momentum stalls, Q1 and Q2 follow-up allocations tend to face freezes or severe down-scoping as corporate parent companies demand tighter ROI verification from their marketing divisions.",
-        "## What the data reveals about agency trading",
-        "The contraction is not isolated to a single vertical or spend tier. Programmatic open-web inventories, social auction platforms, and even premium CTV commitments are seeing softer fill rates and lower CPM floors as brands refuse to chase scale without guaranteed attribution.",
-        "> \"Q4 ad activity is ending on a soft note, which doesn’t bode well for 2027.\"",
-        "Agency holding companies are responding by restructuring client teams around efficiency and automation rather than headcount expansion. Media planners report that clients are demanding shorter commitment windows, shifting from annual upfronts to agile, month-to-month re-evaluations that favor performance over brand-building exercises.",
-        "For working media planners, this environment demands a complete shift in how proposals are constructed. The days of pitching broad awareness plays backed by vanity impressions are effectively over for brands tightening their belts ahead of a compressed macroeconomic cycle.",
-        "What comes next for the market depends on how early-year budget renewals shake out in the coming weeks. If major advertisers maintain this defensive posture into the new fiscal period, the pressure on independent publishers and mid-tier ad tech vendors will intensify rapidly."
-      ],
-      "ja": [
-        "第4四半期の終盤を迎えても、例年見られるような年末の駆け込み予算消化の動きは鈍く、メディアバイヤーの間では慎重な見通しが広がっている。業界動向を伝えるDigidayの分析によると、トレーディングデスクや大手広告会社が扱う第4四半期の広告出稿は、目立って軟調なまま着地しようとしている。",
-        "この年末の失速は、決算期末に向けて未消化ファンドが機械的に消化されてきた従来のデジタル・プログラマティック広告の潮流とは一線を画している。ブランド側のマーケターは資本の温存を優先し、物量よりも利益率の死守を掲げ、メディアプランのあらゆる項目を細かく精査している。",
-        "こうした支出抑制の姿勢は、次期以降のプランニングにも直接的な影響を及ぼす。年末の勢いが失速すると、第1四半期および第2四半期の予算配分も凍結や大幅な下方修正に直面する傾向があり、本社の経営陣からマーケティング部門に対してより厳格なROI（投資利益率）の証明が求められている。",
-        "## 代理店取引に見る構造的な変化",
-        "この買い控えは特定の業種や特定の予算帯に限定されたものではない。プログラマティックのオープンウェブ枠、ソーシャルプラットフォームのオークション枠、さらにはプレミアムなCTV（コネクテッドTV）枠に至るまで、確実なアトリビューションがないままのスケール追求をブランドが拒絶しているため、充足率の低下とCPM（インプレッション単価）の下落が起きている。",
-        "> 「第4四半期の広告出稿は低調に終了し、2027年に向けて不穏な影を落としている」",
-        "主要な広告会社グループは、これに対して人員拡大ではなく効率化と自動化を軸としたクライアントチームの再編で応じている。メディアプランナーによれば、クライアントからは年間契約ではなく月単位での柔軟な再評価を求める声が強く、ブランド構築よりもパフォーマンス重視の短期的なアプローチが選ばれている。",
-        "現場のメディアプランナーにとって、この環境は提案の組み立て方を根本から変えることを意味する。引き締まったマクロ経済のサイクルを前に、虚飾的なインプレッションを前提とした幅広い認知獲得の提案は、すでに通用しなくなっている。",
-        "今後の市場の行方は、年明けの予算更新がどのような形で落ち着くかにかかっている。主要な広告主がこの防御的な姿勢を新年以降も維持した場合、独立系パブリッシャーや中堅のアドテクベンダーに対するプレッシャーは急速に高まることになる。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "In Tokyo, this soft fourth-quarter close mirrors the defensive budget posture currently adopted by domestic JTCs (Japanese traditional companies) and consumer brands heading into their fiscal year-end in March.",
-        "While US and European markets talk of programmatic pullback and agency restructuring, Japanese media planners face an identical domestic reality: corporate parents demanding strict proof of return before committing to TV, CTV, or large digital upfronts.",
-        "Dentsu and Hakuhodo desks are seeing clients push back against blanket media buys, demanding instead that every yen spent on platforms like LINE, TVer, or Yahoo! JAPAN be tied directly to verifiable transaction or member-acquisition metrics.",
-        "For Tokyo marketers, treating this global slowdown as a foreign anomaly is a mistake; the same fiscal conservatism is rewriting Q1 and Q2 media plans across Roppongi and Shiodome boardrooms.",
-        "The winners in this market will not be those offering cheaper inventory, but those who can prove incremental lift through rigorous Marketing Mix Modeling."
-      ],
-      "ja": [
-        "日本市場においても、この第4四半期の軟調な動きは、3月の本決算を控えた国内の伝統的企業（JTC）や消費財ブランドが取る防衛的な予算姿勢と完全に重なっている。",
-        "欧米市場で語られるプログラマティック広告の買い控えや代理店の効率化は、日本のメディアプランナーにとっても他人事ではない。親会社や経営陣からテレビCM、CTV、大規模なデジタル出稿に対して厳格なリターンの証明が求められている。",
-        "電通や博報堂のデスクでも、一律のメディアパッケージに対するクライアントの拒絶反応が強まっており、LINE、TVer、Yahoo! JAPANなどの媒体費に対して、実際の送客や会員獲得に直結する成果が厳しく問われるようになっている。",
-        "東京のマーケターにとって、この世界的な失速を海外特有の現象と片付けるのは誤りである。六本木や汐留の会議室でも、同様の財政的保守主義が第1・第2四半期のメディアプランを根本から書き換えつつある。",
-        "この局面を勝ち抜くのは、単に安い在庫を売るプレイヤーではなく、厳密なマーケティングミックスモデリング（MMM）によってインクリメンタルな効果を証明できる組織だけだ。"
-      ]
-    },
-    "structured": {
-      "tagline": {
-        "en": "Soft Q4 closes spell cautious budgets for 2027",
-        "ja": "第4四半期の失速が示す2027年の予算凍結"
-      },
-      "whoForWhat": {
-        "en": "For a Tokyo-based media planner or brand manager navigating Q1 budget defences against cautious corporate boardrooms.",
-        "ja": "慎重な経営陣を相手に第1四半期の予算防衛に挑む、東京のメディアプランナーおよびブランドマネージャー向け。"
-      },
-      "vsJapanPlay": {
-        "en": "電通や博報堂が手がける従来の年末予算消化プランに代わり、厳格なROI証明を伴うメディア配分への転換を迫るもの。",
-        "ja": "電通や博報堂が手がける従来の年末予算消化プランに代わり、厳格なROI証明を伴うメディア配分への転換を迫るもの。"
-      },
-      "tokyoTake": {
-        "en": "Japanese brands approaching the March fiscal year-end are echoing this global caution, demanding rigorous incrementality proof for every digital and TVer buy.",
-        "ja": "3月の期末を迎える日本企業もこの世界的な警戒感と軌を一にしており、すべてのデジタルおよびTVerの買い付けに対して厳格なインクリメンタリティの証明を求めている。"
-      }
-    },
-    "source": {
-      "name": "Digiday",
-      "url": "https://digiday.com/media-buying/media-buying-briefing-q4-ad-activity-is-ending-on-a-soft-note-which-doesnt-bode-well-for-2027/?utm_campaign=digidaydis&#038;utm_medium=rss&#038;utm_source=general-rss"
-    },
-    "sourceGuid": "https://digiday.com/?p=618080",
     "status": "published"
   }
 ]
